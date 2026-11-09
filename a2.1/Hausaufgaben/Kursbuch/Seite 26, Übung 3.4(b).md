@@ -1,0 +1,11 @@
+billig - billiger - am billigsten 
+wichtig - wichtiger - am wichtigsten
+hübsch - hübscher - am hübschesten
+laut - lauter - am lautesten
+heiß - heißer - am heißesten
+lang - länger - am längsten
+alt - älter - am ältesten
+jung - jünger - am jüngsten
+dunkel - dunkler - am dunkelsten
+flexibel - flexibler - am flexibelsten
+teuer - teurer - am teuersten
