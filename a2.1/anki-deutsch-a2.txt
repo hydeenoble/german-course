@@ -1,0 +1,587 @@
+#separator:tab
+#html:false
+#tags column:3
+das Studium, die Studien	studies, university degree	Kap10
+der Student, -en / die Studentin, -nen	student	Kap10
+die Universität (Uni), -en	university	Kap10
+die Hochschule, -n	university, college	Kap10
+das Fach, die Fächer	subject	Kap10
+der Studiengang, die Studiengänge	degree programme	Kap10
+das Semester, -	semester	Kap10
+die Vorlesung, -en	lecture	Kap10
+das Seminar, -e	seminar	Kap10
+die Prüfung, -en	exam	Kap10
+die Klausur, -en	written exam	Kap10
+die Note, -n	grade, mark	Kap10
+der Abschluss, die Abschlüsse	degree, qualification	Kap10
+die Bewerbung, -en	application	Kap10
+der Hörsaal, die Hörsäle	lecture hall	Kap10
+die Mensa, die Mensen	university cafeteria	Kap10
+die Bibliothek, -en	library	Kap10
+das Wohnheim, -e	student residence	Kap10
+die WG (Wohngemeinschaft), -s	shared flat	Kap10
+der Mitbewohner, - / die Mitbewohnerin, -nen	flatmate	Kap10
+die Miete, -n	rent	Kap10
+die Kosten (Pl.)	costs	Kap10
+das BAföG	state student loan/grant	Kap10
+das Stipendium, die Stipendien	scholarship	Kap10
+der Nebenjob, -s	part-time job	Kap10
+die Studiengebühr, -en	tuition fee	Kap10
+studieren – hat studiert	to study (at university)	Kap10 Verb
+sich bewerben (um/für) – hat sich beworben	to apply (for)	Kap10 Verb
+sich einschreiben – hat sich eingeschrieben	to enrol	Kap10 Verb
+sich entscheiden (für) – hat sich entschieden	to decide (on)	Kap10 Verb
+wählen – hat gewählt	to choose	Kap10 Verb
+bestehen – hat bestanden	to pass (an exam)	Kap10 Verb
+durchfallen – ist durchgefallen	to fail (an exam)	Kap10 Verb
+verdienen – hat verdient	to earn	Kap10 Verb
+ausgeben – hat ausgegeben	to spend (money)	Kap10 Verb
+sparen – hat gespart	to save (money)	Kap10 Verb
+die Qual der Wahl haben	to be spoiled for choice	Kap10 Phrase
+Was studierst du?	What do you study?	Kap10 Phrase
+Ich habe mich für … entschieden, weil …	I chose … because …	Kap10 Phrase
+Ich muss für die Prüfung lernen.	I have to study for the exam.	Kap10 Phrase
+Das kann ich mir nicht leisten.	I can't afford that.	Kap10 Phrase
+der Studienalltag	everyday student life	Kap10
+der Kummer	worries, sorrow	Kap10
+die Semesterferien (Pl.)	semester break	Kap10
+der Tipp, -s	tip, piece of advice	Kap10
+schaffen – hat geschafft	to manage, to get done	Kap10 Verb
+langweilen – hat gelangweilt	to bore	Kap10 Verb
+sich vorbereiten (auf + Akk.) – hat sich vorbereitet	to prepare (for)	Kap10 Verb
+vorbeigehen – ist vorbeigegangen	to pass, to go by	Kap10 Verb
+mitteilen – hat mitgeteilt	to let know, to inform	Kap10 Verb
+umziehen – ist umgezogen	to move (home)	Kap10 Verb
+sich treffen – hat sich getroffen	to meet (up)	Kap10 Verb
+passieren – ist passiert	to happen	Kap10 Verb
+vergessen – hat vergessen	to forget	Kap10 Verb
+Spaß machen – Das Studium macht mir Spaß.	to be fun – I enjoy my studies.	Kap10 Phrase
+Entschuldige bitte! (du) / Entschuldigen Sie bitte! (Sie)	Sorry! / Excuse me!	Kap10 Phrase
+unbedingt	absolutely, definitely	Kap10
+zuletzt	last (time)	Kap10
+eigentlich	actually	Kap10
+einladen – er lädt ein – hat eingeladen	to invite	Kap10 Verb
+einschalten – hat eingeschaltet	to switch on	Kap10 Verb
+aufstehen – ist aufgestanden	to get up	Kap10 Verb
+untersuchen – hat untersucht	to examine	Kap10 Verb
+eintreffen – er trifft ein – ist eingetroffen	to arrive	Kap10 Verb
+ankommen – ist angekommen	to arrive	Kap10 Verb
+unterschreiben – hat unterschrieben	to sign	Kap10 Verb
+entwerten – hat entwertet	to validate (a ticket)	Kap10 Verb
+benutzen – hat benutzt	to use	Kap10 Verb
+schenken – hat geschenkt	to give (as a present)	Kap10 Verb
+dürfen – ich darf, du darfst	to be allowed to	Kap10 Verb
+die Kaffeemaschine, -n	coffee machine	Kap10
+die Kantine, -n	canteen	Kap10
+der Patient, -en / die Patientin, -nen	patient	Kap10
+der ICE, -s	high-speed train	Kap10
+die Anmeldung, -en	registration (form)	Kap10
+die Fahrt, -en	journey, ride	Kap10
+das Ticket, -s	ticket	Kap10
+das Wörterbuch, die Wörterbücher	dictionary	Kap10
+die Goldkette, -n	gold necklace	Kap10
+der Parkausweis, -e	parking permit	Kap10
+gründlich	thorough(ly)	Kap10
+pünktlich	on time	Kap10
+endlich	finally, at last	Kap10
+morgens	in the mornings	Kap10
+beim letzten Mal	last time	Kap10 Phrase
+Seien Sie bitte pünktlich!	Please be on time! (formal)	Kap10 Phrase
+Mach bitte das Fenster auf!	Please open the window! (du)	Kap10 Phrase
+lecker	tasty, delicious	Kap10 Adjektiv
+freundlich ↔ unfreundlich	friendly ↔ unfriendly	Kap10 Adjektiv
+möglich ↔ unmöglich	possible ↔ impossible	Kap10 Adjektiv
+groß ↔ klein	big ↔ small	Kap10 Adjektiv
+breit ↔ schmal	wide ↔ narrow	Kap10 Adjektiv
+schön ↔ hässlich	beautiful, nice ↔ ugly	Kap10 Adjektiv
+nett	nice, kind	Kap10 Adjektiv
+alt ↔ neu / alt ↔ jung	old ↔ new / old ↔ young	Kap10 Adjektiv
+hell ↔ dunkel	bright, light ↔ dark	Kap10 Adjektiv
+hübsch	pretty	Kap10 Adjektiv
+billig / günstig ↔ teuer	cheap / good value ↔ expensive	Kap10 Adjektiv
+hoch ↔ niedrig	high, tall ↔ low	Kap10 Adjektiv
+lang ↔ kurz	long ↔ short	Kap10 Adjektiv
+bequem ↔ unbequem	comfortable ↔ uncomfortable	Kap10 Adjektiv
+italienisch	Italian	Kap10 Adjektiv
+viel ↔ wenig	a lot, much ↔ little	Kap10 Adjektiv
+entfernt (vom Zentrum)	far away (from the centre)	Kap10 Adjektiv
+bezahlbar	affordable	Kap10 Adjektiv
+total / echt / mega / ziemlich	totally / really / super / quite	Kap10 Phrase
+Das Haus ist über hundert Jahre alt.	The house is over a hundred years old.	Kap10 Phrase
+italienisch essen gehen	to go out for Italian food	Kap10 Phrase
+suchen (nach + Dat.) – hat gesucht	to look (for)	Kap10 Verb
+sich kümmern (um + Akk.) – hat sich gekümmert	to take care (of)	Kap10 Verb
+scheinen – hat geschienen	to shine	Kap10 Verb
+einräumen – hat eingeräumt	to put away, to unpack (into cupboards)	Kap10 Verb
+führen (auf/zu) – hat geführt	to lead (to)	Kap10 Verb
+liegen – hat gelegen	to lie, to be located	Kap10 Verb
+der Altbau, die Altbauten	old building (pre-war)	Kap10
+die Decke, -n	ceiling; blanket	Kap10
+der Fußboden, die Fußböden	floor	Kap10
+das Holz	wood	Kap10
+der Balkon, -e / -s	balcony	Kap10
+der Vermieter, - / die Vermieterin, -nen	landlord / landlady	Kap10
+die Wohnungssuche	flat hunting	Kap10
+der Hausbewohner, -	resident (of the building)	Kap10
+das Schlafzimmer, -	bedroom	Kap10
+der Sessel, -	armchair	Kap10
+der Umzug, die Umzüge	move (house)	Kap10
+das WLAN	Wi-Fi	Kap10
+Wir mussten lange arbeiten. (Modalverb + Infinitiv!)	We had to work for a long time.	Kap10 Grammatik
+kaum	hardly, barely	Kap10
+lange (Wie lange?) ↔ viel (Wie viel?)	for a long time (duration) ↔ a lot (amount)	Kap10 Grammatik
+Wir haben lange gesucht.	We searched for a long time.	Kap10 Phrase
+Wir haben viel Platz.	We have a lot of space.	Kap10 Phrase
+der Platz (no plural in this sense)	space, room	Kap10
+die Wohnung, -en	flat, apartment	Kap10
+der Kommilitone, -n / die Kommilitonin, -nen	fellow student	Kap10
+der Studentenausweis, -e	student ID card	Kap10
+der Semesterbeitrag, die Semesterbeiträge	semester fee	Kap10
+das Studentenwohnheim, -e	student residence	Kap10
+die Fachhochschule, -n	university of applied sciences	Kap10
+teilnehmen (an + Dat.) – er nimmt teil – hat teilgenommen	to take part (in)	Kap10 Verb
+beenden – hat beendet	to finish, to complete	Kap10 Verb
+bezahlen – hat bezahlt	to pay (for)	Kap10 Verb
+bekommen – hat bekommen	to get, to receive	Kap10 Verb
+mit + Dativ Plural: mit den Kommilitonen	dative plural adds -n	Kap10 Grammatik
+weil / da (+ Verb am Ende)	because (verb goes to the end)	Kap10 Grammatik
+denn (+ Verb auf Position 2)	because (normal word order)	Kap10 Grammatik
+Ich bin müde, weil ich kaum geschlafen habe.	I'm tired because I hardly slept.	Kap10 Phrase
+Ich bin müde, denn ich habe kaum geschlafen.	I'm tired because I hardly slept.	Kap10 Phrase
+viel zu tun haben	to have a lot to do	Kap10 Phrase
+Ich fühle mich nicht so gut.	I don't feel so well.	Kap10 Phrase
+viel (+ uncountable) / viele (+ plural) / sehr (+ adjective, verb)	much / many / very	Kap10 Grammatik
+müde	tired	Kap10 Adjektiv
+kaputt	broken	Kap10 Adjektiv
+die Jacke, -n	jacket	Kap10
+die Eltern (Pl.)	parents	Kap10
+das Wochenende, -n	weekend	Kap10
+letztes Wochenende	last weekend	Kap10 Phrase
+die beiden	the two (of them)	Kap10
+sich fühlen – hat sich gefühlt	to feel	Kap10 Verb
+fehlen – hat gefehlt	to be missing, to be absent	Kap10 Verb
+lieben – hat geliebt	to love	Kap10 Verb
+vermissen – hat vermisst	to miss (someone)	Kap10 Verb
+anrufen – hat angerufen	to call (on the phone)	Kap10 Verb
+fliegen – ist geflogen	to fly	Kap10 Verb
+mitkommen – ist mitgekommen	to come along	Kap10 Verb
+schlafen – er schläft – hat geschlafen	to sleep	Kap10 Verb
+Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie	me, you, him, her, it, us, you (pl.), them	Kap10 Grammatik
+deshalb / deswegen / darum (+ Verb auf Position 2)	that's why, therefore (introduces the result)	Kap10 Grammatik
+Alex liebt die Natur, deshalb studiert er Biologie.	Alex loves nature, that's why he studies biology.	Kap10 Phrase
+gefallen (+ Dat.) – es gefällt mir – hat gefallen	to please; to like (Das Studium gefällt mir = I like my studies)	Kap10 Verb
+Das Studium gefällt ihr.	She likes her studies.	Kap10 Phrase
+Das Studium macht ihr keinen Spaß.	She doesn't enjoy her studies.	Kap10 Phrase
+finden – hat gefunden	to find; to think (Ich finde das gut.)	Kap10 Verb
+lieben – er liebt die Natur	to love – he loves nature	Kap10 Phrase
+die Fremdsprache, -n	foreign language	Kap10
+die Praxis	practice, practical experience	Kap10
+das Praxiselement, -e	practical component	Kap10
+die Natur	nature	Kap10
+die Biologie	biology	Kap10
+schwer ↔ leicht	difficult, heavy ↔ easy, light	Kap10 Adjektiv
+zu wenige / zu viele	too few / too many	Kap10 Phrase
+können: ich kann, du kannst, er kann, wir können, ihr könnt, sie können	can, to be able to (conjugation)	Kap10 Grammatik Modalverb
+müssen: ich muss, du musst, er muss, wir müssen, ihr müsst, sie müssen	must, to have to (conjugation)	Kap10 Grammatik Modalverb
+dürfen: ich darf, du darfst, er darf, wir dürfen, ihr dürft, sie dürfen	may, to be allowed to (conjugation)	Kap10 Grammatik Modalverb
+wollen: ich will, du willst, er will, wir wollen, ihr wollt, sie wollen	to want (conjugation)	Kap10 Grammatik Modalverb
+sollen: ich soll, du sollst, er soll, wir sollen, ihr sollt, sie sollen	should, to be supposed to (conjugation)	Kap10 Grammatik Modalverb
+möchten: ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten	would like (conjugation)	Kap10 Grammatik Modalverb
+..., weil er gut singen kann.	..., because he can sing well. (modal verb goes last)	Kap10 Grammatik
+der → den (Akkusativ, nur maskulin): Ich empfehle den Kurs.	I recommend the course.	Kap10 Grammatik
+er → ihn (Akkusativ): Der Kurs ist gut. Ich empfehle ihn.	The course is good. I recommend it.	Kap10 Grammatik
+empfehlen – er empfiehlt – hat empfohlen	to recommend	Kap10 Verb
+mögen – ich mag, er mag – hat gemocht	to like	Kap10 Verb
+werden – er wird – ist geworden	to become	Kap10 Verb
+singen – hat gesungen	to sing	Kap10 Verb
+brauchen (für + Akk.) – hat gebraucht	to need (for)	Kap10 Verb
+die Sprache, -n	language	Kap10
+die Linguistik	linguistics	Kap10
+Französisch	French (language)	Kap10
+die Musikwissenschaft, -en	musicology	Kap10
+der Künstler, - / die Künstlerin, -nen	artist	Kap10
+die Kunstakademie, -n	art academy	Kap10
+die Musikhochschule, -n	music college	Kap10
+der Opernsänger, - / die Opernsängerin, -nen	opera singer	Kap10
+die Studienberatung, -en	student advisory service	Kap10
+der Studienberater, - / die Studienberaterin, -nen	student adviser	Kap10
+die Eignungsprüfung, -en	aptitude test, entrance exam	Kap10
+die Fachschaft, -en	student council of a department	Kap10
+die Voraussetzung, -en	requirement, prerequisite	Kap10
+der Bewerber, - / die Bewerberin, -nen	applicant	Kap10
+das Praktikum, die Praktika	internship	Kap10
+die Praxiserfahrung, -en	practical experience	Kap10
+Praxiserfahrung sammeln	to gain practical experience	Kap10 Phrase
+die Elektrotechnik	electrical engineering	Kap10
+die Fakultät, -en	faculty (of a university)	Kap10
+der Dozent, -en / die Dozentin, -nen	lecturer	Kap10
+das Labor, -e	laboratory	Kap10
+die Führung, -en	guided tour	Kap10
+die Besichtigung, -en	visit, tour (of a place)	Kap10
+der Studieninformationstag, -e	university open day	Kap10
+das Exemplar, -e	copy (of a document)	Kap10
+der Anruf, -e	phone call	Kap10
+beraten – er berät – hat beraten	to advise	Kap10 Verb
+ablegen (eine Prüfung) – hat abgelegt	to take (an exam)	Kap10 Verb
+auswählen – hat ausgewählt	to choose, to select	Kap10 Verb
+sich informieren (über + Akk.) – hat sich informiert	to find out (about)	Kap10 Verb
+Wie kann ich Ihnen helfen?	How can I help you?	Kap10 Phrase Telefon
+Ich habe ein paar Fragen zu …	I have a few questions about …	Kap10 Phrase Telefon
+Für welchen Studiengang interessieren Sie sich?	Which degree programme are you interested in?	Kap10 Phrase
+Das ist kein Problem.	That's no problem.	Kap10 Phrase
+Da bin ich aber froh!	I'm really glad about that!	Kap10 Phrase
+Das hört sich interessant an.	That sounds interesting.	Kap10 Phrase
+Ich habe zwar Geburtstag, aber ich komme trotzdem.	It's my birthday, but I'm coming anyway.	Kap10 Phrase
+zwar … aber	admittedly … but	Kap10 Grammatik
+trotzdem	nevertheless, anyway	Kap10
+Auf Wiederhören!	Goodbye! (on the phone)	Kap10 Phrase Telefon
+Bis bald!	See you soon!	Kap10 Phrase
+anspruchsvoll	demanding, challenging	Kap10 Adjektiv
+froh	glad, happy	Kap10 Adjektiv
+mindestens	at least	Kap10
+vierwöchig	four-week (e.g. ein vierwöchiges Praktikum)	Kap10 Adjektiv
+die Kooperation, -en	cooperation	Kap10
+sich interessieren (für + Akk.) – hat sich interessiert	to be interested (in)	Kap10 Verb
+zusammenarbeiten (mit + Dat.) – hat zusammengearbeitet	to work together (with)	Kap10 Verb
+sich vorstellen – hat sich vorgestellt	to introduce oneself	Kap10 Verb
+vorbeikommen – ist vorbeigekommen	to drop by	Kap10 Verb
+hoffen – hat gehofft	to hope	Kap10 Verb
+trainieren – hat trainiert	to practise, to train	Kap10 Verb
+besichtigen – hat besichtigt	to visit, to look round (a place)	Kap10 Verb
+ob (+ Verb am Ende): Ich möchte wissen, ob das in Ordnung ist.	whether, if: I'd like to know whether that's OK.	Kap10 Grammatik
+in Ordnung sein	to be OK, to be fine	Kap10 Phrase
+..., weil sie wissen möchte, ob ...	..., because she wants to know whether ...	Kap10 Grammatik
+..., weil das Institut eng mit der TU zusammenarbeitet. (trennbares Verb wieder zusammen)	..., because the institute works closely with the TU. (separable verb joins up again at the end)	Kap10 Grammatik
+Wo? → an der Uni / bei der Fachschaft (Dativ)	Where? → at the university / at the student council	Kap10 Grammatik
+Wohin? → zur Uni / zur Fakultät	Where to? → to the university / to the faculty	Kap10 Grammatik
+an der Technischen Universität	at the Technical University	Kap10 Phrase
+Das Praktikum hat ihr sehr gut gefallen.	She really liked the internship.	Kap10 Phrase
+die Informationstechnik	information technology	Kap10
+eng	close(ly); narrow, tight	Kap10 Adjektiv
+der/die Interessierte, -n	interested person	Kap10
+ss (nach kurzem Vokal) / ß (nach langem Vokal oder ei, au, eu, äu, ie)	ss after a short vowel / ß after a long vowel or diphthong	Kap10 Grammatik Aussprache
+der Fluss, die Flüsse (kurz → ss)	river, rivers (short vowel)	Kap10 Aussprache
+der Fuß, die Füße (lang → ß)	foot, feet (long vowel)	Kap10 Aussprache
+die Kasse, -n	checkout, till	Kap10
+messen – er misst – hat gemessen	to measure	Kap10 Verb
+das Maß, -e	measure, measurement	Kap10
+nass ↔ trocken	wet ↔ dry	Kap10 Adjektiv
+außen ↔ innen	outside ↔ inside	Kap10
+nachlässig	careless	Kap10 Adjektiv
+äußerlich	external(ly), outward(ly)	Kap10 Adjektiv
+küssen – hat geküsst	to kiss	Kap10 Verb
+beißen – hat gebissen	to bite	Kap10 Verb
+das Fass, die Fässer	barrel	Kap10
+der Gruß, die Grüße	greeting	Kap10
+schließen – hat geschlossen	to close	Kap10 Verb
+ermäßigt	reduced (price)	Kap10 Adjektiv
+das Schloss, die Schlösser	castle; lock	Kap10
+der Kloß, die Klöße	dumpling	Kap10
+Wo arbeitest du? – An der Universität.	Where do you work? – At the university.	Kap10 Phrase
+der Boden, die Böden	floor; ground	Kap10
+die Abschlussprüfung, -en	final exam	Kap10
+die Pädagogische Hochschule, -n	university of education (teacher training)	Kap10
+die Partnerhochschule, -n	partner university	Kap10
+die Realschule, -n	secondary school (grades 5–10)	Kap10
+die Hausarbeit, -en	term paper; housework	Kap10
+der Professor, -en / die Professorin, -nen	professor	Kap10
+die Lehrveranstaltung, -en	course, class (at university)	Kap10
+das Semesterticket, -s	student public transport pass	Kap10
+die Übung, -en	exercise; tutorial (class)	Kap10
+die Ausbildung, -en	vocational training, apprenticeship	Kap10
+der Bachelor, - / der Master, -	bachelor's / master's degree	Kap10
+der Doktor, -en	doctorate; doctor (title)	Kap10
+den Doktor machen	to do a PhD	Kap10 Phrase
+das Abitur	school-leaving exam (university entrance qualification)	Kap10
+eine Prüfung bestehen / schreiben / ablegen	to pass / write / take an exam	Kap10 Phrase
+(bei einer Prüfung) abschreiben – hat abgeschrieben	to copy, to cheat (in an exam)	Kap10 Verb
+einen Studienplatz bekommen / annehmen / ablehnen	to get / accept / turn down a university place	Kap10 Phrase
+einen Abschluss machen / bekommen / erhalten	to get a degree	Kap10 Phrase
+ein Praktikum / eine Prüfung / ein Studium absolvieren	to complete an internship / an exam / a degree	Kap10 Phrase
+sich an einer Hochschule / Universität einschreiben	to enrol at a university	Kap10 Phrase
+einen Vortrag / eine Präsentation / ein Referat halten	to give a talk / presentation / presentation (at uni/school)	Kap10 Phrase
+der Studienplatz, die Studienplätze	university place	Kap10
+der Faktor, -en	factor	Kap10
+reden – er redet – hat geredet	to talk	Kap10 Verb
+begabt	talented, gifted	Kap10 Adjektiv
+gesellschaftlich	social, societal	Kap10 Adjektiv
+verschieden (verschiedene Länder)	different, various (various countries)	Kap10 Adjektiv
+die anderen	the others	Kap10
+die Schulzeit	school days	Kap10
+der Traumjob, -s	dream job	Kap10
+die Studiengangsordnung, -en	course regulations	Kap10
+die Eigenschaft, -en	characteristic, quality	Kap10
+besonders	especially, particularly	Kap10
+streichen – hat gestrichen	to cross out; to paint (a wall); to cancel	Kap10 Verb
+vorgegeben (die vorgegebenen Wörter)	given, specified (the given words)	Kap10 Arbeitsanweisung
+der Landsmann, die Landsleute	compatriot	Kap10
+der Haushalt, -e	household	Kap10
+den Haushalt führen	to run the household	Kap10 Phrase
+ausschlafen – er schläft aus – hat ausgeschlafen	to sleep in	Kap10 Verb
+das Haus, die Häuser	house	Kap10
+die Gewalt	violence; force	Kap10
+die Verspätung, -en	delay	Kap10
+Der Zug hat Verspätung.	The train is delayed.	Kap10 Phrase
+Ergänzen Sie …	Complete / fill in …	Arbeitsanweisung
+Kreuzen Sie an.	Tick / mark (the correct answer).	Arbeitsanweisung
+Bilden Sie Sätze.	Make sentences.	Arbeitsanweisung
+Formen Sie die Sätze um.	Rewrite the sentences.	Arbeitsanweisung
+Beantworten Sie die Fragen.	Answer the questions.	Arbeitsanweisung
+Hören Sie und sprechen Sie nach.	Listen and repeat.	Arbeitsanweisung
+Es gibt mehrere Lösungen.	There are several possible answers.	Arbeitsanweisung
+die Lücke, -n	gap (in a text)	Arbeitsanweisung
+passend	suitable, matching	Arbeitsanweisung
+die Aussage, -n	statement	Arbeitsanweisung
+obwohl (+ Verb am Ende)	although (verb goes to the end)	Kap10 Grammatik
+Ich gehe zur Arbeit, obwohl ich krank bin.	I go to work although I'm ill.	Kap10 Phrase
+trotzdem (+ Verb direkt danach)	anyway, nevertheless (verb comes next)	Kap10 Grammatik
+Ich bin krank, trotzdem gehe ich zur Arbeit.	I'm ill, but I'm going to work anyway.	Kap10 Phrase
+weil ↔ obwohl / deshalb ↔ trotzdem	expected ↔ unexpected result	Kap10 Grammatik
+zu + dem = zum / zu + der = zur	zum Arzt, zur Arbeit, zur Party	Kap10 Grammatik
+nach dem langen Flug	after the long flight	Kap10 Phrase
+ie ("ee": spielen, viel) / ei ("eye": mein, kein)	spelling: say the 2nd letter's English name	Kap10 Aussprache
+die Zimmersuche	room hunting	Kap10
+die 3er-WG (Dreier-WG)	flat share for three people	Kap10
+der Flur, -e	hallway	Kap10
+das Bad, die Bäder	bathroom	Kap10
+die Toilette, -n	toilet	Kap10
+möbliert	furnished	Kap10 Adjektiv
+kostenlos	free (of charge)	Kap10 Adjektiv
+der Sperrmüll	bulky waste (furniture etc.)	Kap10
+der Putzplan, die Putzpläne	cleaning rota	Kap10
+putzen – hat geputzt	to clean	Kap10 Verb
+dran sein – Du bist dran.	to be someone's turn – It's your turn.	Kap10 Phrase
+klappen – hat geklappt	to work out (informal)	Kap10 Verb
+Das hat gut geklappt.	That worked out well.	Kap10 Phrase
+das Zusammenleben	living together	Kap10
+feiern – hat gefeiert	to celebrate, to party	Kap10 Verb
+schmecken – hat geschmeckt	to taste (good)	Kap10 Verb
+Es schmeckt mir.	I like the taste. / It tastes good.	Kap10 Phrase
+Glück haben	to be lucky	Kap10 Phrase
+BWL (Betriebswirtschaftslehre)	business administration	Kap10
+sich verändern – hat sich verändert	to change	Kap10 Verb
+Wie hat sich dein Leben verändert?	How has your life changed?	Kap10 Phrase
+die Freizeit	free time	Kap10
+In meiner Freizeit spiele ich gern Fußball.	In my free time I like playing football.	Kap10 Phrase
+gern + Verb (Ich koche gern.)	to like doing something (I like cooking.)	Kap10 Grammatik
+lernintensiv	requiring a lot of study	Kap10 Adjektiv
+krank ↔ gesund	ill ↔ healthy	Kap10 Adjektiv
+der Flug, die Flüge	flight	Kap10
+genug	enough	Kap10
+Hallo, hier ist Idowu!	Hello, it's Idowu! (on the phone)	Kap10 Phrase Telefon
+Ich muss jetzt gehen. / Ich muss jetzt auflegen.	I have to go now. / I have to hang up now.	Kap10 Phrase Telefon
+Tschüss, bis bald!	Bye, see you soon! (informal)	Kap10 Phrase Telefon
+Das ist bestimmt kein Problem für dich.	That's surely no problem for you.	Kap10 Phrase
+die Herausforderung, -en	challenge	Kap10
+Das ist eine große Herausforderung für mich.	That's a big challenge for me.	Kap10 Phrase
+das Ausland	abroad, foreign countries	Kap10
+ausländisch	foreign	Kap10 Adjektiv
+die Studentenzahl, -en	number of students	Kap10
+steigen – ist gestiegen	to rise, to increase	Kap10 Verb
+von Jahr zu Jahr	from year to year	Kap10 Phrase
+beliebt	popular	Kap10 Adjektiv
+registriert	registered	Kap10 Adjektiv
+die Zukunft / in Zukunft	the future / in future	Kap10
+zufrieden ↔ unzufrieden	satisfied ↔ dissatisfied	Kap10 Adjektiv
+schwierig	difficult	Kap10 Adjektiv
+am schwierigsten	the most difficult	Kap10 Phrase
+das Studentenwerk, -e	student services organisation	Kap10
+anbieten – er bietet an – hat angeboten	to offer	Kap10 Verb
+das Angebot, -e	offer	Kap10
+die Beratung, -en	advice, counselling	Kap10
+nennen – hat genannt	to name, to mention	Kap10 Verb
+die Bürokratie	bureaucracy	Kap10
+die Behörde, -n	public authority, government office	Kap10
+der Behördengang, die Behördengänge	visit to a government office	Kap10
+organisieren – hat organisiert	to organise	Kap10 Verb
+die Deutschkenntnisse (Pl.)	knowledge of German	Kap10
+kompliziert	complicated	Kap10 Adjektiv
+einige / manche	some	Kap10
+der Mentor, -en / die Mentorin, -nen	mentor	Kap10
+das Mentorenprogramm, -e	mentoring programme	Kap10
+das Hochschulsystem, -e	university system	Kap10
+das Gebäude, -	building	Kap10
+der Raum, die Räume	room	Kap10
+die Antwort, -en (auf + Akk.)	answer (to)	Kap10
+der Semesterbeginn	start of semester	Kap10
+klar sein	to be clear, to be sorted out	Kap10 Phrase
+der Vorbereitungskurs, -e	preparatory course	Kap10
+kennenlernen – hat kennengelernt	to get to know	Kap10 Verb
+der Wortschatz	vocabulary	Kap10
+ähnlich wie	similar to	Kap10 Phrase
+die Finanzierung, -en	financing, funding	Kap10
+der DAAD (Deutscher Akademischer Austauschdienst)	German Academic Exchange Service	Kap10
+jährlich	annually, every year	Kap10 Adjektiv
+mehrere	several	Kap10
+nutzen – hat genutzt	to use, to make use of	Kap10 Verb
+jeder zweite	every second one (= 50%)	Kap10 Phrase
+bleiben – ist geblieben	to stay	Kap10 Verb
+der Studienabschluss, die Studienabschlüsse	degree, graduation	Kap10
+die Unterstützung	support	Kap10
+unterstützen – hat unterstützt	to support	Kap10 Verb
+das Heimatland, die Heimatländer	home country	Kap10
+telefonieren – hat telefoniert	to make a phone call	Kap10 Verb
+Auto fahren – er fährt Auto – ist Auto gefahren	to drive (a car)	Kap10 Verb
+reich ↔ arm	rich ↔ poor	Kap10 Adjektiv
+die Verletzung, -en	injury	Kap10
+lachen – hat gelacht	to laugh	Kap10 Verb
+pleite sein	to be broke	Kap10 Phrase
+in den Urlaub fahren	to go on holiday	Kap10 Phrase
+gute Laune haben	to be in a good mood	Kap10 Phrase
+sich konzentrieren (auf + Akk.) – hat sich konzentriert	to concentrate (on)	Kap10 Verb
+die Lernpause, -n	study break	Kap10
+das Geräusch, -e	noise, sound	Kap10
+der Lärm	noise (loud, annoying)	Kap10
+gemeinsam	together	Kap10
+Feierabend machen	to finish work for the day	Kap10 Phrase
+motivieren – hat motiviert	to motivate	Kap10 Verb
+lieber … als …	rather … than …	Kap10 Phrase
+Ich putze sogar lieber, als zu lernen.	I'd even rather clean than study.	Kap10 Phrase
+sogar	even	Kap10
+einziehen – ist eingezogen	to move in	Kap10 Verb
+weitermachen – hat weitergemacht	to carry on	Kap10 Verb
+LG (Liebe Grüße)	best wishes (informal sign-off)	Kap10 Phrase
+die Bib (Bibliothek)	library (informal)	Kap10
+warten auf + Akk. – Ich warte auf den Bus.	to wait for – I'm waiting for the bus.	Kap10 Präpverb
+hoffen auf + Akk. – Ich hoffe auf gutes Wetter.	to hope for – I'm hoping for good weather.	Kap10 Präpverb
+sich freuen auf + Akk. – Ich freue mich auf das Wochenende.	to look forward to (future)	Kap10 Präpverb
+sich freuen über + Akk. – Ich freue mich über das Geschenk.	to be happy about (now/past)	Kap10 Präpverb
+träumen von + Dat. – Ich träume von einem Haus.	to dream of/about – I dream of a house.	Kap10 Präpverb
+lachen über + Akk. – Wir lachen über den Witz.	to laugh at/about – We laugh at the joke.	Kap10 Präpverb
+sprechen über + Akk. – Wir sprechen über das Gehalt.	to talk about	Kap10 Präpverb
+sprechen mit + Dat. – Ich spreche mit dem Chef.	to talk to/with	Kap10 Präpverb
+denken an + Akk. – Ich denke an dich.	to think of/about – I'm thinking of you.	Kap10 Präpverb
+sich erinnern an + Akk. – Ich erinnere mich an den Urlaub.	to remember	Kap10 Präpverb
+sich ärgern über + Akk. – Er ärgert sich über den Lärm.	to be annoyed about	Kap10 Präpverb
+Angst haben vor + Dat. – Ich habe Angst vor der Prüfung.	to be afraid of	Kap10 Präpverb
+fragen nach + Dat. – Er fragt nach dem Weg.	to ask about/for	Kap10 Präpverb
+erzählen von + Dat. – Sie erzählt von ihrer Reise.	to tell about	Kap10 Präpverb
+bitten um + Akk. – Ich bitte um Hilfe.	to ask for (request)	Kap10 Präpverb
+anfangen mit + Dat. – Wir fangen mit Kapitel 11 an.	to start with	Kap10 Präpverb
+Worauf wartest du? – Auf den Sommer. – Ich warte darauf.	What are you waiting for? – For summer. – I'm waiting for it.	Kap10 Grammatik Präpverb
+Auf wen wartest du? – Auf meinen Freund. – Ich warte auf ihn.	Who are you waiting for? – For my friend. – I'm waiting for him.	Kap10 Grammatik Präpverb
+wo(r) + Präposition (Sache) / Präposition + wen/wem (Person)	question word: things → worauf, wovon; people → auf wen, von wem	Kap10 Grammatik Präpverb
+da(r) + Präposition: darauf, davon, darüber, daran	it/that with a preposition (r before a vowel)	Kap10 Grammatik Präpverb
+das Gehalt, die Gehälter	salary	Kap10
+der Witz, -e	joke	Kap10
+das Klischee, -s	cliché, stereotype	Kap10
+der Arbeitsplatz, die Arbeitsplätze	job; workplace	Kap10
+sicher	safe, secure; sure	Kap10 Adjektiv
+eigen (ein eigenes Haus)	own (a house of one's own)	Kap10 Adjektiv
+das Geld	money	Kap10
+die Münze, -n	coin	Kap10
+der Geldschein, -e	banknote	Kap10
+der Geldautomat, -en	cash machine, ATM	Kap10
+die Bankkarte, -n	bank card, debit card	Kap10
+das Kleingeld	small change, coins	Kap10
+die Kreditkarte, -n	credit card	Kap10
+das Konto, die Konten	bank account	Kap10
+Geld abheben – er hebt ab – hat abgehoben	to withdraw money	Kap10 Verb
+mit Karte / bar bezahlen	to pay by card / in cash	Kap10 Phrase
+Das ist ein/eine …, mit dem/der man … kann.	It's a … that you can … with. (definition)	Kap10 Phrase
+Damit kann man …	You can … with it.	Kap10 Phrase
+Komparativ: billig – billiger – am billigsten	comparative & superlative: cheap – cheaper – cheapest	Kap10 Grammatik Steigerung
+gut – besser – am besten	good – better – best	Kap10 Grammatik Steigerung
+viel – mehr – am meisten	much – more – most	Kap10 Grammatik Steigerung
+gern – lieber – am liebsten	gladly – rather – most of all (likes)	Kap10 Grammatik Steigerung
+hoch – höher – am höchsten	high – higher – highest	Kap10 Grammatik Steigerung
+nah – näher – am nächsten	near – nearer – nearest	Kap10 Grammatik Steigerung
+alt – älter / jung – jünger / lang – länger	short adjectives with a/o/u often add an umlaut	Kap10 Grammatik Steigerung
+stark – stärker / schwach – schwächer / scharf – schärfer	strong – stronger / weak – weaker / spicy – spicier	Kap10 Grammatik Steigerung
+gesund – gesünder – am gesündesten	healthy – healthier – healthiest	Kap10 Grammatik Steigerung
+dunkel – dunkler / teuer – teurer / flexibel – flexibler	-el/-er adjectives drop the e	Kap10 Grammatik Steigerung
+heiß – am heißesten / laut – am lautesten / hübsch – am hübschesten	-d, -t, -s, -ß, -sch, -z → -esten	Kap10 Grammatik Steigerung
+spannend – am spannendsten	-end adjectives → -sten (no extra e)	Kap10 Grammatik Steigerung
+schneller als … (Ungleichheit)	faster than … (different)	Kap10 Grammatik Steigerung
+(genau)so schnell wie … / nicht so schnell wie …	as fast as … / not as fast as …	Kap10 Grammatik Steigerung
+Das Bad ist heller, als sie erwartet hat.	The bathroom is brighter than she expected. (comma before a clause)	Kap10 Grammatik Steigerung
+Das Auto ist am schnellsten. / das schnellste Auto	The car is the fastest. / the fastest car	Kap10 Grammatik Steigerung
+meine besten Freunde	my best friends (superlative before a noun: no "am")	Kap10 Grammatik Steigerung
+weich ↔ hart	soft ↔ hard	Kap10 Adjektiv
+scharf ↔ mild	spicy, sharp ↔ mild	Kap10 Adjektiv
+ernst ↔ lustig	serious ↔ funny	Kap10 Adjektiv
+schwach ↔ stark	weak ↔ strong	Kap10 Adjektiv
+schmutzig ↔ sauber	dirty ↔ clean	Kap10 Adjektiv
+langsam ↔ schnell	slow ↔ fast	Kap10 Adjektiv
+sonnig	sunny	Kap10 Adjektiv
+zentral	central	Kap10 Adjektiv
+gut erhalten	well preserved, in good condition	Kap10 Phrase
+sparsam	thrifty, economical	Kap10 Adjektiv
+unabhängig ↔ abhängig	independent ↔ dependent	Kap10 Adjektiv
+langweilig	boring	Kap10 Adjektiv
+ständig	constantly	Kap10
+deutlich	clearly, considerably	Kap10
+mehrmals wöchentlich	several times a week	Kap10 Phrase
+die finanziellen Mittel (Pl.)	financial means	Kap10
+der Lebensunterhalt	living costs, livelihood	Kap10
+der Studienkredit, -e	student loan	Kap10
+einen Kredit aufnehmen / zurückzahlen	to take out / repay a loan	Kap10 Phrase
+Das Geld reicht nicht (aus).	The money isn't enough.	Kap10 Phrase
+übrig haben – Ich habe noch Geld übrig.	to have left over – I still have money left.	Kap10 Phrase
+Das Studium fällt mir (nicht) leicht.	I find my studies (not) easy.	Kap10 Phrase
+die Schufterei	drudgery, hard slog	Kap10
+das Mädel, -s	girl (informal)	Kap10
+die Lage, -n	location	Kap10
+die Haltestelle, -n	(bus/tram) stop	Kap10
+der Straßenlärm	traffic noise	Kap10
+die Möbel (Pl.)	furniture	Kap10
+die Unterkunft, die Unterkünfte	accommodation	Kap10
+erwarten – hat erwartet	to expect	Kap10 Verb
+der Durchschnitt / der Durchschnittsstudent	average / average student	Kap10
+ausgehen – ist ausgegangen	to go out	Kap10 Verb
+das Gegenteil, -e	opposite	Kap10
+der Gegner, - / die Gegnerin, -nen	opponent	Kap10
+der Witz, -e / Witze machen	joke / to make jokes	Kap10 Phrase
+der Pfeffer	pepper	Kap10
+gehören (+ Dat.) – Das Handy gehört mir.	to belong to – The phone is mine.	Kap10 Verb
+helfen (+ Dat.) – Meine Familie hilft mir.	to help – My family helps me.	Kap10 Verb
+die Familie → sie (Singular): Meine Familie hilft / hat / arbeitet	the family = singular	Kap10 Grammatik
+man → er-Form: man braucht, man kann, man darf	"man" always takes the er/sie/es form	Kap10 Grammatik
+die Münze / der Geldschein / das Kleingeld → sie / er / es	pronoun follows the noun's gender	Kap10 Grammatik
+Wer? (Nominativ) – Wer ist Leo? – Mein neuer Mitbewohner.	Who? (subject)	Kap11 Grammatik Fragewort
+Wen? (Akkusativ) – Wen trefft ihr? – Ein paar Kommilitonen.	Who(m)? (object)	Kap11 Grammatik Fragewort
+Wem? (Dativ) – Wem gehören die Schuhe? – Meinem Mitbewohner.	To whom? (dative)	Kap11 Grammatik Fragewort
+Woher? / Wo? / Wohin?	where from? / where? / where to?	Kap11 Grammatik Fragewort
+Infinitiv als Anweisung: Bitte nicht rauchen! / Vor dem Öffnen gut schütteln!	infinitive as an instruction (signs, labels, recipes)	Kap11 Grammatik
+die Einfahrt, -en / freihalten	driveway, entrance / to keep clear	Kap11
+rauchen – hat geraucht	to smoke	Kap11 Verb
+schütteln – hat geschüttelt	to shake	Kap11 Verb
+gesamt (im gesamten Gebäude)	entire (in the entire building)	Kap11 Adjektiv
+sitzen bleiben – Bleiben Sie doch sitzen!	to stay seated – Do stay seated!	Kap11 Phrase
+besuchen kommen – Kommst du mich besuchen?	to come and visit – Will you come and visit me?	Kap11 Phrase
+einkaufen gehen / schwimmen gehen / essen gehen	to go shopping / swimming / out to eat	Kap11 Phrase
+der Liebeskummer	heartache	Kap11
+schreien – hat geschrien	to scream, to shout	Kap11 Verb
+Keine Ahnung!	No idea!	Kap11 Phrase
+werden – wurde – ist geworden	to become (NOT bekommen!)	Verb Grammatik
+bekommen – hat bekommen	to get, to receive (false friend: NOT "become")	Verb Grammatik
+Er möchte in Zukunft Detektiv werden.	He wants to become a detective in the future. (job after werden: no article)	Phrase Grammatik
+in Zukunft	in (the) future (no article)	Phrase
+Das Essen schmeckt mir (nicht).	I (don't) like the food. (schmecken + dative)	Phrase Grammatik
+das Essen	the food (das!)	Kap10
+nämlich	namely, you see, because (gives a reason, verb in position 2)	Kap10
+Sie will ihrem Vater eine CD schenken.	She wants to give her father a CD. (schenken: person in dative)	Phrase Grammatik
+jemandem Geld leihen	to lend someone money	Kap10 Phrase
+jemandem Geld schulden	to owe someone money	Kap10 Phrase
+wütend	furious, angry	Kap10 Adjektiv
+sich entschuldigen	to apologise	Kap10 Verb
+der Kompromiss, -e	compromise	Kap10
+in einer WG wohnen	to live in a shared flat (die WG → in einer)	Phrase Grammatik
+mit drei anderen Studenten	with three other students (mit + dative plural)	Phrase Grammatik
+der Wohnort	place of residence	Kap10
+die Wohnform	type of housing (WG, Wohnheim, bei den Eltern)	Kap10
+der Studiengang	degree programme, course of study	Kap10
+der Traum, die Träume	dream	Kap10
+die Hoffnung	hope	Kap10
+der Zukunftsplan, -pläne	plan for the future	Kap10
+an der Universität studieren	to study at the university (an der, not in der)	Phrase Grammatik
+zu Hause	at home (with -e)	Phrase
+nach Hause	(going) home	Phrase
+lesen – er liest – hat gelesen	to read (e → ie: du liest, er liest)	Verb
+gemütlich	cosy, comfortable	Adjektiv
+die Zeitschrift, -en	magazine	Kap10
+die Wissenschaft, -en	science	Kap10
+Sie träumt davon, als Ärztin zu arbeiten.	She dreams of working as a doctor. (davon + zu + infinitive at the end)	Phrase Grammatik
+der Arzt / die Ärztin	doctor (m/f)	Kap10
+die Leute (Pl.) / die Menschen (Pl.)	people (nouns: always a capital letter)	Grammatik
+Sie hilft gern anderen Menschen.	She likes helping other people. (helfen + dative plural)	Phrase Grammatik
