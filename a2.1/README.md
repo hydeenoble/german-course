@@ -1,0 +1,362 @@
+# Deutsch A2 – Quick Reference
+
+Sprachenakademie Aachen · Modules 3–4 (A2.1–A2.2) · Akademie Deutsch A2+, Band 2
+
+Vocabulary: `anki-deutsch-a2.txt`
+
+**Re-importing without losing progress:** File → Import → choose the file → same **Deck** and **Notetype (Basic)** as before → **Existing notes: Preserve** (or **Update** to get corrected translations) → **Match scope: Notetype and deck** → Import. Your review history stays, because Anki matches cards by the first column and only adds new ones.
+
+---
+
+## 1. Giving reasons and results
+
+### The big picture
+
+| Introduces the **CAUSE** (why?) | Introduces the **RESULT** (so what?) |
+|---|---|
+| **weil**, **da**, **denn** | **deshalb**, **deswegen**, **darum**, **daher** |
+
+**The "Warum?" test:** ask *Warum?*. The answer is the cause, and that's where *weil/da/denn* goes.
+
+### Each word in detail
+
+| Word | English | Introduces | Verb position | Can start the sentence? | What's special about it |
+|---|---|---|---|---|---|
+| **weil** | because | cause | **at the end** | ✅ Yes, and then the main clause starts with its verb | The most common one. The only one that can answer *Warum?* on its own: *"Warum?" – "Weil ich müde bin."* |
+| **da** | since, as | cause | **at the end** | ✅ Yes, it usually comes first | Slightly more formal or written. Often used when the reason is already known or obvious. |
+| **denn** | because, for | cause | **position 2** (normal order) | ❌ Never | Doesn't count as a position (like *und, aber, oder*). It can't stand alone as an answer. Don't confuse it with the *denn* in questions (*Wo wohnst du **denn**?*, a filler word). |
+| **deshalb** | that's why, so | result | **directly after it** | ✅ Usually yes, but it can also go after the verb | The most common result word, fine in speaking and writing. |
+| **deswegen** | that's why, so | result | **directly after it** | ✅ | Same as *deshalb*, slightly more spoken. |
+| **darum** | that's why, so | result | **directly after it** | ✅ | Same, spoken. Also *"Darum!"* = "Just because!" (a cheeky answer). |
+| **daher** | therefore, hence | result | **directly after it** | ✅ | Same, slightly more formal or written. (Also means "from there".) |
+
+### One idea, seven ways
+
+| | Sentence |
+|---|---|
+| weil | Ich bin müde, **weil** ich schlecht geschlafen **habe**. |
+| weil (first) | **Weil** ich schlecht geschlafen **habe**, **bin** ich müde. |
+| da | **Da** ich schlecht geschlafen **habe**, **bin** ich müde. |
+| denn | Ich bin müde, **denn** ich **habe** schlecht geschlafen. |
+| deshalb | Ich habe schlecht geschlafen, **deshalb bin** ich müde. |
+| deswegen / darum / daher | Ich habe schlecht geschlafen, **deswegen / darum / daher bin** ich müde. |
+| deshalb (middle) | Ich habe schlecht geschlafen. Ich **bin deshalb** müde. |
+
+### Typical mistakes
+
+| ❌ Wrong | ✅ Right | Why |
+|---|---|---|
+| …, weil ich **habe** keine Zeit. | …, weil ich keine Zeit **habe**. | *weil/da* send the verb to the end. (You'll hear this in casual speech, but it's wrong in writing and exams.) |
+| …, deshalb **ich bin** müde. | …, deshalb **bin ich** müde. | The verb comes immediately after *deshalb*. |
+| **Denn** ich bin müde, … | Ich gehe nach Hause, **denn** ich bin müde. | *denn* never starts a sentence. |
+| Lucy lernt Sprachen, **weil** ihr das Studium gefällt. | Lucy gefällt das Studium, **weil** sie Sprachen lernen kann. | Is the cause in the right place? Do the *Warum?* test. |
+| …, weil er gut **kann singen**. | …, weil er gut **singen kann**. | In *weil* clauses, the **conjugated** verb goes last. |
+| …, weil das Institut mit der TU **arbeitet zusammen**. | …, weil das Institut mit der TU **zusammenarbeitet**. | Separable verbs join back into one word at the end. |
+
+### Related connectors
+
+| Word | Meaning | Verb position | Example |
+|---|---|---|---|
+| **ob** | whether, if | at the end (like *weil*) | Ich weiß nicht, **ob** er heute **kommt**. |
+| **aber** | but | position 2 (doesn't count) | Ich bin müde, **aber** ich **lerne** noch. |
+| **zwar … aber** | admittedly … but | normal | Es war **zwar** schwer, **aber** interessant. |
+| **trotzdem** | anyway, nevertheless | directly after it (like *deshalb*) | Ich bin müde. **Trotzdem lerne** ich. |
+| **obwohl** | although | at the end (like *weil*) | Ich lerne, **obwohl** ich müde **bin**. |
+
+### Expected vs unexpected
+
+| | Cause → **expected** result | Cause → **unexpected** result |
+|---|---|---|
+| verb **at the end** | **weil**: Ich bleibe zu Hause, **weil** ich krank **bin**. | **obwohl**: Ich gehe zur Arbeit, **obwohl** ich krank **bin**. |
+| verb **directly after** | **deshalb**: Ich bin krank, **deshalb bleibe** ich zu Hause. | **trotzdem**: Ich bin krank, **trotzdem gehe** ich zur Arbeit. |
+
+**weil ↔ obwohl** and **deshalb ↔ trotzdem** are pairs: same grammar, opposite logic.
+
+**Converting obwohl ↔ trotzdem:** the *obwohl* part (the obstacle) becomes the first sentence, with its verb back in position 2. *Trotzdem* goes with the surprising result.
+> Er kauft ein Auto, **obwohl** er kein Geld **hat**. → Er **hat** kein Geld. **Trotzdem kauft** er ein Auto.
+
+**Choosing a connector for a gap, in 2 steps:**
+1. **Grammar:** where is the verb? At the end → *weil, da, obwohl*. Directly after → *deshalb, darum, daher, trotzdem*. Normal order → *denn, aber*.
+2. **Logic:** cause or result? Expected or unexpected?
+
+**ADUSO:** **a**ber, **d**enn, **u**nd, **s**ondern, **o**der don't count as a position and don't change the word order.
+
+---
+
+## 2. Verb position: the most important rule
+
+| Sentence type | Conjugated verb | Example |
+|---|---|---|
+| Statement | position 2 | Ich **lerne** Deutsch. / Morgen **lerne** ich Deutsch. |
+| W-question | position 2 | Wo **wohnst** du? |
+| Yes/no question | position 1 | **Wohnst** du in Jülich? |
+| Command | position 1 | **Mach** das Fenster auf! |
+| *weil / da / ob / dass* clause | **at the end** | …, weil ich müde **bin**. |
+
+The **second verb part goes to the end** (the sentence bracket, *Satzklammer*):
+
+| Pos. 1 | Pos. 2 | … | End |
+|---|---|---|---|
+| Ich | **muss** | heute lange | **arbeiten**. (modal + infinitive) |
+| Ich | **habe** | gestern lange | **gearbeitet**. (perfect tense) |
+| Ich | **rufe** | dich morgen | **an**. (separable verb) |
+
+---
+
+## 3. Modal verbs
+
+| | können | müssen | dürfen | wollen | sollen | möchten |
+|---|---|---|---|---|---|---|
+| ich | kann | muss | darf | will | soll | möchte |
+| du | kannst | musst | darfst | willst | sollst | möchtest |
+| er/sie/es/man | kann | muss | darf | will | soll | möchte |
+| wir | können | müssen | dürfen | wollen | sollen | möchten |
+| ihr | könnt | müsst | dürft | wollt | sollt | möchtet |
+| sie/Sie | können | müssen | dürfen | wollen | sollen | möchten |
+| **Past** (ich/er) | konnte | musste | durfte | wollte | sollte | *(use wollte)* |
+
+- ich = er/sie/es, with **no ending**. Singular forms **lose the umlaut**. *möchte* keeps its *-e*.
+- The main verb stays an **infinitive**, even in the past: *Wir mussten lange **arbeiten*** (not *gearbeitet*).
+- Modal verbs in the past use the **simple past** (*konnte*), not the perfect tense.
+
+---
+
+## 4. Perfect tense
+
+**haben/sein** (position 2) + **past participle** (end)
+
+| Verb type | Participle | Example |
+|---|---|---|
+| regular | ge- … -t | lernen → **gelernt** |
+| irregular | ge- … -en (often a vowel change) | schreiben → **geschrieben** |
+| separable | prefix + **ge** + stem | umziehen → um**ge**zogen |
+| *be-, ver-, er-, ent-, ge-, zer-*, and *-ieren* | **no ge-** | vergessen → **vergessen**, studieren → **studiert** |
+
+**sein** is used for: movement from A to B (*gehen, fahren, umziehen, ankommen*), change of state (*aufstehen, werden, durchfallen*), and *sein, bleiben, passieren*.
+Everything else, **including all reflexive verbs**, uses **haben**.
+
+**sein / haben** in the past → simple past: ich **war**, ich **hatte**.
+
+---
+
+## 5. Imperative
+
+| | machen | antworten | sein |
+|---|---|---|---|
+| **du** | Mach! | Antworte! | **Sei!** |
+| **ihr** | Macht! | Antwortet! | **Seid!** |
+| **Sie** | Machen Sie! | Antworten Sie! | **Seien Sie!** |
+
+For *du*: take the *du* form and remove *du* and *-st* (du nimmst → **Nimm!**, du hilfst → **Hilf!**).
+
+---
+
+## 6. Cases at a glance
+
+| | Subject (nominative) | Object (accusative) | Dative |
+|---|---|---|---|
+| masculine | **der** / er | **den** / **ihn** | dem / ihm |
+| feminine | die / sie | die / sie | der / ihr |
+| neuter | das / es | das / es | dem / ihm |
+| plural | die / sie | die / sie | den + **-n** / ihnen |
+
+- **Only masculine words change** in the accusative: *Ich empfehle **den** Kurs. Ich finde **ihn** gut.*
+- **Dative plural adds -n:** mit den Freunde**n**, an Seminare**n**
+- **gefallen / Spaß machen + dative** (the thing is the subject): *Das Studium **gefällt mir**. Der Kurs **macht ihr** Spaß.*
+- **Wo?** (location) → **an der / bei der / in der** + dative. **Wohin?** (direction) → **zur / zum / nach**.
+
+---
+
+## 6b. Verbs with prepositions
+
+Some verbs always come with a fixed preposition. **Learn them as one unit: verb + preposition + case.** The preposition often differs from English (*warten **auf*** = wait **for**).
+
+| Verb | + case | Example |
+|---|---|---|
+| warten **auf** | Akk. | Ich warte **auf den** Bus. |
+| hoffen **auf** | Akk. | Ich hoffe **auf einen** sicheren Arbeitsplatz. |
+| sich freuen **auf** (future) | Akk. | Ich freue mich **auf das** Wochenende. |
+| sich freuen **über** (now/past) | Akk. | Ich freue mich **über das** Geschenk. |
+| sich vorbereiten **auf** | Akk. | Ich bereite mich **auf die** Prüfung vor. |
+| sprechen / reden **über** | Akk. | Wir sprechen **über das** Gehalt. |
+| lachen **über** | Akk. | Wir lachen **über den** Witz. |
+| sich ärgern **über** | Akk. | Er ärgert sich **über den** Lärm. |
+| denken **an** | Akk. | Ich denke **an dich**. |
+| sich erinnern **an** | Akk. | Ich erinnere mich **an den** Urlaub. |
+| sich interessieren **für** | Akk. | Ich interessiere mich **für** Musik. |
+| sich kümmern **um** / bitten **um** | Akk. | Er kümmert sich **um das** WLAN. |
+| träumen **von** | Dat. | Ich träume **von einem** Haus. |
+| erzählen **von** | Dat. | Sie erzählt **von ihrer** Reise. |
+| sprechen **mit** / anfangen **mit** | Dat. | Ich spreche **mit dem** Chef. |
+| fragen **nach** / suchen **nach** | Dat. | Er fragt **nach dem** Weg. |
+| teilnehmen **an** | Dat. ⚠️ | Ich nehme **an dem** Kurs teil. |
+| Angst haben **vor** | Dat. ⚠️ | Ich habe Angst **vor der** Prüfung. |
+
+**Case shortcut:** **von, mit, nach, zu, bei, aus** → always **dative**. **auf, über, an, für, um** → in these verbs almost always **accusative** (exceptions: *teilnehmen an*, *Angst vor*).
+
+**Asking and answering:**
+
+| | Thing | Person |
+|---|---|---|
+| Question | **Wo(r) + prep.:** **Worauf** wartest du? **Wovon** träumst du? **Worüber** lacht ihr? | **Prep. + wen/wem:** **Auf wen** wartest du? **Von wem** träumst du? |
+| Short answer | **Da(r) + prep.:** Ich warte **darauf**. Ich träume **davon**. | **Prep. + pronoun:** Ich warte **auf ihn**. Ich träume **von ihr**. |
+
+Add an **r** when the preposition starts with a vowel: wo**r**auf, da**r**über, da**r**an (but: wovon, damit, danach).
+
+---
+
+## 6c. Comparing: comparative, superlative, als / wie
+
+| | Form | Example |
+|---|---|---|
+| Comparative | adjective + **-er** + **als** | Ein Auto ist schnell**er als** ein Fahrrad. |
+| Equal | **(genau)so** + adjective + **wie** | Der Tisch ist **genauso** teuer **wie** der Sessel. |
+| Not equal | **nicht so** + adjective + **wie** | Die Haltestelle ist **nicht so** nah, **wie** sie gehofft hat. |
+| Superlative (after a verb) | **am** + adjective + **-sten** | Das Flugzeug ist **am** schnell**sten**. |
+| Superlative (before a noun) | **der/die/das** + adjective + **-ste** | das schnell**ste** Auto, meine best**en** Freunde |
+
+**Spelling rules**
+- **-d, -t, -s, -ß, -sch, -z** → **-esten**: am heiß**esten**, am laut**esten**. But **-end** → **-sten**: am spannen**dsten**.
+- **-el** and **-er** drop the **e**: dunkel → dunk**ler**, teuer → teu**rer**.
+- **Short adjectives with a/o/u often add an umlaut:** alt → **ä**lter, jung → j**ü**nger, stark → st**ä**rker, schwach → schw**ä**cher, scharf → sch**ä**rfer, gesund → ges**ü**nder, groß → gr**ö**ßer.
+- **Irregular:** gut – **besser** – am **besten** · viel – **mehr** – am **meisten** · gern – **lieber** – am **liebsten** · hoch – **höher** – am **höchsten** · nah – **näher** – am **nächsten**
+
+**Comma:** only when a full clause with a verb follows: *Es ist heller**,** als sie erwartet **hat**.* But: *Es ist heller als gestern.* (no comma)
+
+**Compare like with like:** *Das Wetter ist hier schöner als **in** Deutschland* (not *als Deutschland*).
+
+---
+
+## 6d. Question words: wer / wen / wem
+
+| Question | Case | Answer tells you | Example |
+|---|---|---|---|
+| **Wer?** | nominative (subject) | *Mein neuer Mitbewohner.* | **Wer** ist Leo? |
+| **Wen?** | accusative (object) | *Ein paar Kommilitonen.* | **Wen** trefft ihr? |
+| **Wem?** | dative | *Meinem neuen Mitbewohner.* | **Wem** gehören die Schuhe? |
+| **Wo? / Wohin? / Woher?** | place / direction / origin | *Auf dem Tisch. / In die Mensa. / Aus Italien.* | |
+
+**Trick:** look at the article in the answer. *mein* → wer, *meinen* → wen, *meinem* → wem.
+**Dative verbs** take **wem**: gehören, helfen, gefallen, danken, antworten.
+
+---
+
+## 6e. Infinitive as an instruction (signs, labels, recipes)
+
+No subject; the infinitive goes **at the end**; **nicht** goes just before it.
+> Bitte im gesamten Gebäude **nicht rauchen**! · Vor dem Öffnen gut **schütteln**! · Einfahrt freihalten!
+
+**Verbs that take a second infinitive** (like modal verbs): *gehen, kommen, bleiben, hören, sehen, lassen*
+> Ich **gehe** abends nicht gern **einkaufen**. · **Bleiben** Sie doch **sitzen**! · Ich **höre** meinen Sohn **schreien**.
+
+---
+
+## 7. Easily confused words
+
+| | Use for | Example |
+|---|---|---|
+| **viel** | uncountable things | viel Zeit, viel Arbeit, viel zu tun |
+| **viele** | countable plurals | viele Freunde, viele Prüfungen |
+| **sehr** | adjectives and feelings ("very") | sehr schön, er liebt sie sehr |
+| **lange** | duration (*Wie lange?*) | Wir haben **lange** gesucht. |
+| **sich fühlen** (ü) | to feel | Ich fühle mich nicht gut. |
+| **fehlen** (e) | to be missing | Du fehlst mir. |
+
+**ie or ei?** Say the **second** letter's English name: **ie** → "ee" (sp**ie**len, v**ie**l, stud**ie**ren). **ei** → "eye" (m**ei**n, k**ei**n, Fr**ei**zeit).
+
+**zu / nach / mit / bei + dative:** zu + dem = **zum**, zu + der = **zur** → *zur Arbeit, zur Party, zum Arzt*. *nach **dem** langen Flug*.
+
+**ss or ß:** **ss** after a short vowel (Fluss, Flüsse, küssen). **ß** after a long vowel or *ei, au, eu, äu, ie* (Fuß, Füße, heißen, außen).
+Trick: related words keep the same vowel length (Kuss → küssen, Fuß → Füße).
+
+---
+
+## 8. Check before you submit
+
+- [ ] **Modal verbs:** ich/er **kann, muss, darf, will, möchte**? (no *könne, müss, möcht*)
+- [ ] **weil / da / ob:** is the conjugated verb **at the end**?
+- [ ] **deshalb / trotzdem / Weil-clause first:** does the **verb come next**?
+- [ ] **Perfect tense:** participle at the end? **haben or sein**?
+- [ ] **Perspective:** does the answer match the question's person (*er → er*, *du → ich*)?
+- [ ] **"ich"** in lowercase in the middle of a sentence?
+- [ ] **man → er form:** man **braucht**, man **kann** (never *man brauchst*)?
+- [ ] **die Familie = singular:** meine Familie **hilft / hat / arbeitet**?
+- [ ] **ie or ei?** h**ie**r, m**ei**n, kl**ei**n, Fr**ei**zeit (say the second letter's English name)
+- [ ] **deshalb / trotzdem** introduce a whole main clause. They never start a sentence that then continues with the cause (*Deshalb muss ich sparen, verdiene ich wenig* ✗).
+- [ ] **Read it aloud slowly:** any extra letters (*werdern*, *Spracher*)?
+
+---
+
+## 9. Daily schedule (Mon–Fri, during the course)
+
+| Time | What | Minutes |
+|---|---|---|
+| 06:40 | ☕ **Anki** with breakfast (new cards + reviews) | 20 |
+| 07:00 – 08:15 | 💼 **Work, block 1** | 75 |
+| 08:30 – 12:00 | 🎓 **Class** | – |
+| 12:00 – 12:40 | 🍽 **Lunch** + **Easy German** episode (German subtitles) | 40 |
+| 12:40 – 13:30 | ✍️ **Homework**, while it's fresh. Send it to Claude for correction. | 50 |
+| 13:30 – 18:30 | 💼 **Work, block 2** | 300 |
+| 18:30 – 19:30 | 🏋️ **Gym** (Mon / Wed / Fri). Easy German podcast during warm-up or cardio. | 60 |
+| 18:30 – 21:00 | 👨‍👩‍👧 **Family** (Tue / Thu all evening; Mon / Wed / Fri from 19:30): no German homework, but talking about your day in German counts as a bonus! | – |
+| 21:00 – 21:15 | 🔁 **Read Claude's corrections** + add the quick-check answers | 15 |
+
+**Work:** 6¼ h. For an 8-hour day, extend block 2 to 20:15, move the gym to 06:00–07:00 (and Anki to the evening), and push family time back.
+**German outside class:** ~2 h. Homework is the priority. If time is tight, cut Easy German first, never the homework.
+**Gym:** 3 × 1 h on weekdays + Saturday morning = 4 sessions a week.
+
+### Weekend
+
+| Day | What | Minutes |
+|---|---|---|
+| **Saturday** | 🏋️ **Gym** in the morning. Then catch up on any unfinished homework, go through the week's corrections and redo the exercises you got wrong. One longer Easy German episode. | gym 60 + German 60–90 |
+| **Sunday** | Rest and family. **Anki only.** | 15–20 |
+
+### Anki settings
+
+- **New cards/day: 15.** Rule of thumb: daily reviews ≈ 10 × new cards, about 20 minutes a day. 20 new/day becomes 30+ minutes once the reviews pile up.
+- **Maximum reviews/day: 200** (fine, leave as is). **Do your reviews every day**, even if you skip new cards; that is what makes Anki work.
+- Busy or behind? Set new cards to **0** for a few days until the reviews are back under control.
+
+---
+
+## 10. Listening routine (10 minutes)
+
+1. Take **3–4 sentences** from a transcript.
+2. **Read them** first and look up unknown words.
+3. **Listen while reading** at 0.75x speed (VLC → Playback → Speed), twice.
+4. **Shadow:** play one sentence, pause, repeat it aloud. Twice.
+5. **Listen at normal speed** without the text, once.
+
+**Easy German:** start with German subtitles. Once you understand about 70%, try without them.
+
+## 11. Reading long texts
+
+1. **Read the task first** so you know what to look for.
+2. **Skim:** title, pictures, names, numbers. Who and what is it about?
+3. **Spot the easy words:**
+   - **International words** look like English: *registriert, Programm, System, Bürokratie, Mentor, akademisch*.
+   - **Split long nouns** into their parts: *Studenten|zahl* (student number), *Wohnungs|suche* (flat search), *Behörden|gänge* (office visits), *Semester|beginn* (semester start). The last part is the main word and decides the article.
+4. **Read paragraph by paragraph.** After each one, write one English sentence: what's it about?
+5. **Look up only the key words:** words in the questions and words that repeat. Guess the rest from context.
+6. **When answering from the text:** you can reuse its sentences, but cut them down to the key information and drop words that point elsewhere in the text (*deshalb, hier, sie, dort*).
+7. **Stuck?** Paste the text to Claude *after* your attempt for a glossary and paragraph summaries.
+
+## 12. Tests: reading and writing
+
+### Reading test (multiple choice)
+1. **Read the questions first**, then the text. You then know what to look for.
+2. **Keep track of who does what.** Underline the names. Many wrong answers swap the people (*Anja* is sad, *Klara* is furious).
+3. **The answer must be in the text.** If an option adds something the text doesn't say (*"she wants to buy a new computer"*), it's wrong, even if it sounds logical.
+4. **Check numbers and time words exactly:** *fast* (almost) ≠ *über* (over), *übermorgen* (the day after tomorrow) = in 2 days.
+5. **Gap attached to a word** (*ihr___*) = write only the **ending** (*-em*).
+
+### Writing test (describe a person, an email…)
+- **Every bullet point = 2 sentences.** The bullet points are your plan. A missing point loses *Inhalt* marks.
+- **Aim for 80–100 words.** Too short = weak *Inhalt* and *Wortschatz*.
+- **Show 3–4 structures from the chapter:** *weil / obwohl / deshalb / trotzdem*, a comparative or superlative, a modal verb, the perfect tense.
+- **Use phrases you are sure of.** Don't translate from English word by word (*bekommen* ≠ become → *werden*).
+- **Leave 3 minutes to proofread** with the checklist in section 8: verb position, cases after prepositions (*in einer WG, mit drei anderen*), articles (*das Essen*), ie/ei.
+
+**Template: describing a person**
+> Das ist … . Er/Sie ist … Jahre alt und kommt aus … . Er/Sie studiert … an der Universität … , weil … . Er/Sie wohnt in einer WG / im Studentenwohnheim / bei den Eltern in … . Die Miete ist … , aber … . Mittags isst er/sie in der Mensa, obwohl … . Am liebsten lernt er/sie in der Bibliothek, denn dort ist es … . In seiner/ihrer Freizeit … . Nach dem Studium möchte er/sie … werden. Er/Sie hofft / träumt davon, dass … .
