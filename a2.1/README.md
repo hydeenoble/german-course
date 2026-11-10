@@ -101,6 +101,20 @@ The **second verb part goes to the end** (the sentence bracket, *Satzklammer*):
 | Ich | **habe** | gestern lange | **gearbeitet**. (perfect tense) |
 | Ich | **rufe** | dich morgen | **an**. (separable verb) |
 
+### Middle-field order: TeKaMoLo
+After the verb, extra information follows this order: **Te**mporal (when?) → **Ka**usal (why?) → **Mo**dal (how?) → **Lo**kal (where / where to?).
+
+| Verb | Subject | **Te** wann? | **Ka** warum? | **Mo** wie? | **Lo** wo/wohin? | End |
+|---|---|---|---|---|---|---|
+| Ich **fahre** | | am Freitag | wegen der Zugausfälle | mit dem Auto | in die Stadt. | |
+| Er **kommt** | | | wegen der Bahnverspätung | unpünktlich | zu seinem Termin. | |
+| Wir **machen** | | dieses Jahr | wegen des Wetters | lieber | im Süden | **Urlaub**. |
+| Das Kind **ist** | | gerade eben | | ganz friedlich | in seinem Bett | **eingeschlafen**. |
+
+- Any one element can move to **position 1** (then the subject comes right after the verb): ***Dieses Jahr** machen wir … Urlaub.*
+- Fixed verb phrases stay **at the end** like a separable prefix: *Urlaub **machen**, Deutsch **lernen**, Fußball **spielen**, Rad **fahren**.*
+- Pronouns come straight after the verb, before TeKaMoLo: *Ich gebe **es dir** morgen.*
+
 ---
 
 ## 3. Modal verbs
@@ -132,7 +146,7 @@ The **second verb part goes to the end** (the sentence bracket, *Satzklammer*):
 | separable | prefix + **ge** + stem | umziehen → um**ge**zogen |
 | *be-, ver-, er-, ent-, ge-, zer-*, and *-ieren* | **no ge-** | vergessen → **vergessen**, studieren → **studiert** |
 
-**sein** is used for: movement from A to B (*gehen, fahren, umziehen, ankommen*), change of state (*aufstehen, werden, durchfallen*), and *sein, bleiben, passieren*.
+**sein** is used for: movement from A to B (*gehen, fahren, umziehen, ankommen*), change of state (*aufstehen, einschlafen, aufwachen, werden, durchfallen*), and *sein, bleiben, passieren*.
 Everything else, **including all reflexive verbs**, uses **haben**.
 
 **sein / haben** in the past → simple past: ich **war**, ich **hatte**.
@@ -166,6 +180,16 @@ For *du*: take the *du* form and remove *du* and *-st* (du nimmst → **Nimm!**,
 - **Wo?** (location) → **an der / bei der / in der** + dative. **Wohin?** (direction) → **zur / zum / nach**.
 
 ---
+
+### Two-way prepositions: Wo? → dative · Wohin? → accusative
+**an, auf, hinter, in, neben, über, unter, vor, zwischen**
+
+| Question | Case | der | die | das | Example |
+|---|---|---|---|---|---|
+| **Wo?** (location, no movement) | **dative** | **dem** (im, am) | **der** | **dem** (im, am) | Freiburg liegt **im** Schwarzwald. · Ich wohne **in der** Schillerstraße. |
+| **Wohin?** (movement to a place) | **accusative** | **den** | **die** | **das** (ins) | Wir fahren **in den** Schwarzwald. · Wir wandern **auf die** Zugspitze. |
+
+Verb pairs: *liegen / **legen***, *stehen / **stellen***, *sitzen / **setzen***, *hängen*, *sein / **gehen, fahren***. The first verb in each pair means **Wo? → dative**, the second **Wohin? → accusative**.
 
 ## 6b. Verbs with prepositions
 
@@ -250,6 +274,54 @@ No subject; the infinitive goes **at the end**; **nicht** goes just before it.
 > Ich **gehe** abends nicht gern **einkaufen**. · **Bleiben** Sie doch **sitzen**! · Ich **höre** meinen Sohn **schreien**.
 
 ---
+
+## 6f. Weather: sein / bleiben / werden
+
+| Verb | Meaning | Signal words | Example |
+|---|---|---|---|
+| **sein** | how it is / was | *heute, gestern* | *Gestern **war** es mies.* |
+| **bleiben** | no change | *so, die ganze Woche, weiterhin* | *Hoffentlich **bleibt** es nicht so.* |
+| **werden** | change (often future) | *morgen, bald, noch schlimmer, wärmer* | *Morgen **wird** es sonnig.* |
+
+**Weather verbs always have *es* as subject:** *Es regnet / schneit / hagelt / friert / donnert / blitzt.* Perfect: *Es **hat** den ganzen Tag **geregnet**.*
+
+| Noun | Adjective | Verb |
+|---|---|---|
+| die Sonne | sonnig | scheinen (*Die Sonne scheint.*) |
+| der Regen | regnerisch | regnen |
+| der Schnee | – | schneien |
+| der Wind | windig | wehen |
+| die Wolke | bewölkt / wolkig | – |
+| der Sturm | stürmisch | stürmen |
+| das Gewitter | gewittrig | donnern, blitzen |
+| der Nebel | neblig | – |
+| der Frost | – | frieren |
+
+## 6g. dass-clauses, with and without *dass*
+
+| Type | Example | Verb |
+|---|---|---|
+| with *dass* | Ich denke, **dass** du nicht ins Freibad fahren **solltest**. | at the **end** |
+| without *dass* | Ich denke, du **solltest** nicht ins Freibad fahren. | **position 2**, a normal main clause |
+
+- Without *dass*, the clause starts with the **subject** (or another element), and the verb comes **second**: *Ich glaube, **die Meteorologen irren sich**.* Not: *Ich glaube, irren sich…*
+- This only works after verbs of **thinking or saying**: *denken, glauben, finden, meinen, hoffen, vermuten, wissen, sagen, wetten, sicher sein*.
+- **Keep *dass*** after *Es gefällt mir, …*, *Es ist wichtig, …*, and usually after a negation (*Ich glaube **nicht**, dass…*).
+- Giving an opinion: *Ich finde / denke / glaube, dass…* · ***Meiner Meinung nach*** *ist Jülich klein.* (Pos. 1, so the verb comes next.)
+
+## 6h. Articles with places: der Rhein, die Türkei, in der Schillerstraße
+
+| Category | Article? | Examples |
+|---|---|---|
+| Most countries and cities | **no article** | in / Deutschland, aus / Tunesien, in / Freiburg |
+| Some countries | **always an article** | **die** Türkei, **die** Schweiz, **der** Irak, **der** Iran, **die** USA (Pl.), **die** Niederlande (Pl.) → in **der** Türkei, aus **den** USA |
+| Rivers | article | **der** Rhein, **der** Main, **der** Neckar · most others feminine: **die** Donau, **die** Elbe |
+| Mountains, regions | article | **die** Zugspitze, **der** Schwarzwald → **im** Schwarzwald |
+| Streets | **always an article** | Ich wohne **in der** Schillerstraße. |
+| Unique things | definite article | **die** Sonne, **die** Erde, **der** Mond |
+| Compass directions | article | **im** Norden, von Süden nach Norden (no article after *von/nach*) |
+| Plurals in general | no article | / Flüsse sind wichtig. |
+| Jobs after *sein/werden* | no article | Er ist / Tourismusmanager. |
 
 ## 7. Easily confused words
 
