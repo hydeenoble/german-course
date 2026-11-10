@@ -554,7 +554,6 @@ der Liebeskummer	heartache	Kap11
 schreien – hat geschrien	to scream, to shout	Kap11 Verb
 Keine Ahnung!	No idea!	Kap11 Phrase
 werden – wurde – ist geworden	to become (NOT bekommen!)	Verb Grammatik
-bekommen – hat bekommen	to get, to receive (false friend: NOT "become")	Verb Grammatik
 Er möchte in Zukunft Detektiv werden.	He wants to become a detective in the future. (job after werden: no article)	Phrase Grammatik
 in Zukunft	in (the) future (no article)	Phrase
 Das Essen schmeckt mir (nicht).	I (don't) like the food. (schmecken + dative)	Phrase Grammatik
@@ -585,3 +584,193 @@ Sie träumt davon, als Ärztin zu arbeiten.	She dreams of working as a doctor. (
 der Arzt / die Ärztin	doctor (m/f)	Kap10
 die Leute (Pl.) / die Menschen (Pl.)	people (nouns: always a capital letter)	Grammatik
 Sie hilft gern anderen Menschen.	She likes helping other people. (helfen + dative plural)	Phrase Grammatik
+TeKaMoLo	order after the verb: Temporal (when) – Kausal (why) – Modal (how) – Lokal (where)	Grammatik
+Ich fahre am Freitag wegen der Zugausfälle mit dem Auto in die Stadt.	I'm driving into town on Friday because of the train cancellations. (Te-Ka-Mo-Lo)	Grammatik Phrase
+Wir machen dieses Jahr lieber im Süden Urlaub.	This year we'd rather go on holiday in the south. (Urlaub at the end)	Grammatik Phrase
+Urlaub machen	to go on holiday	Kap11 Phrase
+im Süden / im Norden	in the south / in the north (im = in dem)	Kap11 Grammatik
+einschlafen – ist eingeschlafen	to fall asleep (sein!)	Kap11 Verb
+aufwachen – ist aufgewacht	to wake up (sein!)	Verb
+Wir sind mit der U-Bahn gefahren.	We went by underground. (fahren → sein)	Grammatik Phrase
+…, weil wir zu lange geschlafen haben.	…because we slept too long. (Perfekt in weil-clause: haben at the very end)	Grammatik Phrase
+unpünktlich	not on time, late	Kap11 Adjektiv
+der Zugausfall, -fälle	train cancellation	Kap11
+die Jahreszeit, -en	season	Kap11
+der Frühling	spring	Kap11
+der Sommer	summer	Kap11
+der Herbst	autumn	Kap11
+der Winter	winter	Kap11
+im Frühling / im Sommer	in spring / in summer (im!)	Kap11 Grammatik
+kühl	cool	Kap11 Adjektiv
+stürmisch	stormy	Kap11 Adjektiv
+das Gewitter, -	thunderstorm	Kap11
+der Sturm, Stürme	storm	Kap11
+der Regen / regnen	rain / to rain	Kap11
+Es hat den ganzen Tag geregnet.	It rained all day.	Kap11 Phrase
+der Schnee / schneien	snow / to snow	Kap11
+Es friert. (frieren)	It's freezing.	Kap11 Verb
+glatt	slippery (roads), smooth	Kap11 Adjektiv
+bewölkt	cloudy	Kap11 Adjektiv
+heiter	fair, bright (weather); cheerful	Kap11 Adjektiv
+die Wolke, -n	cloud	Kap11
+die Windböe, -n	gust of wind	Kap11
+trocken / die Trockenheit	dry / drought	Kap11
+die Höchsttemperatur / die Tiefsttemperatur	maximum / minimum temperature	Kap11
+blühen	to bloom	Kap11 Verb
+reif	ripe	Kap11 Adjektiv
+das Blatt, Blätter	leaf	Kap11
+bunt	colourful	Kap11 Adjektiv
+der Wetterbericht / die Wettervorhersage	weather report / forecast	Kap11
+Wie wird das Wetter morgen?	What will the weather be like tomorrow? (werden = change)	Kap11 Phrase
+Hoffentlich bleibt es nicht so.	Hopefully it won't stay like this. (bleiben = no change)	Kap11 Phrase
+Kopf hoch!	Chin up!	Kap11 Phrase
+mies	lousy, rotten	Kap11 Adjektiv
+der Kunde, -n / die Kundin, -nen	customer (Pl. die Kunden)	Kap11
+das Ufer, -	bank, shore	Kap11
+das Treibhaus, -häuser	greenhouse	Kap11
+der Treibhauseffekt	greenhouse effect	Kap11
+die Kohle, -n	coal	Kap11
+das Öl	oil	Kap11
+das Gas, -e	gas	Kap11
+das Kohlendioxid (CO2)	carbon dioxide	Kap11
+die Scheibe, -n	pane (of glass); slice	Kap11
+die Flut, -en / das Hochwasser	flood	Kap11
+überfluten	to flood (water flows over the land)	Kap11 Verb
+der Klimawandel	climate change	Kap11
+die Erderwärmung	global warming	Kap11
+wirtschaftliche Verluste (Pl.)	economic losses	Kap11
+verbrennen – hat verbrannt	to burn	Kap11 Verb
+weltweit	worldwide	Kap11 Adjektiv
+gleich bleiben – ist gleich geblieben	to stay the same	Kap11 Verb
+ansteigen – ist angestiegen	to rise, to increase	Kap11 Verb
+zunehmen – hat zugenommen	to increase	Kap11 Verb
+die Wetterlage, -n	weather situation	Kap11
+der Regenfall, -fälle	rainfall	Kap11
+kräftig	strong, powerful	Kap11 Adjektiv
+der Zeitraum, -räume	period of time	Kap11
+die Menge, -n	amount, quantity	Kap11
+die Folge, -n	consequence	Kap11
+der Bauer / der Landwirt	farmer	Kap11
+hinein / hinaus	in(to) / out (away from the speaker)	Kap11 Grammatik
+Die Wärme kommt in den Raum hinein, aber nicht wieder hinaus.	The heat gets into the room but can't get out again.	Kap11 Phrase
+sich aufheizen – hat sich aufgeheizt	to heat up	Kap11 Verb
+dadurch	as a result, because of that	Kap11
+zerstören – hat zerstört	to destroy	Kap11 Verb
+beschädigen – hat beschädigt	to damage	Kap11 Verb
+verursachen – hat verursacht	to cause	Kap11 Verb
+ausgleichen – hat ausgeglichen	to balance out, to compensate	Kap11 Verb
+importieren / exportieren	to import / to export	Kap11 Verb
+der Bach, Bäche	stream, brook	Kap11
+über die Ufer steigen	to burst its banks	Kap11 Phrase
+im Durchschnitt	on average	Kap11 Phrase
+um 0,6 Grad steigen	to rise by 0.6 degrees (um = by)	Kap11 Grammatik
+die Glasscheibe, -n	pane of glass	Kap11
+das Unwetter, -	severe weather, storm	Kap11
+gefährlich	dangerous	Adjektiv
+die Sonne, -n	sun	Kap11 Wetter
+der Sonnenschein	sunshine	Kap11 Wetter
+regnerisch	rainy	Kap11 Adjektiv Wetter
+Es regnet.	It's raining.	Kap11 Wetter
+der Schauer, -	shower (of rain)	Kap11 Wetter
+der Niederschlag, -schläge	precipitation (rain, snow, hail)	Kap11 Wetter
+der Blitz, -e	lightning	Kap11 Wetter
+blitzen – es blitzt	there is lightning	Kap11 Verb Wetter
+der Donner, -	thunder	Kap11 Wetter
+donnern – es donnert	to thunder	Kap11 Verb Wetter
+gewittern – es gewittert	there is a thunderstorm	Kap11 Verb Wetter
+stürmen – es stürmt	it's stormy, a storm is blowing	Kap11 Verb Wetter
+wolkig	cloudy	Kap11 Adjektiv Wetter
+bedeckt	overcast	Kap11 Adjektiv Wetter
+Es schneit.	It's snowing.	Kap11 Wetter
+die Glätte	slippery conditions (ice on roads)	Kap11 Wetter
+der Eisregen	freezing rain	Kap11 Wetter
+das Glatteis	black ice	Kap11 Wetter
+der Nebel	fog	Kap11 Wetter
+neblig	foggy	Kap11 Adjektiv Wetter
+der Wind, -e	wind	Kap11 Wetter
+windig	windy	Kap11 Adjektiv Wetter
+wehen – der Wind weht	to blow	Kap11 Verb Wetter
+die Windrichtung, -en	wind direction	Kap11 Wetter
+die Windgeschwindigkeit, -en	wind speed	Kap11 Wetter
+mäßig	moderate	Kap11 Adjektiv Wetter
+schwacher / mäßiger / starker Wind	light / moderate / strong wind	Kap11 Phrase Wetter
+der Hagel / hageln	hail / to hail	Kap11 Wetter
+die Himmelsrichtung, -en	point of the compass (N, S, E, W)	Kap11 Wetter
+der Norden – nördlich	north – northern	Kap11 Wetter
+der Osten – östlich	east – eastern	Kap11 Wetter
+der Süden – südlich	south – southern	Kap11 Wetter
+der Westen – westlich	west – western	Kap11 Wetter
+der Nordosten – nordöstlich	northeast – northeastern	Kap11 Wetter
+der Nordwesten – nordwestlich	northwest – northwestern	Kap11 Wetter
+der Südosten – südöstlich	southeast – southeastern	Kap11 Wetter
+der Südwesten – südwestlich	southwest – southwestern	Kap11 Wetter
+im Norden / aus dem Westen / nach Osten	in the north / from the west / to the east	Kap11 Grammatik Wetter
+südlich der Donau	south of the Danube (+ genitive)	Kap11 Phrase Wetter
+das Grad, -e (°C)	degree (Celsius); 20 Grad (no plural -e after numbers)	Kap11 Wetter
+Es sind 25 Grad.	It's 25 degrees.	Kap11 Phrase Wetter
+minus 5 Grad / 5 Grad unter null	minus 5 degrees	Kap11 Phrase Wetter
+sinken – ist gesunken	to sink, to drop (temperature)	Kap11 Verb Wetter
+fallen – ist gefallen	to fall	Kap11 Verb Wetter
+Die Temperatur steigt.	The temperature is rising.	Kap11 Phrase Wetter
+erreichen – hat erreicht	to reach (Die Temperatur erreicht 30 °C.)	Kap11 Verb Wetter
+die Hitze	heat	Kap11 Wetter
+die Hitzewelle, -n	heatwave	Kap11 Wetter
+die Kälte	cold (noun)	Kap11 Wetter
+schwül	humid, muggy	Kap11 Adjektiv Wetter
+die Luftfeuchtigkeit	humidity	Kap11 Wetter
+die Dürre, -n	drought (severe)	Kap11 Wetter
+das Klima	climate	Kap11 Klima
+der Klimaschutz	climate protection	Kap11 Klima
+die Umwelt	environment	Kap11 Klima
+der Umweltschutz	environmental protection	Kap11 Klima
+umweltfreundlich	environmentally friendly	Kap11 Adjektiv Klima
+die erneuerbare Energie, -n	renewable energy	Kap11 Klima
+die Energie gewinnen	to generate energy	Kap11 Phrase Klima
+der Ausstoß (von CO2)	emission (of CO2)	Kap11 Klima
+die Atmosphäre	atmosphere	Kap11 Klima
+die Erde	the Earth	Kap11 Klima
+leugnen – hat geleugnet	to deny	Kap11 Verb Klima
+sich einig sein	to agree, to be in agreement	Kap11 Phrase Klima
+Wie ist das Wetter heute?	What's the weather like today?	Kap11 Phrase Wetter
+Es ist schön / schlecht / mies.	The weather is nice / bad / lousy.	Kap11 Phrase Wetter
+sich anfühlen – es fühlt sich … an	to feel (like) (Es fühlt sich wie 4 Grad an.)	Kap11 Verb Wetter
+die gefühlte Temperatur	"feels like" temperature	Kap11 Wetter
+Gefühlt sind es nur 4 Grad.	It feels like only 4 degrees.	Kap11 Phrase Wetter
+Ich glaube, die Meteorologen irren sich.	I think the meteorologists are wrong. (no dass → verb in position 2)	Grammatik Kap11
+uneingeleiteter dass-Satz	dass-clause without "dass": verb in position 2 (only after denken, glauben, finden, hoffen…)	Grammatik Kap11
+Mir gefällt, dass …	I like (the fact) that … (dass needed!)	Grammatik Phrase Kap11
+Meiner Meinung nach ist …	In my opinion … (verb comes next)	Phrase Kap11
+sich irren – hat sich geirrt	to be mistaken	Verb Kap11
+recht haben / recht behalten	to be right / to be proven right	Phrase Kap11
+wetten – hat gewettet	to bet	Verb Kap11
+vorschlagen – hat vorgeschlagen	to suggest	Verb Kap11
+vermuten – hat vermutet	to suppose, to guess	Verb Kap11
+der Tropfen, -	drop	Kap11
+das Freibad, -bäder	outdoor swimming pool	Kap11
+eine ganze Menge	quite a lot	Phrase Kap11
+auf jeden Fall	definitely, in any case	Phrase Kap11
+der Rhein	the Rhine (der!)	Kap11 Grammatik
+die Donau	the Danube	Kap11
+der Fluss, Flüsse	river	Kap11
+fließen – ist geflossen	to flow	Verb Kap11
+die Schifffahrt	shipping, navigation	Kap11
+im Schwarzwald	in the Black Forest (der Schwarzwald)	Kap11 Grammatik
+die Zugspitze	Germany's highest mountain	Kap11
+auf die Zugspitze wandern	to hike up the Zugspitze (wohin → accusative)	Phrase Kap11
+der Mond, -e	moon	Kap11
+kreisen um + Akk.	to orbit, to circle around	Verb Kap11
+in der Türkei	in Turkey (die Türkei)	Kap11 Grammatik
+in der Schweiz	in Switzerland (die Schweiz)	Kap11 Grammatik
+der Irak / im Irak	Iraq / in Iraq	Kap11 Grammatik
+aus den USA / in den USA	from / in the USA (plural!)	Kap11 Grammatik
+in die USA fliegen	to fly to the USA	Kap11 Grammatik
+Ich wohne in der Schillerstraße.	I live on Schillerstraße. (streets: always "in der")	Grammatik Phrase
+der Wohnort, -e	place of residence (mein Wohnort)	Kap11
+das deutsche Kino	German cinema	Kap11
+mit Leuten sprechen	to talk to people (sprechen mit + Dativ, Pl. -n)	Phrase Grammatik
+Wechselpräpositionen	an, auf, hinter, in, neben, über, unter, vor, zwischen: Wo? → Dativ, Wohin? → Akkusativ	Grammatik
+Freiburg liegt im Schwarzwald.	Freiburg is in the Black Forest. (Wo? → Dativ: in dem)	Grammatik Phrase
+Wir fahren in den Schwarzwald.	We're going to the Black Forest. (Wohin? → Akkusativ)	Grammatik Phrase
+liegen / legen	to lie (Wo? Dativ) / to lay, to put down (Wohin? Akk.)	Verb Grammatik
+stehen / stellen	to stand (Wo? Dativ) / to put upright (Wohin? Akk.)	Verb Grammatik
+sitzen / setzen	to sit (Wo? Dativ) / to set, to sit down (Wohin? Akk.)	Verb Grammatik
