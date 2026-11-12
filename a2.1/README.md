@@ -323,6 +323,33 @@ No subject; the infinitive goes **at the end**; **nicht** goes just before it.
 | Plurals in general | no article | / Flüsse sind wichtig. |
 | Jobs after *sein/werden* | no article | Er ist / Tourismusmanager. |
 
+## 6i. zu-infinitive (Infinitivsatz)
+
+**Structure:** main clause**,** … **zu** + infinitive (at the end).
+
+| Verb type | zu-infinitive | Example |
+|---|---|---|
+| normal | **zu** kochen | Er schlägt vor, heute **zu kochen**. |
+| separable | prefix + **zu** + verb (one word) | an**zu**rufen, ab**zu**sagen, um**zu**ziehen, zurück**zu**rufen |
+| with a modal | … **zu können / zu müssen** | Ich hoffe, die Prüfung bestehen **zu können**. |
+| past (perfect) | participle + **zu haben / zu sein** | Die Polizei bedauert, den Hacker nicht gefunden **zu haben**. |
+| two actions | each one gets **zu** | …, mich **anzurufen** und die Verabredung **abzusagen**. |
+
+**Which verb is conjugated?** In tasks like *vorhaben // umziehen*, the **first** verb is conjugated (position 2). The **second** becomes the zu-infinitive at the end:
+*Familie Schuster **hat vor**, nach Magdeburg **umzuziehen**.*
+
+**Typical trigger words:**
+- **Verbs:** anfangen, aufhören, vergessen, versuchen, hoffen, planen, vorhaben, versprechen, vorschlagen, drohen, ankündigen, bedauern, fürchten, hassen, sich freuen
+- **Nouns:** die Möglichkeit, die Absicht, die Erlaubnis, die Zeit, die Lust
+- **Adjectives:** Es ist wichtig / schön / verboten / teuer…, Ich finde es super…, Ich bin es gewohnt…
+
+**zu-infinitive or dass?** Use the zu-infinitive only when the **subject is the same** in both parts (or the person is already in the main clause):
+- *Er hofft, dass **er** die Prüfung besteht.* → *Er hofft, die Prüfung zu bestehen.* ✅
+- *Es ist schön, dass **du** kommst.* → no zu-infinitive (*du* isn't in the main clause) ❌
+- **Not with modal verbs:** *Ich will kochen* (never *zu kochen*).
+
+**Comma:** always put one before the zu-infinitive. It's never wrong, and it's required after a noun or *es* (*die Möglichkeit, … / Ich bin es gewohnt, …*).
+
 ## 7. Easily confused words
 
 | | Use for | Example |
@@ -392,15 +419,29 @@ Trick: related words keep the same vowel length (Kuss → küssen, Fuß → Fü�
 
 ---
 
-## 10. Listening routine (10 minutes)
+## 10. Listening plan
 
-1. Take **3–4 sentences** from a transcript.
-2. **Read them** first and look up unknown words.
-3. **Listen while reading** at 0.75x speed (VLC → Playback → Speed), twice.
-4. **Shadow:** play one sentence, pause, repeat it aloud. Twice.
-5. **Listen at normal speed** without the text, once.
+### A. Intensive listening: 15 min, Mon–Fri (the part that builds skill)
+Use **A2 material with a transcript**, ideally the **Kursbuch/Zwischenmodul audio** (same speakers and style as the tests). Alternatives: DW *Nicos Weg* (A2), DW *Langsam gesprochene Nachrichten*, *Super Easy German*.
+1. **Listen once without text** (1–2 min clip). Write down what you understood.
+2. **Dictation:** play 1 sentence, pause, **write it down**. Then compare with the transcript. This trains word boundaries and ie/ei.
+3. **Read the transcript** and mark what you missed. Was it an unknown word, a word you know but didn't recognise, or speed?
+4. **Shadow** 3–4 sentences: play, pause, repeat aloud.
+5. **Listen again without text.** It should now sound clear.
 
-**Easy German:** start with German subtitles. Once you understand about 70%, try without them.
+### B. Extensive listening: as much as you like (gym, car, cooking)
+Easy German, podcasts, the radio. This builds your ear for speed and rhythm, but **on its own it won't fix test results**.
+
+### C. Listening tests
+1. **Read all questions before listening.** Underline key words and **predict** what kind of answer comes (a number, a place, a reason).
+2. **The audio uses different words from the questions** (synonyms): *Landwirte* ↔ *Bauern*, *verursachen* ↔ *kosten*. Listen for the *meaning*.
+3. **Watch for traps:** negations (*nicht, kein, nie*), numbers, *fast* vs *über*, and who says what.
+4. **First listen:** answer what you can. **Second listen:** check, and fill the gaps.
+5. **Don't stop at an unknown word.** Keep listening, because the answer often comes in the next sentence.
+6. **True/false:** if it isn't said, it's **F** (falsch).
+
+### D. Anki with audio
+Add `{{tts de_DE:Front}}` to the card template (Browse → Cards…). Every card will then be read aloud in German, so you hear each word as you learn it.
 
 ## 11. Reading long texts
 

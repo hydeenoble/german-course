@@ -774,3 +774,67 @@ Wir fahren in den Schwarzwald.	We're going to the Black Forest. (Wohin? → Akku
 liegen / legen	to lie (Wo? Dativ) / to lay, to put down (Wohin? Akk.)	Verb Grammatik
 stehen / stellen	to stand (Wo? Dativ) / to put upright (Wohin? Akk.)	Verb Grammatik
 sitzen / setzen	to sit (Wo? Dativ) / to set, to sit down (Wohin? Akk.)	Verb Grammatik
+zu-Infinitiv: separable verbs	anrufen → anzurufen, absagen → abzusagen, umziehen → umzuziehen (zu in the middle)	Grammatik Kap11
+zu-Infinitiv or dass?	zu-Infinitiv only if the subject is the same (Er hofft, die Prüfung zu bestehen.)	Grammatik Kap11
+Die Polizei bedauert, den Hacker nicht gefunden zu haben.	The police regret not having found the hacker. (past: participle + zu haben)	Grammatik Phrase Kap11
+Familie Schuster hat vor, nach Magdeburg umzuziehen.	The Schusters plan to move to Magdeburg.	Grammatik Phrase Kap11
+Meine Freundin hat vergessen, mich anzurufen.	My friend forgot to call me.	Grammatik Phrase Kap11
+Ich verspreche dir, dich morgen zurückzurufen.	I promise (you) to call you back tomorrow. (versprechen + Dativ)	Grammatik Phrase Kap11
+Ich bin es gewohnt, früh aufzustehen.	I'm used to getting up early.	Phrase Kap11
+Freut ihr euch auch, morgen zum Konzert zu gehen?	Are you also looking forward to going to the concert tomorrow?	Phrase Kap11
+versprechen – hat versprochen	to promise (jdm. etwas)	Verb Kap11
+das Versprechen, - / ein Versprechen einhalten	promise / to keep a promise	Kap11 Phrase
+drohen – hat gedroht	to threaten	Verb Kap11
+ankündigen – hat angekündigt	to announce	Verb Kap11
+bedauern – hat bedauert	to regret	Verb Kap11
+melden – hat gemeldet	to report	Verb Kap11
+fürchten – hat gefürchtet	to fear	Verb Kap11
+nachweisen – hat nachgewiesen	to detect, to prove	Verb Kap11
+vorhaben – hat vorgehabt	to plan, to intend	Verb Kap11
+die Absicht, -en	intention	Kap11
+die Erlaubnis, -se	permission	Kap11
+die Möglichkeit, -en	possibility, opportunity	Kap11
+es gewohnt sein	to be used to (it)	Phrase Kap11
+anfangen – hat angefangen	to begin, to start	Verb Kap11
+hassen – hat gehasst	to hate	Verb Kap11
+absagen – hat abgesagt	to cancel	Verb Kap11
+zurückrufen – hat zurückgerufen	to call back	Verb Kap11
+die Verabredung, -en	appointment, date (with friends)	Kap11
+abnehmen – hat abgenommen	to lose weight	Verb Kap11
+die Schlagzeile, -n	headline	Kap11
+der Redakteur, -e / die Redakteurin, -nen	editor	Kap11
+die Titelseite, -n	front page	Kap11
+das Sturmtief, -s	storm depression	Kap11
+der Schaden, Schäden	damage	Kap11
+der Verkehr	traffic	Kap11
+der Hagel	hail	Kap11
+die Sicht	visibility, view	Kap11
+der Blitzeinschlag, -schläge	lightning strike	Kap11
+Der Strom ist ausgefallen.	The power went out. (ausfallen)	Phrase Kap11
+der Lebensmittelskandal, -e	food scandal	Kap11
+das Gift, -e	poison	Kap11
+die Probe, -n	sample; rehearsal	Kap11
+der Gehalt (an + Dat.)	content, level (Dioxin-Gehalt)	Kap11
+das Gehalt, Gehälter	salary (das!)	Kap10
+sechsmal so hoch wie erlaubt	six times as high as permitted	Phrase Kap11
+das Umweltamt, -ämter	environmental agency	Kap11
+der Trojaner, -	Trojan (virus)	Kap11
+die Kontodaten (Pl.)	bank account details	Kap11
+warnen (vor + Dat.)	to warn (about)	Verb Kap11
+sich schützen vor + Dat.	to protect oneself from	Verb Kap11
+löschen – hat gelöscht	to delete	Verb Kap11
+der Empfänger, -	recipient	Kap11
+die Saison, -s	season (sport, tourism)	Kap11
+der Verein, -e	club	Kap11
+der Meister, -	champion; master craftsman	Kap11
+der Bezahlsender, -	pay-TV channel	Kap11
+die Live-Übertragung, -en	live broadcast	Kap11
+das Abonnement, -s	subscription	Kap11
+kündigen – hat gekündigt	to cancel (a contract, subscription); to resign	Verb Kap11
+der Gastwirt, -e	pub/restaurant owner	Kap11
+die Kneipe, -n	pub, bar	Kap11
+verärgert	annoyed	Adjektiv Kap11
+der Abschluss, Abschlüsse	qualification, degree	Kap11
+die Berufsausbildung, -en	vocational training	Kap11
+die Bildungspolitik	education policy	Kap11
+die Bundesregierung	federal government	Kap11
