@@ -350,6 +350,57 @@ No subject; the infinitive goes **at the end**; **nicht** goes just before it.
 
 **Comma:** always put one before the zu-infinitive. It's never wrong, and it's required after a noun or *es* (*die Möglichkeit, … / Ich bin es gewohnt, …*).
 
+## 6j. Indirect questions: dass, ob or a W-word?
+
+| Main clause expresses… | Use | Example |
+|---|---|---|
+| a **statement / fact** (*sagen, erzählen, hören, finden, wissen*) | **dass** | Lisa erzählt, **dass** sie in Nigeria war. |
+| a **yes/no question** or not knowing (*fragen, wissen wollen, unsicher sein, keine Ahnung haben*) | **ob** | Keine Ahnung, **ob** Leo heiratet. |
+| a **W-question** | **wer, was, wann, wo, wie, warum…** | Er fragt, **wann** der Zug fährt. |
+
+- Verb at the **end** in all three: *Kevin fragt, ob der Lehrer ein Auto **hat**.*
+- Keep the W-word from the direct question: ***Wie** wird das Wetter?* → *…, **wie** das Wetter morgen wird.* (Not *was*. German asks *Wie ist das Wetter / das Klima?*)
+- Polite questions: *Können Sie mir sagen, **wann** der Zug fährt?*
+
+## 6k. Time prepositions
+
+| Preposition | Used for | Example |
+|---|---|---|
+| **um** | clock time | **um** 7 Uhr |
+| **am** | days, dates, parts of the day | **am** Montag, **am** 3. September, **am** Morgen, **am** Wochenende |
+| **im** | months, seasons, years with *Jahr* | **im** Mai, **im** (letzten) Winter, **im** Jahr 2026 |
+| *(none)* | years, *letzten / nächsten* + time | 2026 · **letzten** Winter · **nächste** Woche |
+| **in** (+ Dat.) | from now into the future | **in** zwei Jahren (no article → *in*, not *im*) |
+| **vor** (+ Dat.) | in the past / before | **vor** zwei Jahren · **vor** dieser Reise |
+| **nach** (+ Dat.) | after | **nach** ein paar Tagen · **nach** dem Essen |
+| **seit** (+ Dat.) | since (and still true) | **seit** meiner Kindheit · **seit** 5 Jahren |
+| **von … bis** | from … to | **von** morgens **bis** abends · **von** Montag **bis** Freitag |
+| **ab** | from … onwards | **ab** Samstag |
+| **bis** | until | **bis** Samstag |
+| **für** (+ Akk.) | planned duration | **für** zwei Wochen |
+| **während** (+ Gen.) | during | **während** des Urlaubs |
+
+## 6l. Verb patterns: which cases does the verb need?
+The verb decides how many partners it has and in which case:
+
+| Pattern | Question | Verbs | Example |
+|---|---|---|---|
+| **N** | wer? | schlafen, gehen, kommen, wandern, aufstehen | *Ich schlafe.* |
+| **N + A** | wer? + wen/was? | sehen, essen, lernen, lieben, machen, wissen, singen, aufräumen, **fragen** | *Ich frage **dich**.* (fragen = **Akkusativ!**) |
+| **N + D** | wer? + wem? | helfen, gefallen, gehören, danken, antworten, schmecken | *Ich helfe **dir**.* |
+| **N + D + A** | wer? + wem? + was? | geben, schenken, sagen, zeigen, erklären, schicken, leihen | *Ich gebe **dir** einen Stift.* |
+| **N + N** | wer? + wer/was? | **sein, werden, bleiben, heißen** | *Ich bin **ein Mensch**. Sie wird **Ärztin**.* |
+
+- Many verbs can have **several patterns**: *Ich esse.* (N) · *Ich esse **einen Apfel**.* (N + A) · *Ich sage es.* (N + A) · *Ich sage **dir** die Wahrheit.* (N + D + A)
+- **Learn each verb with its pattern and an example sentence.**
+
+## 6m. Articles: when there is no article
+- **Indefinite plural has no article:** *ein Würstchen* → *(–) Würstchen*. *Es gibt / Würstchen, / Fleisch und / Salate.*
+- **Uncountable things** (*Fleisch, Geld, Zeit, Spaß, Wasser*): no *ein*. *Das macht / Spaß.*
+- **Fixed phrases:** *Ich habe / Geburtstag. · Ich habe / Zeit / Hunger / Angst.*
+- **Dates:** *Es ist **der** 13. August.* (der Tag, der August)
+- **After *sein / werden*:** nominative → *Das ist **ein** Samstag* (not *einen*).
+
 ## 7. Easily confused words
 
 | | Use for | Example |

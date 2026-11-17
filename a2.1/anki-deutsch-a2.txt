@@ -838,3 +838,66 @@ der Abschluss, Abschlüsse	qualification, degree	Kap11
 die Berufsausbildung, -en	vocational training	Kap11
 die Bildungspolitik	education policy	Kap11
 die Bundesregierung	federal government	Kap11
+dass / ob / W-Wort	statement → dass · yes/no question → ob · W-question → wann, wie, wo…	Grammatik Kap11
+Keine Ahnung, ob Leo heiratet.	No idea whether Leo is getting married. (not knowing → ob)	Grammatik Phrase Kap11
+Lisa erzählt, dass sie in ihrem Heimatland war.	Lisa says (tells) that she was in her home country. (statement → dass)	Grammatik Phrase Kap11
+Ich bin unsicher, wie das Wetter morgen wird.	I'm not sure what the weather will be like tomorrow. (Wie wird das Wetter?)	Grammatik Phrase Kap11
+Woher soll ich wissen, wie das Klima in Timbuktu ist?	How am I supposed to know what the climate in Timbuktu is like?	Phrase Kap11
+Kevin fragt, ob der Lehrer ein Auto hat.	Kevin asks whether the teacher has a car.	Grammatik Phrase Kap11
+die Geschwister (Pl.)	siblings	Kap11
+mit den Augen rollen	to roll one's eyes	Phrase Kap11
+genervt sein	to be annoyed	Phrase Kap11
+eine Frage beantworten / auf eine Frage antworten	to answer a question	Phrase Grammatik
+das Reisebüro, -s	travel agency	Kap11
+der Schirm, -e	umbrella	Kap11
+heiraten – hat geheiratet	to marry, to get married	Verb Kap11
+Klatsch und Tratsch	gossip	Phrase Kap11
+um 7 Uhr	at 7 o'clock (clock time: um)	Grammatik Zeit
+am Montag / am 3. September / am Morgen	on Monday / on 3 September / in the morning (am)	Grammatik Zeit
+im Mai / im Winter / im Jahr 2026	in May / in winter / in the year 2026 (im)	Grammatik Zeit
+letzten Winter / nächste Woche	last winter / next week (no preposition)	Grammatik Zeit
+in zwei Jahren	in two years (from now)	Grammatik Zeit
+vor zwei Jahren	two years ago	Grammatik Zeit
+nach ein paar Tagen	after a few days	Grammatik Zeit
+seit meiner Kindheit	since my childhood	Grammatik Zeit
+von morgens bis abends	from morning till night	Grammatik Zeit Phrase
+ab Samstag / bis Samstag	from Saturday on / until Saturday	Grammatik Zeit
+vor dieser Reise	before this trip	Grammatik Zeit
+die Kindheit	childhood	Kap12
+die Zeitverschiebung	time difference	Kap12
+losfliegen – ist losgeflogen	to take off, to set off (by plane)	Verb Kap12
+sich ernähren von + Dat.	to live on, to eat (as diet)	Verb Kap12
+werden: wird – wurde – ist geworden	to become (er wird, Perfekt with sein)	Verb Grammatik
+Computerspiele sind beliebter geworden.	Computer games have become more popular. (plural → sind)	Grammatik Phrase
+Die Hochzeit sollte schön werden.	The wedding was supposed to be beautiful. (past of sollen: sollte)	Grammatik Phrase
+die Hochzeit, -en	wedding	Kap12
+Ich habe Geburtstag.	It's my birthday. (no article!)	Phrase Grammatik
+Es ist der 13. August.	It's the 13th of August. (der!)	Phrase Grammatik
+die Feier, -n	party, celebration	Kap12
+die Grillparty, -s	barbecue party	Kap12
+das Würstchen, -	sausage	Kap12
+der Gemüsespieß, -e	vegetable skewer	Kap12
+die Überraschung, -en	surprise	Kap12
+sich kümmern um + Akk.	to take care of, to look after	Verb Kap12
+der Stehtisch, -e	standing table	Kap12
+rasen – ist gerast	to race, to fly by (time)	Verb Kap12
+sich an die Arbeit machen	to get down to work	Phrase Kap12
+Das macht Spaß.	That's fun. (no article)	Phrase
+Verb patterns	N (schlafen) · N+A (sehen) · N+D (helfen) · N+D+A (geben) · N+N (sein, werden, bleiben, heißen)	Grammatik
+fragen + Akk.	to ask (Ich frage dich. NOT dir!)	Verb Grammatik
+aufräumen – hat aufgeräumt	to tidy up (N + A: Ich räume das Zimmer auf.)	Verb
+Sie wird Ärztin.	She is becoming a doctor. (werden: N + N, no article)	Grammatik Phrase
+der Preis, -e	prize; price	Kap11
+die Preisverleihung, -en	award ceremony	Kap11
+verleihen – hat verliehen	to award; to lend	Verb Kap11
+vergeben – hat vergeben	to award, to give out	Verb Kap11
+der Gewinner, - / der Verlierer, -	winner / loser	Kap11
+nominieren – hat nominiert	to nominate	Verb Kap11
+die Kategorie, -n	category	Kap11
+die Jury, -s	jury, panel	Kap11
+das Publikum	audience	Kap11
+abstimmen – hat abgestimmt	to vote	Verb Kap11
+die Kurznachricht, -en	text message	Kap11
+kommerziell erfolgreich	commercially successful	Phrase Kap11
+das Preisgeld	prize money	Kap11
+der Auftritt, -e	performance, appearance	Kap11
