@@ -401,6 +401,80 @@ The verb decides how many partners it has and in which case:
 - **Dates:** *Es ist **der** 13. August.* (der Tag, der August)
 - **After *sein / werden*:** nominative → *Das ist **ein** Samstag* (not *einen*).
 
+## 6n. Genitive: whose? (Wessen?)
+
+The owner comes **after** the thing it owns: *der Trainer **der Mannschaft*** = the team's trainer.
+
+| | m | n | f | Pl |
+|---|---|---|---|---|
+| definite | **des** Vater**s** | **des** Kind**es** | **der** Mutter | **der** Eltern |
+| indefinite / possessive | mein**es** Bruder**s** | mein**es** Baby**s** | mein**er** Schwester | mein**er** Geschwister |
+
+**Shortcut:** masculine and neuter **-es** on the article, **+ -s/-es** on the noun. Feminine and plural **-er** on the article, **nothing** on the noun.
+- **-es** on the noun: always after **s, ß, x, z, tz** (*des Arztes, des Bosses, des Hauses*), and usually after one syllable (*des Freundes, des Sohnes, des Kindes*).
+- **n-nouns** take **-n**, not -s: *des Nachbar**n**, des Student**en**, des Kunde**n***.
+- **Names:** *Tims Laptop, Christines Tablet*. Names ending in -s/-x/-z take an apostrophe: *Thomas' Tablet, Justus' Laptop*.
+- **Question:** ***Wessen** Stift ist das?* – *Das ist der Stift **des Lehrers**.*
+- **Spoken alternative:** *von* + dative (*das Auto **von meinen** Eltern*). If the task says *"mit Genitiv"*, don't use *von*.
+
+## 6o. schon / noch / erst
+
+| Word | Meaning | Example |
+|---|---|---|
+| **schon** | earlier or more than expected; already | Es ist **schon** 22 Uhr. Ich bin **schon** lange verheiratet. |
+| **erst** | later or less than expected; only, not until | Der Zug kommt **erst** um 21 Uhr. Es ist **erst** 6 Uhr. |
+| **noch** | still (continues) | Ich habe **noch** Lust. Die Leute warten **noch**. |
+| **noch nicht** | not yet | Der Zug ist **noch nicht** da. |
+| **nicht mehr** | no longer | Ich habe **keine** Lust **mehr**. |
+
+**Opposites:** *schon* ↔ *erst* · *schon* ↔ *noch nicht* · *noch* ↔ *nicht mehr / kein … mehr*.
+
+## 6p. Polite requests (Konjunktiv II)
+| Form | Example |
+|---|---|
+| **würde** + infinitive | Ich **würde** mich gern **anmelden**. |
+| **hätte** gern | Ich **hätte** gern Informationen über Minijobs. |
+| **könnte** + infinitive | **Könnten** Sie mir bitte **helfen**? |
+| **wäre** | **Wäre** es möglich, einen Termin **zu** bekommen? |
+| **dürfte** | **Dürfte** ich kurz etwas fragen? |
+
+⚠️ **würde** always needs a second verb at the end: ~~Ich würde gern einen Termin.~~ → Ich **würde** gern einen Termin **machen**. With only a noun, use **hätte**: Ich **hätte** gern einen Termin.
+
+## 6q. n-Deklination (der Student → den Studenten)
+A small group of **masculine** nouns adds **-(e)n** in every form **except the nominative singular**.
+
+**Question 1: is it an n-noun?** Almost only **masculine** nouns, in three groups:
+
+| Group | Examples |
+|---|---|
+| **A** masculine, ends in **-e**, people/animals | der Junge, Kollege, Kunde, Experte, Zeuge, Neffe, Postbote, Kommilitone, Ire, Schotte, Franzose · der Löwe, Affe, Hase, Rabe, Ochse, Drache |
+| **B** foreign endings **-ant, -ent, -ist, -at, -oge, -graf, -soph** | der Lieferant, Demonstrant, Musikant, Elefant · Student, Präsident, Dirigent · Journalist, Polizist, Artist, Pianist, Flötist · Soldat · Biologe · Fotograf, Seismograf · Philosoph |
+| **C** memorise | der **Mensch**, **Herr**, **Nachbar**, **Bär**, **Prinz**, **Held**, **Bauer** |
+
+❌ **Never n-nouns:** feminine and neuter nouns (die Aufgabe, das Problem, das Gespräch, die Stadt), and most masculine nouns (der Fuchs, der Kopf, der Wald, der Zirkus, der Hund, der Abend).
+The one neuter exception is **das Herz** (dem Herz**en**, des Herz**ens**).
+
+**Plural test:** an n-noun's plural **always** ends in **-(e)n**. If the plural has an umlaut or ends in *-e* or *-er* (der Fuchs → die F**ü**chs**e**, der Kopf → die K**ö**pf**e**, der Wald → die W**ä**ld**er**), it is **not** an n-noun.
+
+**Question 2: is it nominative singular?** That means it's the **subject**, or it comes after *sein / werden / heißen*.
+- **Yes** → no ending: *Der Student* lernt. Ich bin *kein Experte*.
+- **No** → add **-n** (word ends in *-e*) or **-en**:
+
+| | Singular | Plural |
+|---|---|---|
+| Nom | der Student · der Junge | die Student**en** · die Junge**n** |
+| Akk | den Student**en** · den Junge**n** | die Student**en** |
+| Dat | dem Student**en** · dem Junge**n** | den Student**en** |
+| Gen | des Student**en** · des Junge**n** | der Student**en** |
+
+**Special cases:**
+- **der Herr** → den/dem/des Herr**n** in the singular, but plural die Herr**en**.
+- **der Name, Gedanke, Buchstabe, Glaube, Friede(n)** → genitive **-ns**: des Name**ns**, des Friede**ns**.
+
+**Find the subject first.** It doesn't have to come first in the sentence. In *Einmal hat **mich der Dirigent** eingestellt*, *mich* is the object and **der Dirigent** (nominative) is the subject.
+
+Fixed phrase: **Der Kunde ist König.** = The customer is always right.
+
 ## 7. Easily confused words
 
 | | Use for | Example |
@@ -411,6 +485,13 @@ The verb decides how many partners it has and in which case:
 | **lange** | duration (*Wie lange?*) | Wir haben **lange** gesucht. |
 | **sich fühlen** (ü) | to feel | Ich fühle mich nicht gut. |
 | **fehlen** (e) | to be missing | Du fehlst mir. |
+
+**wann / wenn / als:**
+- **Wann** = question word, "when?": ***Wann** passt es Ihnen?*
+- **wenn** = "if" or "whenever": ***Wenn** ich Zeit habe, …*
+- **als** = one time in the past: ***Als** ich Kind war, …*
+
+**Dates:** German dates are day.month.year. *8.3.93* = 8 **March** 1993, not 3 August.
 
 **ie or ei?** Say the **second** letter's English name: **ie** → "ee" (sp**ie**len, v**ie**l, stud**ie**ren). **ei** → "eye" (m**ei**n, k**ei**n, Fr**ei**zeit).
 

@@ -901,3 +901,204 @@ die Kurznachricht, -en	text message	Kap11
 kommerziell erfolgreich	commercially successful	Phrase Kap11
 das Preisgeld	prize money	Kap11
 der Auftritt, -e	performance, appearance	Kap11
+das Amt, Ämter	(public) office, authority	Kap12
+das Einwohnermeldeamt	residents' registration office (sich anmelden)	Kap12
+das Ausländeramt	foreigners' office (Aufenthaltstitel)	Kap12
+das Wohnungsamt	housing office (Wohngeld)	Kap12
+die Arbeitsagentur	job centre, employment agency	Kap12
+das Standesamt	registry office (heiraten)	Kap12
+das Sozialamt	social welfare office	Kap12
+das Jugendamt	youth welfare office	Kap12
+die Abfallentsorgung	waste disposal	Kap12
+sich anmelden – hat sich angemeldet	to register (your address)	Verb Kap12
+die Aufenthaltsgenehmigung, -en	residence permit	Kap12
+der Aufenthaltstitel, -	residence title (permit)	Kap12
+verlängern – hat verlängert	to extend	Verb Kap12
+beantragen – hat beantragt	to apply for	Verb Kap12
+das Wohngeld	housing benefit	Kap12
+der Minijob, -s	mini-job (up to €556/month)	Kap12
+der Heiratstermin, -e	wedding appointment	Kap12
+die Öffnungszeiten (Pl.)	opening hours	Kap12
+abholen – hat abgeholt	to pick up, to collect	Verb Kap12
+Ich würde mich gern anmelden.	I'd like to register. (würde + infinitive = polite)	Phrase Kap12
+Ich hätte gern Informationen über …	I'd like information about …	Phrase Kap12
+Könnten Sie mir bitte helfen?	Could you please help me?	Phrase Kap12
+Wäre es möglich, einen Termin zu bekommen?	Would it be possible to get an appointment?	Phrase Kap12
+Dürfte ich kurz etwas fragen?	May I ask something quickly?	Phrase Kap12
+Wessen …?	Whose …? (Wessen Auto ist das?)	Fragewort Grammatik
+Genitiv: des / der	m/n: des Vaters, des Kindes · f/Pl: der Mutter, der Eltern	Grammatik Kap12
+das Auto meiner Eltern	my parents' car (Pl. → meiner, no ending on noun)	Grammatik Kap12
+die Mutter meines Freundes	my friend's mother (m → meines … -es)	Grammatik Kap12
+die Bücher unserer Lehrerin	our teacher's books (f → unserer)	Grammatik Kap12
+der Trainer der Fußballmannschaft	the football team's coach (owner comes second)	Grammatik Kap12
+des Arztes / des Bosses	of the doctor / of the boss (-es after t, z, s)	Grammatik Kap12
+des Nachbarn / der Nachbarn	of the neighbour / of the neighbours (n-noun: no -s)	Grammatik Kap12
+Thomas' Tablet / Tims Tablet	Thomas's tablet / Tim's tablet (apostrophe only after -s/-x/-z)	Grammatik Kap12
+streiten – hat gestritten	to argue	Verb Kap12
+die Handtasche, -n	handbag	Kap12
+die Cousine, -n / der Cousin, -s	cousin (f / m)	Kap12
+die Schwägerin, -nen	sister-in-law	Kap12
+der Neffe, -n / die Nichte, -n	nephew / niece	Kap12
+das Stiefkind, -er	stepchild	Kap12
+das Patenkind, -er	godchild	Kap12
+schwanger	pregnant	Adjektiv Kap12
+die Frisur, -en	hairstyle	Kap12
+hässlich	ugly	Adjektiv Kap12
+der Hausmeister, -	caretaker	Kap12
+die Tastatur, -en	keyboard	Kap12
+der Bildschirm, -e / der Monitor, -e	screen / monitor	Kap12
+der Drucker, -	printer	Kap12
+die Kopfhörer (Pl.)	headphones	Kap12
+der USB-Stick, -s	USB stick	Kap12
+das Passwort, -wörter	password	Kap12
+die Webseite, -n	web page	Kap12
+das Benutzerkonto / der Account	user account	Kap12
+die Datei, -en	file	Kap12
+speichern – hat gespeichert	to save	Verb Kap12
+am Apparat	speaking (on the phone): Lena Neuer am Apparat.	Phrase Kap12 Telefon
+Was kann ich für Sie tun?	What can I do for you?	Phrase Kap12 Telefon
+Das darf doch nicht wahr sein!	I can't believe it! (annoyed)	Phrase Kap12
+Da können wir leider nichts machen.	Unfortunately there's nothing we can do.	Phrase Kap12
+Mir ist klar, dass …	I realise that …	Phrase Kap12
+feststellen – hat festgestellt	to notice, to find out	Verb Kap12
+sich beschweren (über + Akk.)	to complain (about)	Verb Kap12
+das Geld erstatten	to refund the money	Phrase Kap12
+eine Gutschrift ausstellen	to issue a credit note	Phrase Kap12
+keine Garantie übernehmen	to give no guarantee	Phrase Kap12
+enttäuscht	disappointed	Adjektiv Kap12
+ärgerlich	annoying	Adjektiv Kap12
+die Zahlungsart, -en	payment method	Kap12
+die Nachnahme	cash on delivery	Kap12
+die Lastschrift	direct debit	Kap12
+die Vorkasse	payment in advance	Kap12
+die Überweisung, -en / überweisen	bank transfer / to transfer	Kap12
+die Rechnung, -en	invoice, bill	Kap12
+der Betrag, Beträge	amount	Kap12
+abbuchen – hat abgebucht	to debit	Verb Kap12
+liefern – hat geliefert	to deliver	Verb Kap12
+die Lieferzeit, -en	delivery time	Kap12
+die Ware, -n	goods	Kap12
+der Zustand, Zustände	condition	Kap12
+schimmlig	mouldy	Adjektiv Kap12
+der Internetanschluss	internet connection	Kap12
+Erfahrungen machen	to have experiences	Phrase Kap12
+das Benzin	petrol	Kap12
+der Aufzug, Aufzüge	lift, elevator	Kap12
+der Stock / im vierten Stock	floor / on the fourth floor	Kap12
+die Getränkekiste, -n	crate of drinks	Kap12
+schon / erst	already, earlier than expected / not until, later than expected	Grammatik Kap12
+noch / nicht mehr	still / no longer	Grammatik Kap12
+noch nicht ↔ schon	not yet ↔ already	Grammatik Kap12
+Der Zug kommt erst um 21 Uhr.	The train isn't coming until 9 pm.	Phrase Kap12
+Ich bin schon lange verheiratet.	I've been married for a long time.	Phrase Kap12
+eine Prüfung ablegen	to take an exam	Phrase Kap12
+die Ansage, -n	announcement	Kap12
+n-Deklination: which nouns?	almost only MASCULINE: -e people/animals (Junge, Kollege, Löwe), -ant/-ent/-ist/-at/-oge/-graf (Student, Polizist), + Mensch, Herr, Nachbar, Bär, Prinz	Grammar Kap12
+n-Deklination: when no ending?	only nominative singular (subject, or after sein/werden/heißen). All other forms: -(e)n	Grammar Kap12
+der Student → Akk/Dat/Gen?	den Studenten / dem Studenten / des Studenten	Grammar Kap12
+der Herr → Akk sing. / plural?	den Herrn (sing.) / die Herren (pl.)	Grammar Kap12
+der Name → Genitiv?	des Namens (also: des Gedankens, des Buchstabens, des Friedens)	Grammar Kap12
+das Herz → Dativ / Genitiv?	dem Herzen / des Herzens (only neuter n-noun)	Grammar Kap12
+Ich bin kein ___ (Experte).	Ich bin kein Experte. (sein → nominative, no -n)	Grammar Kap12
+Einmal hat mich ___ (Dirigent) eingestellt.	der Dirigent (subject! "mich" is the object)	Grammar Kap12
+Ich würde gern einen Termin. → richtig?	Ich hätte gern einen Termin. / Ich würde gern einen Termin machen. (würde + infinitive)	Grammar Kap12
+wann / wenn / als	Wann? = question "when?" · wenn = if/whenever · als = once in the past	Grammar Kap13
+8.3.93 (German date)	8 March 1993 (day.month.year)	Kap13
+Der Kunde ist König.	The customer is always right. (lit. the customer is king)	Phrase Kap12
+der Mensch, -en	human being, person (n-noun)	Kap12
+der Herr, -n, -en	gentleman, Mr (n-noun)	Kap12
+der Nachbar, -n / die Nachbarin, -nen	neighbour (n-noun)	Kap12
+der Junge, -n	boy (n-noun)	Kap12
+der Kollege, -n / die Kollegin, -nen	colleague (n-noun)	Kap12
+der Experte, -n / die Expertin, -nen	expert (n-noun)	Kap12
+der Zeuge, -n / die Zeugin, -nen	witness (n-noun)	Kap12
+der Postbote, -n / die Postbotin, -nen	postman, postwoman (n-noun)	Kap12
+der Ire, -n / die Irin, -nen	Irishman / Irishwoman (n-noun)	Kap12
+der Schotte, -n / die Schottin, -nen	Scot (n-noun)	Kap12
+der Lieferant, -en	supplier, delivery person (n-noun)	Kap12
+der Demonstrant, -en	demonstrator, protester (n-noun)	Kap12
+der Musikant, -en	musician (folk/street) (n-noun)	Kap12
+der Präsident, -en	president (n-noun)	Kap12
+der Dirigent, -en	conductor (orchestra) (n-noun)	Kap12
+der Journalist, -en	journalist (n-noun)	Kap12
+der Polizist, -en	police officer (n-noun)	Kap12
+der Artist, -en	circus performer, acrobat (n-noun)	Kap12
+der Pianist, -en	pianist (n-noun)	Kap12
+der Flötist, -en	flautist (n-noun)	Kap12
+der Soldat, -en	soldier (n-noun)	Kap12
+der Biologe, -n	biologist (n-noun)	Kap12
+der Seismograf, -en	seismograph (n-noun)	Kap12
+der Philosoph, -en	philosopher (n-noun)	Kap12
+der Prinz, -en	prince (n-noun)	Kap12
+der Bär, -en	bear (n-noun)	Kap12
+der Tanzbär, -en	dancing bear (n-noun)	Kap12
+der Löwe, -n	lion (n-noun)	Kap12
+der Elefant, -en	elephant (n-noun)	Kap12
+der Affe, -n	monkey, ape (n-noun)	Kap12
+der Hase, -n	hare, rabbit (n-noun)	Kap12
+der Rabe, -n	raven (n-noun)	Kap12
+der Ochse, -n	ox (n-noun)	Kap12
+der Drache, -n	dragon (n-noun)	Kap12
+der Gedanke, -n	thought (n-noun, des Gedankens)	Kap12
+der Buchstabe, -n	letter (of the alphabet) (n-noun)	Kap12
+der Name, -n	name (n-noun, des Namens)	Kap12
+der Frieden	peace (des Friedens)	Kap12
+der Fuchs, die Füchse	fox (NOT n-noun: den Fuchs)	Kap12
+der Zirkus, -se	circus (NOT n-noun: im Zirkus)	Kap12
+der Konsonant, -en	consonant	Kap12
+die Mehrheit	majority	Kap12
+die Sicherung	securing, safeguarding; fuse	Kap12
+die Anzeige, -n	display, reading; advert; police report	Kap12
+eindeutig	clear, unambiguous	Kap12
+das Erdbeben, -	earthquake	Kap12
+das Trinkgeld	tip (money)	Kap12
+sich beschweren (über + Akk)	to complain (about)	Kap12
+die Beschwerde, -n	complaint	Kap12
+der Absender, -	sender	Kap12
+die Lieferung, -en	delivery	Kap12
+eine Bestellung stornieren	to cancel an order	Kap12
+zurückschicken	to send back	Kap12
+die Flöte, -n	flute	Kap12
+das Orchester, -	orchestra	Kap12
+jemanden einstellen	to hire someone	Kap12
+der Zuschauer, -	spectator, audience member	Kap12
+das Kunststück, -e	trick, stunt	Kap12
+die Vorstellung, -en	performance, show	Kap12
+lustlos	listless, unenthusiastic	Kap12
+die Stimmung	mood, atmosphere	Kap12
+den Kopf schütteln	to shake one's head	Kap12
+nicken	to nod	Kap12
+jemandem zuhören	to listen to someone	Kap12
+Es fällt mir schwer.	It's hard for me. (jemandem fällt etwas schwer)	Phrase Kap12
+verhaften	to arrest	Kap12
+der Erbe, -n / die Erben	heir (n-noun)	Kap12
+der Jäger, -	hunter	Kap12
+die Höhle, -n	cave	Kap12
+belohnen	to reward	Kap12
+das Märchen, -	fairy tale	Kap12
+der Dieb, -e	thief (ie!)	Kap12
+der Automat, -en	vending machine (n-noun)	Kap12
+befüllen	to fill (up)	Kap12
+die Zigarette, -n	cigarette	Kap12
+kratzen	to scratch	Kap12
+die Hotline, -s	hotline	Kap13
+die Kundennummer, -n	customer number	Kap13
+die Kundendaten (Pl.)	customer data	Kap13
+der Internetanschluss, -anschlüsse	internet connection	Kap13
+der Monteur, -e	technician, fitter	Kap13
+Geld vom Konto abbuchen	to debit money from an account	Kap13
+den Betrag zurücküberweisen	to transfer the amount back	Kap13
+Was ist schiefgegangen?	What went wrong?	Phrase Kap13
+Wann passt es Ihnen am besten?	When suits you best?	Phrase Kap13
+Ich hoffe, ich konnte Ihnen helfen.	I hope I was able to help you.	Phrase Kap13
+der Mund, die Münder	mouth	Kap13
+das Auge, -n	eye	Kap13
+die Nase, -n	nose	Kap13
+das Ohr, -en	ear	Kap13
+der Kopf, die Köpfe	head	Kap13
+der Bauch, die Bäuche	belly, stomach	Kap13
+die Hand, die Hände	hand	Kap13
+der Finger, -	finger	Kap13
+das Bein, -e	leg	Kap13
+n-noun plural test	n-nouns ALWAYS have plural -(e)n. Plural with umlaut / -e / -er (Füchse, Köpfe, Wälder) → NOT an n-noun	Grammar Kap12
+Ich habe einen ___ gesehen. (Fuchs)	Ich habe einen Fuchs gesehen. (Plural Füchse → not an n-noun)	Grammar Kap12
