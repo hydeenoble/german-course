@@ -475,6 +475,87 @@ The one neuter exception is **das Herz** (dem Herz**en**, des Herz**ens**).
 
 Fixed phrase: **Der Kunde ist König.** = The customer is always right.
 
+## 6r. Which case is it? (5-step check)
+Go through the steps **in order** and stop at the first one that fits.
+
+| Step | Question | Case |
+|---|---|---|
+| 1 | Is there a **preposition** right before it? The preposition decides. | **Akk:** durch, für, gegen, ohne, um · **Dat:** aus, bei, mit, nach, seit, von, zu, gegenüber · **Wo? Dat / Wohin? Akk:** an, auf, hinter, in, neben, über, unter, vor, zwischen · **Gen:** wegen, trotz, während |
+| 2 | Is it the **subject**? (Who or what does the verb? The verb agrees with it.) Or does it come after **sein / werden / bleiben / heißen**? | **Nominativ** |
+| 3 | Does it mean "**of**" / whose, between two nouns? (*der Lärm **vieler Bagger***) | **Genitiv** |
+| 4 | Is it the **person who receives** something (to/for whom), or the object of a dative verb? | **Dativ** |
+| 5 | Is it the **thing the action is done to**? (*Ich kaufe **einen Rock***) | **Akkusativ** |
+
+- **Dative verbs:** helfen, gefallen, gehören, passen, danken, schmecken, gratulieren, antworten, fehlen. *Der alten Frau* gefallen die Lieder. (The Lieder are the subject.)
+- **Time without a preposition:** *jeden Tag, den ganzen Tag, nächsten Monat* → Akkusativ. **Time with in/an/vor:** *in diesem Jahr, am Abend, vor einem Jahr* → Dativ.
+- **Es gibt** + Akkusativ: *Es gibt einen Park.*
+- **The subject isn't always first:** *Einmal hat mich **der Dirigent** eingestellt.* Find the verb, then ask "who does it?"
+
+## 6s. Artikelwörter: dies-, jed-, welch-, manch-, all-, solch-, sämtlich-
+These words take **the same ending as der/die/das**. Take the last letter(s) of the matching *der/die/das* form:
+
+| d**er** → dies**er** | di**e** → dies**e** | d**as** → dies**es** | d**em** → dies**em** | d**en** → dies**en** | d**er** (Dat/Gen f, Gen pl) → dies**er** |
+|---|---|---|---|---|---|
+
+- *in **der** Kiste* → *in dies**er** Kiste*
+- *an **den** Tagen* → *an manch**en** Tagen*
+- *Kennst du **die** Band?* → *dies**e** Band*
+- *in **dem** Jahr* → *in dies**em** Jahr*
+- *für **den** Arbeitnehmer* → *für manch**en** Arbeitnehmer*
+- *In **welches** Land fährst du?* (Wohin → Akk)
+
+**jed-** is singular only. **all-, manch-, solch-, sämtlich-, beide** are usually plural: *beid**e** Partner fahren* (nominative plural, like *die*).
+
+## 6t. Adjective endings: the 3 situations
+**First:** an adjective **after sein / werden / bleiben**, or used as an adverb, has **no ending**: *Die Oma ist dick. Sie sieht schrecklich aus.*
+An adjective **in front of a noun** always has an ending. The idea is simple: **the case must be shown once**. If the article already shows it, the adjective is "lazy" (-e/-en). If the article doesn't, the adjective does the article's job.
+
+### Situation 1: after der / die / das (also dieser, jeder, welcher, alle, manche…)
+Only **-e** or **-en**. Use **-e** in just **5 places**; everywhere else it's **-en**.
+
+| | m | f | n | Pl |
+|---|---|---|---|---|
+| Nom | der alt**e** Mann | die alt**e** Frau | das alt**e** Haus | die alt**en** Leute |
+| Akk | den alt**en** Mann | die alt**e** Frau | das alt**e** Haus | die alt**en** Leute |
+| Dat | dem alt**en** Mann | der alt**en** Frau | dem alt**en** Haus | den alt**en** Leuten |
+| Gen | des alt**en** Mannes | der alt**en** Frau | des alt**en** Hauses | der alt**en** Leute |
+
+**Rule of thumb:** use **-e** where the article is *der/die/das* in the nominative, or *die/das* in the accusative. In the plural and in Dativ/Genitiv, it's **always -en**.
+
+### Situation 2: after ein / kein / mein / dein / sein / ihr / unser…
+This is the same as Situation 1, **except in 3 places where *ein* has no ending**. There the adjective takes the *der/das* ending:
+- **Nom m:** ein alt**er** Mann (← d**er**)
+- **Nom n:** ein alt**es** Haus (← d**as**)
+- **Akk n:** ein alt**es** Haus (← d**as**)
+
+Examples: *ein ganz besonder**er** Mensch*, *unser lieb**er** Opa*, *kein sechzehnjährig**es** Mädchen*, *in ein groß**es** Zimmer*. Everything else: *eine nett**e** Frau, einen groß**en** Hund, mit einem schwarz**en** Gürtel, meine neu**en** Schuhe*.
+
+### Situation 3: no article (Nullartikel)
+The adjective takes the **der/die/das ending itself**, because it does the article's job:
+
+| | m (der) | f (die) | n (das) | Pl (die) |
+|---|---|---|---|---|
+| Nom | kalt**er** Wein | frisch**e** Luft | kalt**es** Wasser | neu**e** Klamotten |
+| Akk | kalt**en** Wein | frisch**e** Luft | kalt**es** Wasser | neu**e** Klamotten |
+| Dat | mit kalt**em** Wein | mit frisch**er** Luft | bei schlecht**em** Wetter | mit jung**en** Leuten |
+| Gen | (rare) | frisch**er** Luft | (rare) | der Lärm viel**er** Bagger |
+
+Numbers (*zwei, drei*) and *viele, einige, mehrere* work like **no article**: *zwei hoh**e** Stockwerke, viele schön**e** Blumen*.
+
+### The 4 questions for each gap
+1. Is there a **noun after** the adjective? If not, there's no ending.
+2. **Which article type** comes before it: der-type, ein-type, or none?
+3. What is the noun's **gender/number**? Look it up and learn nouns **with** their article.
+4. Which **case** is it? Use the 5-step check in 6r.
+
+### Special cases
+- **Several adjectives** all take the same ending: *die elegant**e**, schwarz**e** Hose · einen groß**en**, dunkl**en** Schrank*.
+- **-el / -er adjectives drop the e:** dunkel → dunk**le**, teuer → teu**re**, and **hoch → hohe**.
+- **No ending at all:** **lila, rosa, orange**, and city adjectives in **-er** (*eine Aachen**er** Band*).
+- **Participles** decline like adjectives: *gefärbt → mit ihren gefärbt**en** Haaren*.
+- **viel / wenig + singular** have no ending: *viel Stress, viel Sonne*. The plural **viele** does take endings: *seit viel**en** Monaten*.
+- **welch-** vs **was für ein-:** *Welche Hose?* → you answer with **der/die/das** (*die schwarze*). *Was für einen Schrank?* → you answer with **ein** (*einen großen*).
+
 ## 7. Easily confused words
 
 | | Use for | Example |

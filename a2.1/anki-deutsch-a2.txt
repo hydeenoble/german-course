@@ -1102,3 +1102,81 @@ der Finger, -	finger	Kap13
 das Bein, -e	leg	Kap13
 n-noun plural test	n-nouns ALWAYS have plural -(e)n. Plural with umlaut / -e / -er (Füchse, Köpfe, Wälder) → NOT an n-noun	Grammar Kap12
 Ich habe einen ___ gesehen. (Fuchs)	Ich habe einen Fuchs gesehen. (Plural Füchse → not an n-noun)	Grammar Kap12
+Which case? 5-step check	1 preposition? → it decides · 2 subject / after sein? → Nom · 3 "of"/whose? → Gen · 4 receiver / dative verb? → Dat · 5 thing acted on → Akk	Grammar Kap13
+dies-/jed-/welch-/manch- endings	same last letters as der/die/das: der→dieser, die→diese, das→dieses, dem→diesem, den→diesen	Grammar Kap13
+in ___ Kiste (dies-)	in dieser Kiste (in der Kiste, Dat f)	Grammar Kap13
+an ___ Tagen (manch-)	an manchen Tagen (an den Tagen, Dat Pl)	Grammar Kap13
+In ___ Land soll man fahren? (welch-)	In welches Land? (Wohin → Akk n)	Grammar Kap13
+in ___ Jahr (dies-) – time	in diesem Jahr (Dat n)	Grammar Kap13
+___ Partner fahren getrennt. (beid-)	Beide Partner (Nom Pl)	Grammar Kap13
+Adjective: no ending when?	after sein/werden/bleiben or as adverb: Sie ist dick. Sie sieht schrecklich aus.	Grammar Kap13
+Adjective after der/die/das: -e or -en?	-e only in 5 places: Nom sg (m/f/n) + Akk f/n. Everything else -en (all plural, all Dat, all Gen, Akk m)	Grammar Kap13
+Adjective after ein/kein/mein: 3 special places	Nom m: ein alter Mann · Nom n + Akk n: ein altes Haus. Rest like after der/die/das	Grammar Kap13
+Adjective with no article	adjective takes the der/die/das ending: kalter Wein, frische Luft, kaltes Wasser, bei schlechtem Wetter, neue Klamotten	Grammar Kap13
+Meine Oma ist ein ganz ___ Mensch. (besonder)	ein ganz besonderer Mensch (Nom m, ein-type)	Grammar Kap13
+___ alt__ Frau gefallen die Lieder.	Der alten Frau (Dativ! gefallen + Dat)	Grammar Kap13
+bei ___ Wetter (schlecht)	bei schlechtem Wetter (no article, Dat n)	Grammar Kap13
+zwei ___ Stockwerke (hoch)	zwei hohe Stockwerke (hoch → hoh-, no article)	Grammar Kap13
+ein ___ Kleid (kurz, Akk)	ein kurzes Kleid (Akk n, ein-type)	Grammar Kap13
+eine ___ Bluse (lila)	eine lila Bluse (lila/rosa: no ending)	Grammar Kap13
+eine ___ Band (Aachen)	eine Aachener Band (city adjective: always -er)	Grammar Kap13
+dunkel / teuer / hoch + Endung	die dunkle Farbe, das teure Auto, das hohe Haus	Grammar Kap13
+viel Stress vs. viele Monate	viel + singular (no ending) · viele + plural (with ending): seit vielen Monaten	Grammar Kap13
+Welche Hose? vs. Was für einen Schrank?	Welch- → answer with der/die/das (die schwarze Hose) · Was für ein- → answer with ein (einen großen Schrank)	Grammar Kap13
+Fürs Studieren ist man nie zu alt.	You're never too old to study.	Phrase Kap13
+einziehen (ist eingezogen)	to move in	Kap13
+der Typ, -en	guy (colloquial); type	Kap13
+hilfsbereit	helpful	Kap13
+mutig ↔ ängstlich	brave ↔ fearful	Kap13
+das Stockwerk, -e	floor, storey (= die Etage)	Kap13
+der Frühaufsteher, - / die Frühaufsteherin, -nen	early riser	Kap13
+nebenan	next door	Kap13
+der Waschkeller, -	laundry room (in the basement)	Kap13
+eine abgeschlossene Ausbildung	a completed vocational training	Kap13
+jemanden wecken	to wake someone up	Kap13
+verschlafen	to oversleep	Kap13
+die Kiste, -n	box, crate	Kap13
+auspacken	to unpack	Kap13
+sämtliche (Pl.)	all, every single	Kap13
+ausgebucht	fully booked	Kap13
+im Voraus	in advance	Kap13
+das Wohnmobil, -e	camper van, motorhome	Kap13
+auf etwas verzichten	to do without something	Kap13
+Urlaub auf Balkonien	holiday at home on your balcony (joke)	Phrase Kap13
+geizig ↔ großzügig	stingy ↔ generous	Kap13
+faul ↔ fleißig	lazy ↔ hard-working	Kap13
+unsicher ↔ selbstbewusst	insecure ↔ self-confident	Kap13
+geschieden ↔ verheiratet	divorced ↔ married	Kap13
+bescheiden	modest	Kap13
+ehrlich	honest	Kap13
+geduldig	patient	Kap13
+höflich	polite	Kap13
+humorvoll	humorous	Kap13
+tierlieb	fond of animals	Kap13
+treu	loyal, faithful	Kap13
+die Falte, -n	wrinkle; fold	Kap13
+schüchtern	shy	Kap13
+kuscheln	to cuddle	Kap13
+gepunktet	polka-dotted	Kap13
+knallig	loud, garish (colour)	Kap13
+lächerlich	ridiculous	Kap13
+sich Sorgen machen um + Akk	to worry about	Kap13
+der Treppenaufzug, -aufzüge	stairlift	Kap13
+das Altenheim, -e	retirement home	Kap13
+die Kollektion, -en	collection (fashion)	Kap13
+der Gürtel, -	belt	Kap13
+die Kundenbetreuung	customer service	Kap13
+niedlich	cute	Kap13
+der Griff, -e	grip, reach (Griff zum Handy)	Kap13
+der Schnellkochtopf, -töpfe	pressure cooker	Kap13
+preisgünstig	inexpensive	Kap13
+die Baustelle, -n	construction site	Kap13
+der Bagger, -	excavator, digger	Kap13
+die Hängematte, -n	hammock	Kap13
+der Putzplan, -pläne	cleaning rota	Kap13
+der Streit	argument, quarrel	Kap13
+nervig	annoying	Kap13
+erwachsen	grown-up, adult	Kap13
+Das steht dir gut!	That suits you!	Phrase Kap13
+Das hast du toll gemacht!	You did that brilliantly!	Phrase Kap13
+Danke, das ist nett von dir.	Thanks, that's kind of you.	Phrase Kap13
