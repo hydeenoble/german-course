@@ -1180,3 +1180,87 @@ erwachsen	grown-up, adult	Kap13
 Das steht dir gut!	That suits you!	Phrase Kap13
 Das hast du toll gemacht!	You did that brilliantly!	Phrase Kap13
 Danke, das ist nett von dir.	Thanks, that's kind of you.	Phrase Kap13
+Präpositionen + Akkusativ	bis, durch, für, gegen, ohne, um, (entlang)	Grammar Kap14
+Präpositionen + Dativ	aus, bei, mit, nach, seit, von, zu, gegenüber, außer	Grammar Kap14
+Personalpronomen Dativ	mir, dir, ihm, ihr, ihm, uns, euch, ihnen/Ihnen	Grammar Kap14
+Personalpronomen Akkusativ	mich, dich, ihn, sie, es, uns, euch, sie/Sie	Grammar Kap14
+Kannst du ___ helfen? (ich)	Kannst du mir helfen? (helfen + Dativ)	Grammar Kap14
+Ich bringe ___ den Bagger. (er)	Ich bringe ihm den Bagger. (person = Dativ, thing = Akkusativ)	Grammar Kap14
+Ich backe ___ einen Kuchen. (Tom und Paul)	Ich backe ihnen einen Kuchen.	Grammar Kap14
+Ich habe ___ gesagt, dass … (sie, Sg.)	Ich habe ihr gesagt, … (sagen + Dativ)	Grammar Kap14
+Kann ich mit meiner Band proben? – Nein, …	Nein, du kannst nicht mit deiner Band proben. (switch perspective: mein → dein)	Grammar Kap14
+Worauf? / Auf wen?	Wo(r)+prep for things (Worauf wartest du?) · prep+wen/wem for people (Auf wen wartest du?)	Grammar Kap14
+Mit wem / Womit telefoniert sie? (mit ihrer Mutter)	Mit wem telefoniert sie? (person → mit wem)	Grammar Kap14
+Wobei hilfst du ihr?	helfen bei + D: Bei einer Bewerbung.	Grammar Kap14
+Wovon handelt der Text?	handeln von + D: Von den Problemen einer Familie.	Grammar Kap14
+da- or preposition + noun?	da(r)- only if NO noun follows: Sie verzichtet darauf. BUT: gegen die Mieterhöhung protestieren	Grammar Kap14
+nicht or kein?	kein = noun with ein / no article (keinen Sport, keine Idee). nicht = everything else (deine Band nicht)	Grammar Kap14
+Where does nicht go?	after objects + time; BEFORE participle/infinitive, place, prepositional object, adjective: Ich habe die Toilette nicht verstopft.	Grammar Kap14
+Ich habe die Plastikpackungen ___ in den Biomüll geworfen.	nicht in den Biomüll (nicht before place)	Grammar Kap14
+Teilnegation	nicht directly before the negated part + sondern: Nicht ich habe das Bad geputzt, sondern Max.	Grammar Kap14
+schon? → negative / noch? → negative	schon → noch nicht / noch kein- · noch → nicht mehr / kein- … mehr	Grammar Kap14
+Gibt es noch Orangensaft? – Nein, …	Nein, es gibt keinen Orangensaft mehr.	Grammar Kap14
+Habt ihr noch Lust? – Nein, …	Nein, wir haben keine Lust mehr.	Grammar Kap14
+Ist Vera noch da? – Nein, …	Nein, Vera ist nicht mehr da.	Grammar Kap14
+man vs. der Mann	man = one/people (Man muss aufpassen) · der Mann = man/husband	Grammar Kap14
+riechen (nach + D)	to smell (of) – ie! Das Essen riecht nach Knoblauch.	Kap14
+feiern	to celebrate – ei! (not freien)	Kap14
+abhängen von + D	to depend on (Das hängt vom Wetter ab.)	Kap14
+berichten über + A / von + D	to report on	Kap14
+kämpfen für/gegen/um + A	to fight for/against/over	Kap14
+achten auf + A	to pay attention to	Kap14
+aufpassen auf + A	to look after, watch out for	Kap14
+Geld ausgeben für + A	to spend money on	Kap14
+diskutieren mit + D / über + A	to discuss with / about	Kap14
+zweifeln an + D	to doubt (ich zweifle)	Kap14
+bestehen aus + D	to consist of	Kap14
+sich gewöhnen an + A	to get used to	Kap14
+verzichten auf + A	to do without	Kap14
+teilnehmen an + D	to take part in	Kap14
+investieren in + A	to invest in	Kap14
+protestieren gegen + A	to protest against	Kap14
+sich bewerben um + A	to apply for	Kap14
+halten von + D	to think of (Was hältst du davon?)	Kap14
+jdn. bezeichnen als	to call/describe someone as	Kap14
+Es kommt zu + D	it leads to, there are (Es kommt zu langen Wartezeiten.)	Kap14
+sich beschäftigen mit + D	to occupy oneself with	Kap14
+sich verlassen auf + A	to rely on	Kap14
+befreundet sein mit + D	to be friends with	Kap14
+einverstanden sein mit + D	to agree with	Kap14
+enttäuscht sein von + D	to be disappointed by	Kap14
+sauer sein auf + A	to be angry with	Kap14
+stolz sein auf + A	to be proud of	Kap14
+typisch sein für + A	to be typical of	Kap14
+sich entschuldigen bei + D / für + A	to apologise to / for	Kap14
+der/die Ex	ex-partner	Kap14
+die Mieterhöhung, -en	rent increase	Kap14
+die Spalte, -n	column	Kap14
+die Wartezeit, -en	waiting time	Kap14
+der Workaholic, -s	workaholic	Kap14
+sich verspäten	to be late	Kap14
+(Bücher) ausleihen ↔ zurückbringen	to borrow ↔ to return	Kap14
+der Hausflur, -e	hallway, stairwell	Kap14
+die Musikanlage, -n	sound system	Kap14
+(die Möbel) umräumen	to rearrange (furniture)	Kap14
+besorgen	to get, obtain	Kap14
+aufstellen	to set up	Kap14
+(die Jacke) ablegen	to take off / put down (coat)	Kap14
+anstoßen auf + A	to toast, clink glasses to	Kap14
+die Zutat, -en	ingredient	Kap14
+das Carsharing	car sharing	Kap14
+in Raten zahlen	to pay in instalments	Kap14
+zelten	to camp (in a tent)	Kap14
+die Porzellanfigur, -en	porcelain figure	Kap14
+proben	to rehearse	Kap14
+der Langschläfer, -	late riser	Kap14
+verstopfen	to block, clog	Kap14
+das Duschgel, -s	shower gel	Kap14
+der Biomüll	organic waste	Kap14
+heimlich	secretly	Kap14
+zerbrechen (hat zerbrochen)	to break	Kap14
+das Werkzeug, -e	tool(s)	Kap14
+etwas abstreiten	to deny something	Kap14
+das Verhältnis, -se	relationship (zu + D)	Kap14
+der Betreuer, - / die Betreuerin, -nen	supervisor, advisor	Kap14
+Das ist kein Wunder.	No wonder.	Phrase Kap14
+Wer ist mit Putzen dran?	Whose turn is it to clean?	Phrase Kap14

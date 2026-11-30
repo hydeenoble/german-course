@@ -227,6 +227,18 @@ Some verbs always come with a fixed preposition. **Learn them as one unit: verb 
 
 Add an **r** when the preposition starts with a vowel: wo**r**auf, da**r**über, da**r**an (but: wovon, damit, danach).
 
+**More verbs and adjectives (Kap14):**
+- abhängen **von** + D · riechen **nach** + D · aufhören **mit** + D · zweifeln **an** + D · bestehen **aus** + D · handeln **von** + D (a text is about) · handeln **mit** + D (a company trades in) · helfen **bei** + D · sich bewerben **um** + A · investieren **in** + A · protestieren **gegen** + A · verzichten **auf** + A · sich gewöhnen **an** + A · kämpfen **für / gegen / um** + A · ausgeben **für** + A · achten / aufpassen **auf** + A · berichten **über** + A / **von** + D · halten **von** + D (*Was hältst du davon?*) · jdn. bezeichnen **als** · es kommt **zu** + D (it leads to)
+- befreundet sein **mit** + D · einverstanden sein **mit** + D · enttäuscht sein **von** + D · sauer / stolz sein **auf** + A · typisch sein **für** + A
+
+**da- or preposition + noun?** Use *da(r)-* **only when no noun follows**: when it points back to something already said, or forward to a *dass*/*zu* clause.
+- *Sie verzichtet nur schwer **darauf**.* (on bathing, already mentioned)
+- *Er würde **damit** aufhören, Susi zu besuchen.* (points to the zu-clause)
+- ❌ *dagegen die Mieterhöhung* → ✅ ***gegen die** Mieterhöhung* (a noun follows)
+- ❌ *hängt davon Charakter ab* → ✅ *hängt **vom** Charakter ab*
+
+**Question words:** *Wo**r**auf? Wo**r**über?* (never ~~Woauf, Warüber~~). For a **person**, use the preposition + *wen/wem*: ***Mit wem** telefoniert sie?* (not ~~Womit~~).
+
 ---
 
 ## 6c. Comparing: comparative, superlative, als / wie
@@ -556,6 +568,71 @@ Numbers (*zwei, drei*) and *viele, einige, mehrere* work like **no article**: *z
 - **viel / wenig + singular** have no ending: *viel Stress, viel Sonne*. The plural **viele** does take endings: *seit viel**en** Monaten*.
 - **welch-** vs **was für ein-:** *Welche Hose?* → you answer with **der/die/das** (*die schwarze*). *Was für einen Schrank?* → you answer with **ein** (*einen großen*).
 
+## 6u. Prepositions by case (overview)
+| Case | Prepositions |
+|---|---|
+| **Akkusativ** | **bis, durch, für, gegen, ohne, um**, (den Fluss) **entlang** |
+| **Dativ** | **aus, bei, mit, nach, seit, von, zu, gegenüber, außer** |
+| **Wechsel** (Wo? D / Wohin? A) | **an, auf, hinter, in, neben, über, unter, vor, zwischen** |
+| **Genitiv** | wegen, trotz, während |
+
+Rhymes to remember: **"durch, für, gegen, ohne, um, bis"** is Akk. **"aus, bei, mit, nach, seit, von, zu"** is Dat.
+
+## 6v. Personal pronouns in all cases
+| Nom | ich | du | er | sie | es | wir | ihr | sie / Sie |
+|---|---|---|---|---|---|---|---|---|
+| **Akk** | mich | dich | **ihn** | sie | es | uns | euch | sie / Sie |
+| **Dat** | **mir** | **dir** | **ihm** | **ihr** | ihm | uns | euch | **ihnen / Ihnen** |
+
+- **Dative verbs:** helfen, gefallen, gehören, danken, antworten, gratulieren → *Kannst du **mir** helfen? Ich helfe **dir**. Das gefällt **ihnen**.*
+- **Giving verbs:** bringen, geben, schenken, sagen, backen, zeigen take a person in the Dativ and a thing in the Akkusativ → *Ich bringe **ihm** den Bagger. Ich backe **ihnen** einen Kuchen. Ich habe **ihr** gesagt, …*
+- **Who is speaking to whom?** Before you fill a gap, decide **who "I", "you" and "they" are** in this line of the dialogue.
+
+**Switch the perspective in answers:**
+
+| The question says | Your answer says |
+|---|---|
+| du / dein / dich / dir | ich / mein / mich / mir |
+| ihr / euer | wir / unser |
+| ich / mein (the asker) | du / dein |
+
+*Kann ich mit **meiner** Band proben?* → *Nein, du kannst nicht mit **deiner** Band proben.* (~~seiner~~)
+
+## 6w. Negation: nicht or kein? Where does nicht go?
+**kein** negates a noun that would have **ein** or **no article**. It declines like *ein*.
+- *Es gibt keine Sonne, **keinen** Sport* (der Sport, Akk)
+- *Das war **keine** gute Idee.*
+- *Wir mögen **keine** Videospiele.*
+- *Ich habe **keinen** Kontakt.*
+
+**nicht** negates everything else: verbs, adjectives, adverbs, and nouns with **der/die/das/mein/dein**.
+- *Ich kenne **deine Band nicht**.*
+- *Ich habe **nicht viel** Zeit.*
+
+**Where does nicht go?** (whole-sentence negation)
+1. **After** the subject, the verb, the **objects** (Akk/Dat, pronouns) and **time** words → *Ich habe **die Toilette nicht** verstopft. Ich rufe **ihn heute nicht** an.*
+2. **Before** everything that "completes" the verb at the end:
+   - the participle, infinitive or prefix → *nicht verstopft · nicht sehen · nicht an*
+   - a **place or direction** → *nicht **in den Biomüll** geworfen*
+   - a **prepositional object** → *nicht **um mich***
+   - an **adjective or noun after sein/werden/machen** → *macht mich nicht **nervös** · ist nicht **schön***
+   - **gern / so gut** → *nicht gern*
+
+**Partial negation** (*nicht X, sondern Y*): put *nicht* **directly before** the part you're correcting.
+- ***Nicht ich** habe das Bad geputzt, sondern Max.*
+- *Ich habe heute **nicht das Bad** geputzt, sondern die Küche.*
+
+**schon / noch → negative:**
+
+| Question | Answer |
+|---|---|
+| **schon**? | **noch nicht** / **noch kein-** → *Der Zug ist noch nicht abgefahren. Ich habe noch keine Idee.* |
+| **noch**? | **nicht mehr** / **kein- … mehr** → *Vera ist nicht mehr da. Es gibt keinen Orangensaft mehr. Wir haben keine Lust mehr.* |
+
+**Nein vs. Doch:**
+- "Nein" + a negative sentence agrees with the "no".
+- *Nein, ich wohne eigentlich gern mit euch* is self-contradictory. Use ***Doch**, ich wohne gern mit euch zusammen* (contradicting) or *Nein, ich wohne **nicht** gern mit euch zusammen.*
+
 ## 7. Easily confused words
 
 | | Use for | Example |
@@ -573,6 +650,8 @@ Numbers (*zwei, drei*) and *viele, einige, mehrere* work like **no article**: *z
 - **als** = one time in the past: ***Als** ich Kind war, …*
 
 **Dates:** German dates are day.month.year. *8.3.93* = 8 **March** 1993, not 3 August.
+
+**Man / Mann:** **man** (one, people in general) → *Man muss aufpassen.* **der Mann** (man, husband) → *Der Mann ist nett.*
 
 **ie or ei?** Say the **second** letter's English name: **ie** → "ee" (sp**ie**len, v**ie**l, stud**ie**ren). **ei** → "eye" (m**ei**n, k**ei**n, Fr**ei**zeit).
 
