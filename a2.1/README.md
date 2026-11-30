@@ -163,6 +163,15 @@ Everything else, **including all reflexive verbs**, uses **haben**.
 
 For *du*: take the *du* form and remove *du* and *-st* (du nimmst → **Nimm!**, du hilfst → **Hilf!**).
 
+**Reflexive verbs:** use the same rule and keep the pronoun **after** the verb.
+- du beeil**st** dich → **Beeil dich!**
+- du stell**st** dich vor → **Stell dich** bei den Nachbarn **vor**!
+- du merk**st** dir → **Merk dir** den Putzplan!
+- ihr beeilt euch → **Beeilt euch!**
+- Sie beeilen sich → **Beeilen Sie sich!**
+
+~~Föhnst dich~~ → **Föhn dich!** The imperative never has *-st* and never has *du*.
+
 ---
 
 ## 6. Cases at a glance
@@ -633,6 +642,59 @@ Rhymes to remember: **"durch, für, gegen, ohne, um, bis"** is Akk. **"aus, bei,
 - "Nein" + a negative sentence agrees with the "no".
 - *Nein, ich wohne eigentlich gern mit euch* is self-contradictory. Use ***Doch**, ich wohne gern mit euch zusammen* (contradicting) or *Nein, ich wohne **nicht** gern mit euch zusammen.*
 
+## 6x. Reflexive verbs: mich or mir? sich or ihn?
+**Reflexive pronouns:**
+
+| | ich | du | er/sie/es/man | wir | ihr | sie/Sie |
+|---|---|---|---|---|---|---|
+| Akk | **mich** | **dich** | sich | uns | euch | sich |
+| Dat | **mir** | **dir** | sich | uns | euch | sich |
+
+Only **ich** and **du** have different forms. Everyone else just uses *sich / uns / euch*.
+
+**The one rule for mich or mir:**
+- If the sentence has **another Akkusativ object** (a thing), the reflexive is **Dativ**: *mir / dir*.
+- If there is **no other object**, it's **Akkusativ**: *mich / dich*.
+
+| No other object → Akk | Another object → Dat |
+|---|---|
+| Ich wasche **mich**. | Ich wasche **mir die Hände**. |
+| Ich ruhe **mich** aus. | Ich wünsche **mir einen Mitbewohner**. |
+| Ich wundere **mich** über … | Ich kann **mir die Miete** nicht leisten. |
+| Ich ziehe **mich** an. | Ich merke **mir den Putzplan**. |
+| Ich stelle **mich** vor. (introduce myself) | Ich kann **mir das** nicht vorstellen. (imagine) |
+| Kümmerst du **dich** um …? / Bedankst du **dich**? | Kannst du **dir sie** vorstellen? |
+
+Prepositional objects (*über …, um …, auf …*) don't count as "another object". So it's *Ich ärgere **mich** über den Lärm*.
+
+**Reflexive or personal pronoun?** Use the reflexive (*sich, mich…*) only when the action goes **back to the subject** (the same person).
+- *Peter meldet **sich** an.* (Peter registers himself)
+- *Seine Mutter meldet **ihn** an.* (the mother registers Peter, a different person)
+- *Sein Bruder ärgert **ihn**.* (the brother annoys him)
+- ***Es** gefällt **ihr**.* (the Studium pleases her)
+
+Choose the personal pronoun by the **gender of the noun** it replaces:
+- *das Zimmer → **es** ist klein*
+- *der Kaffee → ohne **ihn**, ich bereite **ihn mir** zu*
+
+**Word order:** when both are pronouns, the **Akkusativ pronoun comes before the Dativ pronoun**: *Ich bereite **ihn mir** zu.*
+
+**Perfect tense:** reflexive verbs use ***haben***. The pronoun goes after *haben*.
+- *Er hat sich **betrunken**.* (betrinken)
+- *Sie hat sich **verliebt**.*
+- *Er hat sich **geschämt**.*
+- *Ich habe mich **beworben**.*
+
+**More reflexive verbs with prepositions:**
+- sich bedanken **bei** + D / **für** + A
+- sich beeilen **mit** + D
+- sich bewerben **um / auf** + A, **bei** + D
+- sich fürchten **vor** + D
+- sich schämen **für** + A
+- sich verlieben **in** + A
+- sich wenden **an** + A
+- sich wundern **über** + A
+
 ## 7. Easily confused words
 
 | | Use for | Example |
@@ -708,6 +770,13 @@ Trick: related words keep the same vowel length (Kuss → küssen, Fuß → Fü�
 - **New cards/day: 15.** Rule of thumb: daily reviews ≈ 10 × new cards, about 20 minutes a day. 20 new/day becomes 30+ minutes once the reviews pile up.
 - **Maximum reviews/day: 200** (fine, leave as is). **Do your reviews every day**, even if you skip new cards; that is what makes Anki work.
 - Busy or behind? Set new cards to **0** for a few days until the reviews are back under control.
+
+**Keeping the deck small:**
+- **Tags:** every card from the course *Lernlisten* is tagged **`Lernliste`**, plus a topic tag: `UnregVerb`, `PräpVerb`, `PräpAdj`, `Dativverb`, `DatAkk`, `Reflexiv` or `zuInf`. Rare words are also tagged **`Extra`**.
+- **Suspend what you don't need yet:** Browse → search `tag:Extra` → select all → **Suspend**. Unsuspend them later, for example before B1.
+- **Learn verb patterns, not single verbs:** each *Gruppe* card (e.g. *ei – ie – ie*) lists the whole group. The single verb cards (*nehmen (unreg.)*) only exist for verbs that weren't already in the deck.
+- **Order:** to study the lists first, use Browse → `tag:Lernliste` → **Reposition** the new cards to the front.
+- **Deleting a duplicate:** remove it in Anki (Browse → select → Delete) **and** in the file. Otherwise the next import brings it back.
 
 ---
 

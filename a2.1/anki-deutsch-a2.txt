@@ -569,7 +569,6 @@ in einer WG wohnen	to live in a shared flat (die WG → in einer)	Phrase Grammat
 mit drei anderen Studenten	with three other students (mit + dative plural)	Phrase Grammatik
 der Wohnort	place of residence	Kap10
 die Wohnform	type of housing (WG, Wohnheim, bei den Eltern)	Kap10
-der Studiengang	degree programme, course of study	Kap10
 der Traum, die Träume	dream	Kap10
 die Hoffnung	hope	Kap10
 der Zukunftsplan, -pläne	plan for the future	Kap10
@@ -751,7 +750,6 @@ eine ganze Menge	quite a lot	Phrase Kap11
 auf jeden Fall	definitely, in any case	Phrase Kap11
 der Rhein	the Rhine (der!)	Kap11 Grammatik
 die Donau	the Danube	Kap11
-der Fluss, Flüsse	river	Kap11
 fließen – ist geflossen	to flow	Verb Kap11
 die Schifffahrt	shipping, navigation	Kap11
 im Schwarzwald	in the Black Forest (der Schwarzwald)	Kap11 Grammatik
@@ -765,7 +763,6 @@ der Irak / im Irak	Iraq / in Iraq	Kap11 Grammatik
 aus den USA / in den USA	from / in the USA (plural!)	Kap11 Grammatik
 in die USA fliegen	to fly to the USA	Kap11 Grammatik
 Ich wohne in der Schillerstraße.	I live on Schillerstraße. (streets: always "in der")	Grammatik Phrase
-der Wohnort, -e	place of residence (mein Wohnort)	Kap11
 das deutsche Kino	German cinema	Kap11
 mit Leuten sprechen	to talk to people (sprechen mit + Dativ, Pl. -n)	Phrase Grammatik
 Wechselpräpositionen	an, auf, hinter, in, neben, über, unter, vor, zwischen: Wo? → Dativ, Wohin? → Akkusativ	Grammatik
@@ -807,7 +804,6 @@ die Titelseite, -n	front page	Kap11
 das Sturmtief, -s	storm depression	Kap11
 der Schaden, Schäden	damage	Kap11
 der Verkehr	traffic	Kap11
-der Hagel	hail	Kap11
 die Sicht	visibility, view	Kap11
 der Blitzeinschlag, -schläge	lightning strike	Kap11
 Der Strom ist ausgefallen.	The power went out. (ausfallen)	Phrase Kap11
@@ -815,7 +811,6 @@ der Lebensmittelskandal, -e	food scandal	Kap11
 das Gift, -e	poison	Kap11
 die Probe, -n	sample; rehearsal	Kap11
 der Gehalt (an + Dat.)	content, level (Dioxin-Gehalt)	Kap11
-das Gehalt, Gehälter	salary (das!)	Kap10
 sechsmal so hoch wie erlaubt	six times as high as permitted	Phrase Kap11
 das Umweltamt, -ämter	environmental agency	Kap11
 der Trojaner, -	Trojan (virus)	Kap11
@@ -834,7 +829,6 @@ kündigen – hat gekündigt	to cancel (a contract, subscription); to resign	Ver
 der Gastwirt, -e	pub/restaurant owner	Kap11
 die Kneipe, -n	pub, bar	Kap11
 verärgert	annoyed	Adjektiv Kap11
-der Abschluss, Abschlüsse	qualification, degree	Kap11
 die Berufsausbildung, -en	vocational training	Kap11
 die Bildungspolitik	education policy	Kap11
 die Bundesregierung	federal government	Kap11
@@ -1052,7 +1046,6 @@ die Anzeige, -n	display, reading; advert; police report	Kap12
 eindeutig	clear, unambiguous	Kap12
 das Erdbeben, -	earthquake	Kap12
 das Trinkgeld	tip (money)	Kap12
-sich beschweren (über + Akk)	to complain (about)	Kap12
 die Beschwerde, -n	complaint	Kap12
 der Absender, -	sender	Kap12
 die Lieferung, -en	delivery	Kap12
@@ -1084,7 +1077,6 @@ kratzen	to scratch	Kap12
 die Hotline, -s	hotline	Kap13
 die Kundennummer, -n	customer number	Kap13
 die Kundendaten (Pl.)	customer data	Kap13
-der Internetanschluss, -anschlüsse	internet connection	Kap13
 der Monteur, -e	technician, fitter	Kap13
 Geld vom Konto abbuchen	to debit money from an account	Kap13
 den Betrag zurücküberweisen	to transfer the amount back	Kap13
@@ -1124,7 +1116,6 @@ dunkel / teuer / hoch + Endung	die dunkle Farbe, das teure Auto, das hohe Haus	G
 viel Stress vs. viele Monate	viel + singular (no ending) · viele + plural (with ending): seit vielen Monaten	Grammar Kap13
 Welche Hose? vs. Was für einen Schrank?	Welch- → answer with der/die/das (die schwarze Hose) · Was für ein- → answer with ein (einen großen Schrank)	Grammar Kap13
 Fürs Studieren ist man nie zu alt.	You're never too old to study.	Phrase Kap13
-einziehen (ist eingezogen)	to move in	Kap13
 der Typ, -en	guy (colloquial); type	Kap13
 hilfsbereit	helpful	Kap13
 mutig ↔ ängstlich	brave ↔ fearful	Kap13
@@ -1173,7 +1164,6 @@ preisgünstig	inexpensive	Kap13
 die Baustelle, -n	construction site	Kap13
 der Bagger, -	excavator, digger	Kap13
 die Hängematte, -n	hammock	Kap13
-der Putzplan, -pläne	cleaning rota	Kap13
 der Streit	argument, quarrel	Kap13
 nervig	annoying	Kap13
 erwachsen	grown-up, adult	Kap13
@@ -1219,7 +1209,6 @@ verzichten auf + A	to do without	Kap14
 teilnehmen an + D	to take part in	Kap14
 investieren in + A	to invest in	Kap14
 protestieren gegen + A	to protest against	Kap14
-sich bewerben um + A	to apply for	Kap14
 halten von + D	to think of (Was hältst du davon?)	Kap14
 jdn. bezeichnen als	to call/describe someone as	Kap14
 Es kommt zu + D	it leads to, there are (Es kommt zu langen Wartezeiten.)	Kap14
@@ -1264,3 +1253,271 @@ das Verhältnis, -se	relationship (zu + D)	Kap14
 der Betreuer, - / die Betreuerin, -nen	supervisor, advisor	Kap14
 Das ist kein Wunder.	No wonder.	Phrase Kap14
 Wer ist mit Putzen dran?	Whose turn is it to clean?	Phrase Kap14
+Reflexive: mich or mir?	another Akk object in the sentence → mir/dir (Ich wasche mir die Hände). No other object → mich/dich (Ich wasche mich).	Grammar Kap14
+Ich wundere ___ über sein Verhalten.	mich (no other Akk object)	Grammar Kap14
+Ich muss ___ ausruhen.	mich (sich ausruhen, no other object)	Grammar Kap14
+Kannst du ___ um meinen Hund kümmern?	dich (Akk)	Grammar Kap14
+Ich wünsche ___ einen neuen Mitbewohner.	mir (einen Mitbewohner = Akk object)	Grammar Kap14
+sich vorstellen: mich or mir?	Ich stelle mich vor. (introduce) · Ich kann mir das vorstellen. (imagine)	Grammar Kap14
+Reflexive or personal pronoun?	sich/mich only if the action goes back to the subject. Seine Mutter meldet ihn an. (not sich)	Grammar Kap14
+Das Studium gefällt ___ . (Sandy)	Es gefällt ihr. (not "sie gefällt sich")	Grammar Kap14
+Ich bereite ___ ___ zu. (den Kaffee, für mich)	Ich bereite ihn mir zu. (Akk pronoun before Dat pronoun)	Grammar Kap14
+Imperativ reflexiv: du beeilst dich	Beeil dich! (no du, no -st, pronoun stays)	Grammar Kap14
+Imperativ: du stellst dich vor	Stell dich vor!	Grammar Kap14
+Imperativ: du merkst dir den Plan	Merk dir den Plan!	Grammar Kap14
+Imperativ: du föhnst dich	Föhn dich!	Grammar Kap14
+Perfekt: sich betrinken / sich verlieben / sich schämen	hat sich betrunken / hat sich verliebt / hat sich geschämt	Grammar Kap14
+sich bedanken bei + D / für + A	to thank someone / for something	Kap14
+sich beeilen (mit + D)	to hurry (with)	Kap14
+sich betrinken (hat sich betrunken)	to get drunk	Kap14
+sich bewerben um/auf + A, bei + D	to apply for / to (a company)	Kap14
+sich fürchten vor + D	to be afraid of	Kap14
+sich schämen für + A	to be ashamed of	Kap14
+sich verlieben in + A	to fall in love with	Kap14
+sich wenden an + A	to turn to, contact	Kap14
+sich wundern über + A	to be surprised at	Kap14
+sich beschränken auf + A	to limit oneself to	Kap14
+sich unterhalten über + A	to talk/chat about	Kap14
+sich langweilen	to be bored	Kap14
+sich etwas leisten	to afford something	Kap14
+sich etwas merken	to remember, note something	Kap14
+sich ausruhen	to rest	Kap14
+sich rasieren	to shave	Kap14
+sich schminken	to put on make-up	Kap14
+sich föhnen	to blow-dry one's hair	Kap14
+sich die Haare färben	to dye one's hair	Kap14
+sich verstehen mit + D	to get on with	Kap14
+sich auskennen mit + D	to know a lot about	Kap14
+das Verhalten	behaviour	Kap14
+die Aufmerksamkeit	attention	Kap14
+der Staubsauger, -	vacuum cleaner	Kap14
+saugen / staubsaugen	to vacuum	Kap14
+der Staub	dust	Kap14
+der Eimer, -	bucket	Kap14
+die Bürste, -n	brush	Kap14
+spülen	to wash up; to rinse	Kap14
+wischen	to wipe, mop	Kap14
+abtrocknen	to dry (dishes)	Kap14
+bügeln	to iron	Kap14
+dreckig	dirty	Kap14
+unordentlich	untidy	Kap14
+der Albtraum, -träume	nightmare	Kap14
+jdm. zu etwas raten	to advise someone	Kap14
+sorgfältig	careful(ly), thorough(ly)	Kap14
+verbindlich	binding	Kap14
+Die Wahrheit kommt ans Licht.	The truth comes out.	Phrase Kap14
+Dem steht nichts im Wege.	Nothing stands in the way.	Phrase Kap14
+die WG-Kasse	shared flat money pot	Kap14
+die Warteliste, -n	waiting list	Kap14
+Unregelmäßige Verben Gruppe 1: ei – i – i	gleichen – glich – hat geglichen · greifen – griff – hat gegriffen · leiden – litt – hat gelitten · schneiden – schnitt – hat geschnitten · streiten – stritt – hat gestritten · beißen – biss – hat gebissen	Lernliste UnregVerb Gruppe1
+gleichen (unreg.)	er gleicht · glich · hat geglichen — to resemble	Lernliste UnregVerb Gruppe1 Extra
+greifen (unreg.)	er greift · griff · hat gegriffen — to grab (angreifen = to attack)	Lernliste UnregVerb Gruppe1 Extra
+leiden (unreg.)	er leidet · litt · hat gelitten — to suffer	Lernliste UnregVerb Gruppe1 Extra
+schneiden (unreg.)	er schneidet · schnitt · hat geschnitten — to cut	Lernliste UnregVerb Gruppe1
+Unregelmäßige Verben Gruppe 2: ei – ie – ie	beweisen – bewies – hat bewiesen · bleiben – blieb – ist geblieben · entscheiden – entschied – hat entschieden · heißen – hieß – hat geheißen · leihen – lieh – hat geliehen · scheinen – schien – hat geschienen · schreiben – schrieb – hat geschrieben · schreien – schrie – hat geschrien · schweigen – schwieg – hat geschwiegen · steigen – stieg – ist gestiegen · treiben – trieb – hat getrieben · verzeihen – verzieh – hat verziehen	Lernliste UnregVerb Gruppe2
+beweisen (unreg.)	er beweist · bewies · hat bewiesen — to prove	Lernliste UnregVerb Gruppe2 Extra
+heißen (unreg.)	er heißt · hieß · hat geheißen — to be called	Lernliste UnregVerb Gruppe2
+leihen (unreg.)	er leiht · lieh · hat geliehen — to lend / borrow	Lernliste UnregVerb Gruppe2
+schreiben (unreg.)	er schreibt · schrieb · hat geschrieben — to write	Lernliste UnregVerb Gruppe2
+schweigen (unreg.)	er schweigt · schwieg · hat geschwiegen — to be silent	Lernliste UnregVerb Gruppe2 Extra
+treiben (unreg.)	er treibt · trieb · hat getrieben — to drive; Sport treiben = do sport	Lernliste UnregVerb Gruppe2 Extra
+verzeihen (unreg.)	er verzeiht · verzieh · hat verziehen — to forgive	Lernliste UnregVerb Gruppe2 Extra
+Unregelmäßige Verben Gruppe 3: i – a – u	binden – band – hat gebunden · finden – fand – hat gefunden · gelingen – gelang – ist gelungen · singen – sang – hat gesungen · sinken – sank – ist gesunken · springen – sprang – ist gesprungen · stinken – stank – hat gestunken · trinken – trank – hat getrunken · zwingen – zwang – hat gezwungen · verschwinden – verschwand – ist verschwunden	Lernliste UnregVerb Gruppe3
+binden (unreg.)	er bindet · band · hat gebunden — to tie (verbinden = connect)	Lernliste UnregVerb Gruppe3 Extra
+gelingen (unreg.)	er gelingt · gelang · ist gelungen — to succeed (es gelingt mir)	Lernliste UnregVerb Gruppe3
+springen (unreg.)	er springt · sprang · ist gesprungen — to jump	Lernliste UnregVerb Gruppe3 Extra
+stinken (unreg.)	er stinkt · stank · hat gestunken — to stink	Lernliste UnregVerb Gruppe3 Extra
+trinken (unreg.)	er trinkt · trank · hat getrunken — to drink	Lernliste UnregVerb Gruppe3
+zwingen (unreg.)	er zwingt · zwang · hat gezwungen — to force	Lernliste UnregVerb Gruppe3 Extra
+verschwinden (unreg.)	er verschwindet · verschwand · ist verschwunden — to disappear	Lernliste UnregVerb Gruppe3
+Unregelmäßige Verben Gruppe 4: i/ä/o – a – o	beginnen – begann – hat begonnen · gewinnen – gewann – hat gewonnen · schwimmen – schwamm – ist geschwommen · gebären – gebar – hat geboren · kommen – kam – ist gekommen	Lernliste UnregVerb Gruppe4
+beginnen (unreg.)	er beginnt · begann · hat begonnen — to begin	Lernliste UnregVerb Gruppe4
+gewinnen (unreg.)	er gewinnt · gewann · hat gewonnen — to win	Lernliste UnregVerb Gruppe4
+schwimmen (unreg.)	er schwimmt · schwamm · ist geschwommen — to swim	Lernliste UnregVerb Gruppe4
+gebären (unreg.)	er gebärt · gebar · hat geboren — to give birth (ich bin geboren)	Lernliste UnregVerb Gruppe4 Extra
+kommen (unreg.)	er kommt · kam · ist gekommen — to come	Lernliste UnregVerb Gruppe4
+Unregelmäßige Verben Gruppe 5: a – u – a	backen – backte – hat gebacken · fahren – fuhr – ist gefahren · laden – lud – hat geladen · schlagen – schlug – hat geschlagen · tragen – trug – hat getragen · wachsen – wuchs – ist gewachsen · waschen – wusch – hat gewaschen	Lernliste UnregVerb Gruppe5
+backen (unreg.)	er backt/bäckt · backte · hat gebacken — to bake	Lernliste UnregVerb Gruppe5
+fahren (unreg.)	er fährt · fuhr · ist gefahren — to drive, go	Lernliste UnregVerb Gruppe5
+laden (unreg.)	er lädt · lud · hat geladen — to load (einladen = invite)	Lernliste UnregVerb Gruppe5 Extra
+schlagen (unreg.)	er schlägt · schlug · hat geschlagen — to hit, beat	Lernliste UnregVerb Gruppe5
+tragen (unreg.)	er trägt · trug · hat getragen — to carry; to wear	Lernliste UnregVerb Gruppe5
+wachsen (unreg.)	er wächst · wuchs · ist gewachsen — to grow	Lernliste UnregVerb Gruppe5
+waschen (unreg.)	er wäscht · wusch · hat gewaschen — to wash	Lernliste UnregVerb Gruppe5
+Unregelmäßige Verben Gruppe 6: ie/e/ü – o – o	biegen – bog – ist gebogen · bieten – bot – hat geboten · fliegen – flog – ist geflogen · fließen – floss – ist geflossen · frieren – fror – hat gefroren · riechen – roch – hat gerochen · schieben – schob – hat geschoben · schließen – schloss – hat geschlossen · verlieren – verlor – hat verloren · wiegen – wog – hat gewogen · ziehen – zog – ist/hat gezogen · heben – hob – hat gehoben · betrügen – betrog – hat betrogen · lügen – log – hat gelogen	Lernliste UnregVerb Gruppe6
+biegen (unreg.)	er biegt · bog · ist gebogen — to turn (um die Ecke)	Lernliste UnregVerb Gruppe6 Extra
+bieten (unreg.)	er bietet · bot · hat geboten — to offer	Lernliste UnregVerb Gruppe6
+frieren (unreg.)	er friert · fror · hat gefroren — to be cold, freeze	Lernliste UnregVerb Gruppe6
+schieben (unreg.)	er schiebt · schob · hat geschoben — to push	Lernliste UnregVerb Gruppe6 Extra
+verlieren (unreg.)	er verliert · verlor · hat verloren — to lose	Lernliste UnregVerb Gruppe6
+wiegen (unreg.)	er wiegt · wog · hat gewogen — to weigh	Lernliste UnregVerb Gruppe6 Extra
+ziehen (unreg.)	er zieht · zog · ist/hat gezogen — to move (house) / to pull	Lernliste UnregVerb Gruppe6
+heben (unreg.)	er hebt · hob · hat gehoben — to lift	Lernliste UnregVerb Gruppe6 Extra
+betrügen (unreg.)	er betrügt · betrog · hat betrogen — to cheat	Lernliste UnregVerb Gruppe6 Extra
+lügen (unreg.)	er lügt · log · hat gelogen — to lie (tell lies)	Lernliste UnregVerb Gruppe6 Extra
+Unregelmäßige Verben Gruppe 7: e – a – e	essen – aß – hat gegessen · fressen – fraß – hat gefressen · geben – gab – hat gegeben · geschehen – geschah – ist geschehen · lesen – las – hat gelesen · messen – maß – hat gemessen · sehen – sah – hat gesehen · treten – trat – ist getreten · vergessen – vergaß – hat vergessen	Lernliste UnregVerb Gruppe7
+essen (unreg.)	er isst · aß · hat gegessen — to eat	Lernliste UnregVerb Gruppe7
+fressen (unreg.)	er frisst · fraß · hat gefressen — to eat (animals)	Lernliste UnregVerb Gruppe7 Extra
+geben (unreg.)	er gibt · gab · hat gegeben — to give (es gab = there was)	Lernliste UnregVerb Gruppe7
+geschehen (unreg.)	er geschieht · geschah · ist geschehen — to happen	Lernliste UnregVerb Gruppe7 Extra
+sehen (unreg.)	er sieht · sah · hat gesehen — to see	Lernliste UnregVerb Gruppe7
+treten (unreg.)	er tritt · trat · ist getreten — to step; to kick	Lernliste UnregVerb Gruppe7 Extra
+Unregelmäßige Verben Gruppe 8: e – a – o	sich bewerben – bewarb sich – hat sich beworben · brechen – brach – hat gebrochen · empfehlen – empfahl – hat empfohlen · erschrecken – erschrak – ist erschrocken · gelten – galt – hat gegolten · helfen – half – hat geholfen · nehmen – nahm – hat genommen · sprechen – sprach – hat gesprochen · stehlen – stahl – hat gestohlen · sterben – starb – ist gestorben · treffen – traf – hat getroffen · werfen – warf – hat geworfen	Lernliste UnregVerb Gruppe8
+brechen (unreg.)	er bricht · brach · hat gebrochen — to break	Lernliste UnregVerb Gruppe8 Extra
+erschrecken (unreg.)	er erschrickt · erschrak · ist erschrocken — to get a fright	Lernliste UnregVerb Gruppe8 Extra
+gelten (unreg.)	er gilt · galt · hat gegolten — to be valid	Lernliste UnregVerb Gruppe8 Extra
+nehmen (unreg.)	er nimmt · nahm · hat genommen — to take	Lernliste UnregVerb Gruppe8
+sprechen (unreg.)	er spricht · sprach · hat gesprochen — to speak	Lernliste UnregVerb Gruppe8
+stehlen (unreg.)	er stiehlt · stahl · hat gestohlen — to steal	Lernliste UnregVerb Gruppe8 Extra
+sterben (unreg.)	er stirbt · starb · ist gestorben — to die	Lernliste UnregVerb Gruppe8
+werfen (unreg.)	er wirft · warf · hat geworfen — to throw	Lernliste UnregVerb Gruppe8
+Unregelmäßige Verben Gruppe 9: a/ä/e – i/ie – a	anfangen – fing an – hat angefangen · hängen – hing – hat gehangen · braten – briet – hat gebraten · fallen – fiel – ist gefallen · halten – hielt – hat gehalten · lassen – ließ – hat gelassen · raten – riet – hat geraten · schlafen – schlief – hat geschlafen · gehen – ging – ist gegangen	Lernliste UnregVerb Gruppe9
+hängen (unreg.)	er hängt · hing · hat gehangen — to hang, be hanging (hängte/gehängt = to hang sth up)	Lernliste UnregVerb Gruppe9 Extra
+braten (unreg.)	er brät · briet · hat gebraten — to fry, roast	Lernliste UnregVerb Gruppe9 Extra
+halten (unreg.)	er hält · hielt · hat gehalten — to hold; to stop	Lernliste UnregVerb Gruppe9
+lassen (unreg.)	er lässt · ließ · hat gelassen — to let; to leave	Lernliste UnregVerb Gruppe9
+raten (unreg.)	er rät · riet · hat geraten — to advise; to guess	Lernliste UnregVerb Gruppe9
+gehen (unreg.)	er geht · ging · ist gegangen — to go	Lernliste UnregVerb Gruppe9
+Unregelmäßige Verben Gruppe 10: u/au – ie/a – u/a/au	rufen – rief – hat gerufen · tun – tat – hat getan · laufen – lief – ist gelaufen	Lernliste UnregVerb Gruppe10
+rufen (unreg.)	er ruft · rief · hat gerufen — to call	Lernliste UnregVerb Gruppe10
+tun (unreg.)	er tut · tat · hat getan — to do	Lernliste UnregVerb Gruppe10
+laufen (unreg.)	er läuft · lief · ist gelaufen — to run, walk	Lernliste UnregVerb Gruppe10
+Unregelmäßige Verben Gruppe 11: i/ie – a – e	bitten – bat – hat gebeten · sitzen – saß – hat gesessen · liegen – lag – hat gelegen	Lernliste UnregVerb Gruppe11
+bitten (unreg.)	er bittet · bat · hat gebeten — to ask, request	Lernliste UnregVerb Gruppe11
+sitzen (unreg.)	er sitzt · saß · hat gesessen — to sit	Lernliste UnregVerb Gruppe11
+Unregelmäßige Verben Gruppe 12: gemischte Verben: e/i – a – a (+ -te)	brennen – brannte – hat gebrannt · denken – dachte – hat gedacht · kennen – kannte – hat gekannt · nennen – nannte – hat genannt · rennen – rannte – ist gerannt · senden – sandte/sendete – hat gesandt/gesendet · stehen – stand – hat gestanden · bringen – brachte – hat gebracht	Lernliste UnregVerb Gruppe12
+brennen (unreg.)	er brennt · brannte · hat gebrannt — to burn	Lernliste UnregVerb Gruppe12 Extra
+denken (unreg.)	er denkt · dachte · hat gedacht — to think	Lernliste UnregVerb Gruppe12
+kennen (unreg.)	er kennt · kannte · hat gekannt — to know (people, places)	Lernliste UnregVerb Gruppe12
+rennen (unreg.)	er rennt · rannte · ist gerannt — to run, race	Lernliste UnregVerb Gruppe12 Extra
+senden (unreg.)	er sendet · sandte/sendete · hat gesandt/gesendet — to send; to broadcast	Lernliste UnregVerb Gruppe12 Extra
+stehen (unreg.)	er steht · stand · hat gestanden — to stand	Lernliste UnregVerb Gruppe12
+bringen (unreg.)	er bringt · brachte · hat gebracht — to bring	Lernliste UnregVerb Gruppe12
+Unregelmäßige Verben Gruppe 13: Sonderformen (haben, sein, werden, Modalverben, wissen)	haben – hatte – hat gehabt · sein – war – ist gewesen · werden – wurde – ist geworden · sollen – sollte – hat gesollt · wollen – wollte – hat gewollt · können – konnte – hat gekonnt · dürfen – durfte – hat gedurft · müssen – musste – hat gemusst · mögen – mochte – hat gemocht · wissen – wusste – hat gewusst	Lernliste UnregVerb Gruppe13
+haben (unreg.)	er hat · hatte · hat gehabt — to have	Lernliste UnregVerb Gruppe13
+sein (unreg.)	er ist · war · ist gewesen — to be	Lernliste UnregVerb Gruppe13
+sollen (unreg.)	er soll · sollte · hat gesollt — should	Lernliste UnregVerb Gruppe13
+wollen (unreg.)	er will · wollte · hat gewollt — to want	Lernliste UnregVerb Gruppe13
+können (unreg.)	er kann · konnte · hat gekonnt — can	Lernliste UnregVerb Gruppe13
+dürfen (unreg.)	er darf · durfte · hat gedurft — may	Lernliste UnregVerb Gruppe13
+müssen (unreg.)	er muss · musste · hat gemusst — must	Lernliste UnregVerb Gruppe13
+mögen (unreg.)	er mag · mochte · hat gemocht — to like	Lernliste UnregVerb Gruppe13
+wissen (unreg.)	er weiß · wusste · hat gewusst — to know (facts)	Lernliste UnregVerb Gruppe13
+sich aufregen über + A	to get worked up about · Sie hat sich über das Ergebnis aufgeregt.	Lernliste PräpVerb
+aufhören mit + D	to stop (doing) · Er will mit dem Rauchen aufhören.	Lernliste PräpVerb
+beginnen mit + D	to begin with · Wir beginnen jetzt mit der Prüfung.	Lernliste PräpVerb
+sich bemühen um + A	to make an effort (to get) · Eva bemüht sich um eine bessere Aussprache.	Lernliste PräpVerb
+sich beziehen auf + A	to refer to · Das Pronomen „es“ bezieht sich auf das Kind.	Lernliste PräpVerb Extra
+danken für + A	to thank for (jdm.) · Ich danke dir für den schönen Abend.	Lernliste PräpVerb
+denken über + A	to think about (opinion) · Was denkst du über soziale Netzwerke?	Lernliste PräpVerb
+einladen zu + D	to invite to · Ich lade dich zu meinem Geburtstag ein.	Lernliste PräpVerb
+sich entschließen zu + D	to resolve to, decide to · Ich habe mich zu einer Reise entschlossen.	Lernliste PräpVerb
+sich erholen von + D	to recover from · Hast du dich von der Arbeit erholt?	Lernliste PräpVerb
+erkennen an + D	to recognise by · Die Polizei hat den Dieb an einer Tätowierung erkannt.	Lernliste PräpVerb Extra
+sich erkundigen bei + D / nach + D	to enquire (with sb) about · Erkundigen Sie sich bei der Sekretärin nach einem Termin.	Lernliste PräpVerb
+ersetzen durch + A	to replace with · Ersetzen Sie die Verben durch Nomen.	Lernliste PräpVerb Extra
+folgen aus + D	to follow from (result) · Was folgt daraus?	Lernliste PräpVerb Extra
+gehören zu + D	to belong to, be part of · Spinnen gehören nicht zu den Insekten.	Lernliste PräpVerb
+glauben an + A	to believe in · Glaubst du an Gott?	Lernliste PräpVerb
+gratulieren zu + D	to congratulate (jdm.) on · Wir gratulieren dir zum Geburtstag!	Lernliste PräpVerb
+halten für + A	to consider (sb/sth) to be · Ich halte ihn für einen netten Menschen.	Lernliste PräpVerb
+sich halten an + A	to stick to (rules) · Er hält sich nie an die Regeln.	Lernliste PräpVerb
+handeln mit + D	to trade in · Der Shop handelt mit Büchern.	Lernliste PräpVerb
+handeln von + D	to be about (text, film) · Der Text handelt von einer Familie.	Lernliste PräpVerb
+sich irren in + D	to be mistaken about · Der Briefträger hat sich in der Adresse geirrt.	Lernliste PräpVerb
+klagen über + A	to complain about (pain, problems) · Sie klagt über Kopfschmerzen.	Lernliste PräpVerb
+leiden an + D	to suffer from (an illness) · Sie leidet an einer Erkältung.	Lernliste PräpVerb
+leiden unter + D	to suffer from (conditions) · Ich leide unter der Hitze.	Lernliste PräpVerb
+liegen an + D	to be due to · Die Kopfschmerzen liegen am Wetter.	Lernliste PräpVerb
+nachdenken über + A	to think about, reflect on · Er denkt oft über sein Leben nach.	Lernliste PräpVerb
+rechnen mit + D	to expect, count on · Mit so schweren Aufgaben habe ich nicht gerechnet.	Lernliste PräpVerb
+schmecken nach + D	to taste of · Das schmeckt nach Knoblauch.	Lernliste PräpVerb
+schreiben an + A	to write to · Ich schreibe einen Brief an das Finanzamt.	Lernliste PräpVerb
+schreiben über + A	to write about · Schreiben Sie einen Text über das Thema.	Lernliste PräpVerb
+sorgen für + A	to take care of, ensure · Sorgen Sie für gute Belüftung.	Lernliste PräpVerb
+sterben an + D	to die of · Er ist an einem Herzinfarkt gestorben.	Lernliste PräpVerb
+streiken für + A	to strike for · Die Arbeiter streiken für mehr Lohn.	Lernliste PräpVerb Extra
+sich streiten mit + D / um + A / über + A	to argue with / over / about · Sie streitet sich mit ihrer Schwester um eine Puppe.	Lernliste PräpVerb
+überreden zu + D	to persuade to · Darf ich Sie zu einem Kaffee überreden?	Lernliste PräpVerb
+überzeugen von + D	to convince of · Er hat den Chef von seinen Fähigkeiten überzeugt.	Lernliste PräpVerb
+sich unterhalten mit + D	to chat with · Ich unterhalte mich mit dir über deinen Text.	Lernliste PräpVerb
+sich verabreden mit + D	to arrange to meet · Ich habe mich mit meiner Schwester verabredet.	Lernliste PräpVerb
+verstehen von + D	to know about · Er versteht nichts von Politik.	Lernliste PräpVerb Extra
+sich befinden	to be located · Die Schule befindet sich im Zentrum.	Lernliste Reflexiv
+sich ereignen	to happen, occur · Wann hat sich der Unfall ereignet?	Lernliste Reflexiv Extra
+sich erkälten	to catch a cold · Ich habe mich erkältet.	Lernliste Reflexiv
+sich verhalten	to behave · Wie soll ich mich verhalten?	Lernliste Reflexiv
+sich etwas vornehmen	to plan, resolve to do sth · Du hast dir zu viel vorgenommen.	Lernliste Reflexiv
+antworten + Dativ	to answer (sb) · Du antwortest mir nicht.	Lernliste Dativverb
+begegnen + Dativ	to bump into, meet (ist begegnet) · Ich begegne oft meiner Nachbarin.	Lernliste Dativverb
+danken + Dativ	to thank · Ich danke dir.	Lernliste Dativverb
+einfallen + Dativ	to occur to · Mir fällt nichts ein.	Lernliste Dativverb
+fehlen + Dativ	to be missed by · Du fehlst mir. = I miss you.	Lernliste Dativverb
+folgen + Dativ	to follow · Bitte folgen Sie mir.	Lernliste Dativverb
+gehen (Wie geht es …?) + Dativ	to be (feeling) · Wie geht es dir? – Mir geht es gut.	Lernliste Dativverb
+gehören + Dativ	to belong to · Das Auto gehört mir.	Lernliste Dativverb
+gelingen + Dativ	to succeed (for sb) · Die Suppe ist dir gut gelungen.	Lernliste Dativverb
+genügen + Dativ	to be enough for · Ein Stück genügt mir.	Lernliste Dativverb Extra
+gratulieren + Dativ	to congratulate · Wir gratulieren dir!	Lernliste Dativverb
+leidtun + Dativ	to be sorry · Es tut mir leid.	Lernliste Dativverb
+nützen + Dativ	to be of use to · Der Stadtplan nützt mir nichts.	Lernliste Dativverb Extra
+passen + Dativ	to fit, suit · Die Hose passt mir nicht.	Lernliste Dativverb
+passieren + Dativ	to happen to · Mir ist nichts passiert.	Lernliste Dativverb
+schaden + Dativ	to harm · Rauchen schadet der Gesundheit.	Lernliste Dativverb Extra
+schmecken + Dativ	to taste good to · Das Essen schmeckt mir.	Lernliste Dativverb
+sein (Mir ist …) + Dativ	to feel · Mir ist kalt. Mir ist langweilig.	Lernliste Dativverb
+stehen + Dativ	to suit (clothes) · Die Jacke steht dir gut.	Lernliste Dativverb
+vertrauen + Dativ	to trust · Vertraust du mir nicht?	Lernliste Dativverb
+verzeihen + Dativ	to forgive · Ich verzeihe dir.	Lernliste Dativverb
+wehtun + Dativ	to hurt · Der Kopf tut mir weh.	Lernliste Dativverb
+widersprechen + Dativ	to contradict · Warum widersprichst du mir?	Lernliste Dativverb Extra
+zuhören + Dativ	to listen to · Hör mir zu!	Lernliste Dativverb
+zusehen + Dativ	to watch · Ich sehe dir beim Spielen zu.	Lernliste Dativverb
+zustimmen + Dativ	to agree with · Ich stimme dir zu.	Lernliste Dativverb
+Verben mit Dativ (Person) + Akkusativ (Sache)	jdm. etw. geben, bringen, schenken, schicken, zeigen, erklären, erzählen, sagen, leihen, empfehlen, wünschen … · Ich zeige dir (D) meine Fotos (A).	Lernliste DatAkk Grammar
+jdm. etw. anbieten	to offer sb sth · Darf ich Ihnen einen Kaffee anbieten?	Lernliste DatAkk
+jdm. etw. erlauben	to allow sb sth · Der Arzt erlaubt mir nur Obst.	Lernliste DatAkk
+jdm. etw. verbieten	to forbid sb sth · Der Arzt verbietet mir Alkohol.	Lernliste DatAkk
+jdm. etw. schulden	to owe sb sth · Du schuldest mir 100 Euro.	Lernliste DatAkk
+jdm. etw. überlassen	to leave sth to sb · Überlassen Sie das unserer Sekretärin.	Lernliste DatAkk Extra
+jdm. etw. verschweigen	to keep sth from sb · Er verschweigt seiner Frau etwas.	Lernliste DatAkk Extra
+jdm. etw. vorlesen	to read sth aloud to sb · Oma liest den Enkeln eine Geschichte vor.	Lernliste DatAkk
+jdm. etw. vorschlagen	to suggest sth to sb · Bitte schlagen Sie mir einen Termin vor.	Lernliste DatAkk
+jdm. etw. wegnehmen	to take sth away from sb · Die Mutter nimmt dem Kind das Messer weg.	Lernliste DatAkk
+jdm. etw. liefern	to deliver sth to sb · Wir liefern Ihnen die Waschmaschine ins Haus.	Lernliste DatAkk
+froh / glücklich / erfreut / traurig / entsetzt / erstaunt + ?	über + A · Ich bin froh über das Ergebnis.	Lernliste PräpAdj
+dankbar / typisch / charakteristisch / geeignet / interessant / nützlich / schädlich + ?	für + A · Rauchen ist schädlich für die Gesundheit.	Lernliste PräpAdj
+abhängig von + D	dependent on · Das ist vom Wetter abhängig.	Lernliste PräpAdj
+angewiesen auf + A	reliant on · Ich bin auf deine Hilfe angewiesen.	Lernliste PräpAdj
+bekannt mit + D	acquainted with · Mit Frau Müller bin ich lange bekannt.	Lernliste PräpAdj
+beliebt bei + D	popular with · Sie ist bei den Schülern beliebt.	Lernliste PräpAdj
+bereit zu + D	ready for, willing to · Seid ihr zum Abflug bereit?	Lernliste PräpAdj
+berechtigt zu + D	entitled to · Sie sind nicht dazu berechtigt, hier zu parken.	Lernliste PräpAdj Extra
+böse auf + A	angry with · Tim ist böse auf seine Eltern.	Lernliste PräpAdj
+entschlossen zu + D	determined to · Ich bin entschlossen, die Prüfung zu machen.	Lernliste PräpAdj
+fähig zu + D	capable of · Er ist zu allem fähig.	Lernliste PräpAdj
+fertig mit + D	finished with · Bist du fertig mit der Übung?	Lernliste PräpAdj
+frei von + D	free of · frei von Schmerzen	Lernliste PräpAdj Extra
+freundlich zu + D	friendly to · Sei freundlich zu den Nachbarn.	Lernliste PräpAdj
+gespannt auf + A	eager/curious to see · Ich bin gespannt auf das Ende.	Lernliste PräpAdj
+interessiert an + D	interested in · Ich bin an deinem Auto interessiert.	Lernliste PräpAdj
+müde von + D	tired from · müde von der Party	Lernliste PräpAdj
+neidisch auf + A	jealous of · Max ist neidisch auf seinen Nachbarn.	Lernliste PräpAdj
+reich an + D	rich in · reich an Regeln und Ausnahmen	Lernliste PräpAdj Extra
+schuld an + D	to blame for · Er ist schuld an dem Unfall.	Lernliste PräpAdj
+überzeugt von + D	convinced of · Ich bin davon nicht überzeugt.	Lernliste PräpAdj
+vergleichbar mit + D	comparable to · nicht vergleichbar mit türkischem Kaffee	Lernliste PräpAdj Extra
+verwandt mit + D	related to · Seid ihr miteinander verwandt?	Lernliste PräpAdj
+zufrieden mit + D	satisfied with · Wir sind mit der Wohnung zufrieden.	Lernliste PräpAdj
+zu-Infinitiv: Verben (Plan / Versuch / Ende)	planen, vorhaben, beabsichtigen, beschließen, sich entschließen, versuchen, anfangen/beginnen, aufhören, vergessen, hoffen, fürchten, sich weigern, drohen, ankündigen · Wir haben vor, nächstes Jahr zu heiraten.	Lernliste zuInf Grammar
+zu-Infinitiv: Verben mit Person im Dativ/Akk	jdm. empfehlen / raten / erlauben / verbieten / anbieten / versprechen / helfen, jdn. bitten … zu · Ich rate dir, jeden Tag Vokabeln zu lernen.	Lernliste zuInf Grammar
+zu-Infinitiv: Es ist + Adjektiv	Es ist gut / wichtig / (nicht) möglich / verboten / erlaubt / leicht / gesund / langweilig / interessant, … zu … · Ich finde es toll, im Ausland zu studieren.	Lernliste zuInf Grammar
+zu-Infinitiv: Nomen	Lust / Zeit / Angst / die Möglichkeit / den Plan / den Wunsch / die Absicht / Probleme / das Glück haben, … zu … · Hast du Lust, ins Kino zu gehen?	Lernliste zuInf Grammar
+zu-Infinitiv: scheinen	seem to · Die Nachbarin scheint sehr schüchtern zu sein.	Lernliste zuInf Grammar
+zu-Infinitiv Vergangenheit: … gemacht zu haben	for something already done · Es tut mir leid, dich verletzt zu haben. Er meint, genug gelernt zu haben.	Lernliste zuInf Grammar
+zu-Infinitiv mit da(r)-	denken an / warnen vor / sich bemühen um → daran, davor, darum … zu · Denk daran, die Fenster zuzumachen!	Lernliste zuInf Grammar
+beabsichtigen	to intend	Lernliste zuInf Extra
+sich weigern	to refuse	Lernliste zuInf
+verlangen	to demand	Lernliste zuInf
+beschließen (hat beschlossen)	to decide, resolve	Lernliste zuInf
+gewohnt sein, … zu	to be used to (doing)	Lernliste zuInf
