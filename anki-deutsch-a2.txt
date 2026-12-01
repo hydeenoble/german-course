@@ -1521,3 +1521,149 @@ sich weigern	to refuse	Lernliste zuInf
 verlangen	to demand	Lernliste zuInf
 beschließen (hat beschlossen)	to decide, resolve	Lernliste zuInf
 gewohnt sein, … zu	to be used to (doing)	Lernliste zuInf
+einander vs. sich	einander = each other → only with a PLURAL subject. Die Frau ärgert sich (not einander). Das Paar (sg.) liebt sich.	Grammar Kap14
+Präposition + einander	miteinander, aufeinander, füreinander, übereinander: Redet miteinander! Passt aufeinander auf!	Grammar Kap14
+Imperativ ihr: sich kümmern	Kümmert euch um …! (ihr → euch, never sich)	Grammar Kap14
+Imperativ du: sich (etwas) schenken	Schenk dir Zeit! (Zeit = Akk object → dir)	Grammar Kap14
+Imperativ du: sich vergessen / sich ändern	Vergiss dich nicht! Ändere dich nicht!	Grammar Kap14
+Imperativ Sie: öffnen / vergessen	Öffnen Sie die Tür! Vergessen Sie es! (Sie always included)	Grammar Kap15
+Imperativ du: sich ärgern	Ärgere dich nicht!	Grammar Kap15
+Imperativ ihr: aufräumen	Räumt auf! (prefix at the end)	Grammar Kap15
+laufen – Perfekt	ist gelaufen (movement → sein)	Grammar Kap15
+Nebensatz: word order	conjunction + SUBJECT + time/other + verb at the end: …, obwohl ich damals sehr schüchtern war.	Grammar Kap15
+…, dass die Deutschen so kalt ___ (sein, distanziert)	…, dass die Deutschen so kalt und distanziert sind.	Grammar Kap15
+…, weil ich viele Freunde ___ (finden, Perfekt)	…, weil ich viele neue Freunde gefunden habe.	Grammar Kap15
+sich küssen / einander küssen	to kiss (each other)	Kap14
+ehren	to honour	Kap14
+respektieren	to respect	Kap14
+kritisieren	to criticise	Kap14
+frisch gebacken (Ehepaar)	newly-wed (lit. freshly baked)	Phrase Kap14
+in guten und in schlechten Zeiten	in good times and bad	Phrase Kap14
+die Ankunft	arrival	Kap15
+distanziert	distant, reserved	Kap15
+aufgeregt	excited, nervous	Kap15
+inzwischen	meanwhile, by now	Kap15
+Man lernt nie aus.	You live and learn. (lit. one never finishes learning)	Phrase Kap15
+die Küche, -n	kitchen; cuisine (die italienische Küche)	Küche
+der Herd, -e	cooker, stove	Küche
+der Backofen, -öfen	oven	Küche
+die Mikrowelle, -n	microwave	Küche
+der Kühlschrank, -schränke	fridge	Küche
+das Gefrierfach, -fächer	freezer compartment	Küche
+die Spülmaschine, -n / der Geschirrspüler, -	dishwasher	Küche
+die Spüle, -n	sink (kitchen)	Küche
+der Wasserkocher, -	kettle	Küche
+der Toaster, -	toaster	Küche
+der Mixer, -	blender	Küche
+die Waage, -n	scales	Küche
+der Küchenschrank, -schränke	kitchen cupboard	Küche
+die Schublade, -n	drawer	Küche
+die Arbeitsfläche, -n	worktop	Küche Extra
+der Topf, die Töpfe	pot, saucepan	Küche
+der Deckel, -	lid	Küche
+die Pfanne, -n	frying pan	Küche
+die Schüssel, -n	bowl	Küche
+das Schneidebrett, -er	chopping board	Küche
+das Sieb, -e	sieve, colander	Küche
+der Kochlöffel, -	wooden spoon	Küche
+der Schneebesen, -	whisk	Küche Extra
+die Reibe, -n	grater	Küche Extra
+der Dosenöffner, -	tin opener	Küche Extra
+das Backblech, -e	baking tray	Küche
+das Geschirr	dishes, crockery	Küche
+das Besteck	cutlery	Küche
+der Teller, -	plate	Küche
+die Tasse, -n	cup	Küche
+das Glas, die Gläser	glass; jar	Küche
+das Messer, -	knife	Küche
+die Gabel, -n	fork	Küche
+der Löffel, -	spoon	Küche
+die Serviette, -n	napkin	Küche
+das Spültuch, -tücher / das Geschirrtuch, -tücher	dishcloth / tea towel	Küche Extra
+der Abfalleimer, - / der Mülleimer, -	bin	Küche
+das Rezept, -e	recipe	Küche
+das Gericht, -e	dish (meal)	Küche
+die Vorspeise / das Hauptgericht / die Nachspeise (der Nachtisch)	starter / main course / dessert	Küche
+das Mehl	flour	Küche
+der Zucker	sugar	Küche
+das Salz	salt	Küche
+das Gewürz, -e	spice	Küche
+der Knoblauch	garlic	Küche
+die Zwiebel, -n	onion	Küche
+die Kartoffel, -n	potato	Küche
+die Tomate, -n	tomato	Küche
+die Paprika, -(s)	pepper (vegetable)	Küche
+die Karotte, -n / die Möhre, -n	carrot	Küche
+der Reis	rice	Küche
+die Nudeln (Pl.)	pasta, noodles	Küche
+die Butter	butter	Küche
+die Sahne	cream	Küche
+das Ei, -er	egg	Küche
+der Quark	quark (soft cheese)	Küche
+die Hefe	yeast	Küche Extra
+das Hähnchen, -	chicken (food)	Küche
+das Hackfleisch	minced meat	Küche
+die Brühe, -n	stock, broth	Küche Extra
+die Soße, -n	sauce	Küche
+der Teig, -e	dough, batter	Küche
+kochen	to cook; to boil	Küche
+schälen	to peel	Küche
+(klein) schneiden	to cut (up), chop	Küche
+würfeln	to dice	Küche
+reiben (hat gerieben)	to grate	Küche
+rühren / umrühren	to stir	Küche
+mischen / vermischen	to mix	Küche
+schlagen (Sahne / Eier)	to whip, beat	Küche
+würzen	to season	Küche
+salzen / pfeffern	to salt / to pepper	Küche
+abschmecken	to season to taste	Küche
+anbraten	to sear, fry briefly	Küche
+dünsten	to steam, sweat (vegetables)	Küche Extra
+(auf)kochen	to bring to the boil	Küche
+köcheln (lassen)	to simmer	Küche Extra
+backen (bäckt/backt, hat gebacken)	to bake	Küche
+grillen	to grill, barbecue	Küche
+erhitzen	to heat	Küche
+(den Ofen) vorheizen	to preheat (the oven)	Küche
+hinzufügen / dazugeben	to add	Küche
+abgießen (hat abgegossen)	to drain	Küche
+gießen (hat gegossen)	to pour	Küche
+verteilen	to spread, distribute	Küche
+abkühlen lassen	to let cool	Küche
+servieren	to serve	Küche
+probieren	to taste, try	Küche
+den Tisch decken / abräumen	to lay / clear the table	Küche
+Geschirr spülen / abwaschen	to do the washing-up	Küche
+die Spülmaschine ein-/ausräumen	to load / unload the dishwasher	Küche
+einfrieren / auftauen	to freeze / to defrost	Küche
+scharf	spicy, hot	Küche
+süß / salzig / sauer / bitter	sweet / salty / sour / bitter	Küche
+frisch	fresh	Küche
+roh	raw	Küche
+gar / durch	cooked through	Küche Extra
+knusprig	crispy	Küche
+fettig	greasy	Küche
+vegetarisch / vegan	vegetarian / vegan	Küche
+das Gramm (g)	gram – 200 Gramm Mehl (no plural!)	Küche
+das Kilo(gramm) (kg)	kilo – zwei Kilo Kartoffeln	Küche
+das Pfund	pound (= 500 g) – ein Pfund Butter	Küche
+der Liter (l) / der Milliliter (ml)	litre / millilitre – ein Liter Milch	Küche
+der Esslöffel (EL) / der Teelöffel (TL)	tablespoon / teaspoon – 2 EL Öl	Küche
+eine Prise Salz	a pinch of salt	Küche
+ein Stück Butter / ein Stück Kuchen	a piece of butter / cake	Küche
+eine Scheibe Brot / Käse	a slice of bread / cheese	Küche
+eine Packung Nudeln	a packet of pasta	Küche
+eine Dose Tomaten	a tin of tomatoes	Küche
+eine Flasche Wasser	a bottle of water	Küche
+ein Becher Joghurt / Sahne	a pot of yoghurt / cream	Küche
+ein Bund Petersilie	a bunch of parsley	Küche
+eine Tüte Milch / ein Glas Marmelade	a carton of milk / a jar of jam	Küche
+Mengenangaben: Grammar	no "von": ein Kilo Tomaten, eine Tasse Kaffee · Gramm/Kilo/Liter/Stück stay singular: 3 Kilo, 2 Liter · but: zwei Flaschen, drei Dosen	Grammar Küche
+Rezept: Infinitiv oder Imperativ	Zwiebeln schälen und klein schneiden. = Schälen Sie die Zwiebeln … / Schäl die Zwiebeln …	Grammar Küche
+Wo? / Wohin? in der Küche	Die Milch steht im Kühlschrank. (Wo → D) · Ich stelle die Milch in den Kühlschrank. (Wohin → A)	Grammar Küche
+Reihenfolge im Rezept	zuerst – dann – danach – anschließend – zum Schluss	Grammar Küche
+bei 180 Grad backen	to bake at 180 degrees	Phrase Küche
+etwa 20 Minuten kochen lassen	let it cook for about 20 minutes	Phrase Küche
+Guten Appetit! – Danke, gleichfalls!	Enjoy your meal! – Thanks, you too!	Phrase Küche
+Das schmeckt lecker / nach mehr!	That tastes delicious / moreish!	Phrase Küche
+Wer ist mit Kochen dran?	Whose turn is it to cook?	Phrase Küche

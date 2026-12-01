@@ -95,6 +95,11 @@ Vocabulary: `anki-deutsch-a2.txt`
 
 The **second verb part goes to the end** (the sentence bracket, *Satzklammer*):
 
+**Inside a Nebensatz** (*weil, dass, obwohl, ob, als, wenn…*), the order is: **conjunction → subject → everything else (time, adjectives, objects) → verb at the very end.**
+- ~~obwohl **damals ich** schüchtern war~~ → obwohl **ich damals** sehr schüchtern **war**
+- ~~dass die Deutschen so kalt **sind und distanziert**~~ → dass die Deutschen so kalt **und distanziert sind**
+- ~~weil viele neue Freunde **ich** gefunden habe~~ → weil **ich** viele neue Freunde gefunden **habe**
+
 | Pos. 1 | Pos. 2 | … | End |
 |---|---|---|---|
 | Ich | **muss** | heute lange | **arbeiten**. (modal + infinitive) |
@@ -171,6 +176,14 @@ For *du*: take the *du* form and remove *du* and *-st* (du nimmst → **Nimm!**,
 - Sie beeilen sich → **Beeilen Sie sich!**
 
 ~~Föhnst dich~~ → **Föhn dich!** The imperative never has *-st* and never has *du*.
+
+**Imperative checklist:**
+- **Sie** always stays in the sentence: ~~Öffnen die Tür!~~ → **Öffnen Sie** die Tür! · **Vergessen Sie** es!
+- **Reflexive pronoun by person:** du → **dich/dir**, ihr → **euch**, Sie → **sich**. Never ~~Kümmert sich~~ or ~~Vergiss sich~~.
+  - **Kümmert euch** um euren Körper!
+  - **Vergiss dich** nicht!
+  - **Schenk dir** Zeit! (*Zeit* is the Akkusativobjekt → *dir*)
+- **Separable prefix** at the end: **Räumt** euer Zimmer **auf**! · **Ruh dich aus**!
 
 ---
 
@@ -667,6 +680,20 @@ Only **ich** and **du** have different forms. Everyone else just uses *sich / un
 
 Prepositional objects (*über …, um …, auf …*) don't count as "another object". So it's *Ich ärgere **mich** über den Lärm*.
 
+⚠️ **"Akkusativ case" is not the same as "Akkusativobjekt".** In *für **den** Film*, the word *den* is accusative only because *für* requires it. *für den Film* is still a **Präpositionalobjekt**, not an Akkusativobjekt.
+
+**The test:** is there a noun or pronoun in the accusative **with no preposition in front of it**?
+- **Yes** → *mir / dir*: *Ich wasche mir **die Hände**.*
+- **No** → *mich / dich*: *Ich interessiere mich **für den Film**.*
+
+| Sentence | Other object? | Reflexive |
+|---|---|---|
+| Ich merke mir **den Termin**. | Akkusativobjekt ✔ | **mir** |
+| Ich freue mich **über deinen Anruf**. | Präpositionalobjekt only | **mich** |
+| Ich kümmere mich **um den Hund**. | Präpositionalobjekt only | **mich** |
+| Ich kann mir **das** nicht vorstellen. | Akkusativobjekt ✔ | **mir** |
+
+
 **Reflexive or personal pronoun?** Use the reflexive (*sich, mich…*) only when the action goes **back to the subject** (the same person).
 - *Peter meldet **sich** an.* (Peter registers himself)
 - *Seine Mutter meldet **ihn** an.* (the mother registers Peter, a different person)
@@ -694,6 +721,16 @@ Choose the personal pronoun by the **gender of the noun** it replaces:
 - sich verlieben **in** + A
 - sich wenden **an** + A
 - sich wundern **über** + A
+
+## 6y. einander (each other) vs. sich
+**einander** = "each other". There must be **two or more people** doing the action to each other, so the **subject must be plural**.
+- *Michael und Janina küssen **einander** / **sich**.* (both are possible with a plural subject)
+- *Die Frau ärgert **sich**.* (singular → only *sich*; ~~einander~~)
+- *Das Paar liebt **sich**.* (*das Paar* is grammatically **singular** → ~~liebt einander~~)
+
+**With a preposition**, join it to *einander*: **mit**einander, **auf**einander, **für**einander, **über**einander.
+- *Redet viel **miteinander**!*
+- *Passt **aufeinander** auf!*
 
 ## 7. Easily confused words
 
@@ -770,6 +807,10 @@ Trick: related words keep the same vowel length (Kuss → küssen, Fuß → Fü�
 - **New cards/day: 15.** Rule of thumb: daily reviews ≈ 10 × new cards, about 20 minutes a day. 20 new/day becomes 30+ minutes once the reviews pile up.
 - **Maximum reviews/day: 200** (fine, leave as is). **Do your reviews every day**, even if you skip new cards; that is what makes Anki work.
 - Busy or behind? Set new cards to **0** for a few days until the reviews are back under control.
+
+**Starting afresh after a break** (Anki desktop):
+- **Option A, recommended:** Browse → pick your deck on the left → select all (Cmd+A) → **Cards → Reset…** (called *Forget* in older versions) → tick **Restore original position** and **Reset repetition and lapse counts** → OK → **Sync**. Every card becomes new again.
+- **Option B, softer:** keep your history and just **set new cards/day to 0** until the overdue reviews are done. Anki's **FSRS** scheduler (Deck options → FSRS) copes well with long breaks.
 
 **Keeping the deck small:**
 - **Tags:** every card from the course *Lernlisten* is tagged **`Lernliste`**, plus a topic tag: `UnregVerb`, `PräpVerb`, `PräpAdj`, `Dativverb`, `DatAkk`, `Reflexiv` or `zuInf`. Rare words are also tagged **`Extra`**.
