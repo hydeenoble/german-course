@@ -804,6 +804,8 @@ Easy German, podcasts, the radio. This builds your ear for speed and rhythm, but
 ### D. Anki with audio
 Add `{{tts de_DE:Front}}` to the card template (Browse → Cards…). Every card will then be read aloud in German, so you hear each word as you learn it.
 
+⚠️ **TTS only works in the apps:** Anki desktop, AnkiMobile (iPhone) and AnkiDroid. **AnkiWeb** (the browser) doesn't support it and shows the raw text `[anki:tts lang=de_DE]…[/anki:tts]`. If you review in the browser, remove the `{{tts …}}` line from the template, or review in the app instead.
+
 ## 11. Reading long texts
 
 1. **Read the task first** so you know what to look for.
