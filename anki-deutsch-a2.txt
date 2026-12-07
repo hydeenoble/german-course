@@ -1621,7 +1621,6 @@ anbraten	to sear, fry briefly	Küche
 dünsten	to steam, sweat (vegetables)	Küche Extra
 (auf)kochen	to bring to the boil	Küche
 köcheln (lassen)	to simmer	Küche Extra
-backen (bäckt/backt, hat gebacken)	to bake	Küche
 grillen	to grill, barbecue	Küche
 erhitzen	to heat	Küche
 (den Ofen) vorheizen	to preheat (the oven)	Küche
@@ -1667,3 +1666,98 @@ etwa 20 Minuten kochen lassen	let it cook for about 20 minutes	Phrase Küche
 Guten Appetit! – Danke, gleichfalls!	Enjoy your meal! – Thanks, you too!	Phrase Küche
 Das schmeckt lecker / nach mehr!	That tastes delicious / moreish!	Phrase Küche
 Wer ist mit Kochen dran?	Whose turn is it to cook?	Phrase Küche
+die Schulpflicht	compulsory schooling	Kap15
+das Bundesland, -länder	federal state	Kap15
+die Bildung	education	Kap15
+die Kindertagesstätte, -n (Kita)	day-care centre	Kap15
+die Kinderkrippe, -n	crèche (under 3)	Kap15
+der Kindergarten, -gärten	kindergarten (3 to school age)	Kap15
+der Hort, -e	after-school care	Kap15
+der Erzieher, - / die Erzieherin, -nen	nursery teacher, educator	Kap15
+die Einschulung	starting school	Kap15
+die Grundschule, -n	primary school (Kl. 1–4)	Kap15
+die weiterführende Schule	secondary school	Kap15
+die Hauptschule, -n	secondary school (Kl. 5–9/10) → Hauptschulabschluss	Kap15
+die Gesamtschule, -n	comprehensive school (all three in one)	Kap15
+das Gymnasium, die Gymnasien	grammar school (Kl. 5–12/13) → Abitur	Kap15
+die Mittlere Reife	secondary school certificate (after Kl. 10)	Kap15
+die Hochschulreife	university entrance qualification (= Abitur)	Kap15
+die Berufsschule, -n	vocational school	Kap15
+die duale Ausbildung	dual training (company + vocational school)	Kap15
+das duale Studium	dual degree (university + company, paid)	Kap15
+der Betrieb, -e	company, firm	Kap15
+der/die Auszubildende, -n (Azubi)	apprentice, trainee	Kap15
+eine Ausbildung zum/zur … machen	to train as a … (zum Bäcker, zur Erzieherin)	Phrase Kap15
+das Lehrjahr, -e	year of apprenticeship	Kap15
+das Gesellenstück, -e	journeyman's piece (final practical exam)	Kap15 Extra
+jdn. übernehmen (Firma)	to take sb on permanently after training	Kap15
+das Schulfach, -fächer	school subject	Kap15
+der Sachunterricht	general studies (primary school)	Kap15
+die Naturwissenschaften (Pl.)	natural sciences	Kap15
+die Gesellschaftswissenschaften (Pl.)	social sciences	Kap15
+die Informatik	computer science (not Computer Science!)	Kap15
+die Tafel, -n	(black)board	Kap15
+der Unterricht	lessons, teaching	Kap15
+die Vokabel, -n	vocabulary word	Kap15
+das Gedächtnis	memory	Kap15
+die Bildungsbiografie, -n	educational background	Kap15
+auf ein Gymnasium gehen / wechseln	to go to / switch to a Gymnasium	Phrase Kap15
+mit der Mittleren Reife abschließen	to finish with the Mittlere Reife	Phrase Kap15
+das Fernstudium, -studien	distance learning	Kap15
+als Softwareentwickler bei … arbeiten	to work as a software developer at … (company → bei)	Phrase Kap15
+die Zuckertüte, -n / die Schultüte, -n	cone of sweets for the first school day	Kap15
+die Volkshochschule, -n (VHS)	adult education centre	Kap15
+das Einkommen	income	Kap15
+der Filialleiter, - / die Filialleiterin, -nen	branch manager	Kap15
+die Führungsposition, -en	management position	Kap15
+die Supermarktkette, -n	supermarket chain	Kap15
+theoretisch ↔ praxisbezogen	theoretical ↔ practical	Kap15
+die Jugendarbeitslosigkeit	youth unemployment	Kap15
+einführen	to introduce	Kap15
+der Aufnahmetest, -s	entrance test	Kap15
+die Seminararbeit, -en	term paper	Kap15
+die Romanistik	Romance languages and literature	Kap15 Extra
+der Schneider, - / die Schneiderin, -nen	tailor	Kap15
+der Mediengestalter, - / die Mediengestalterin, -nen	media designer	Kap15 Extra
+der Schreiner, - / die Schreinerin, -nen	carpenter, joiner	Kap15
+das Handwerk	craft, trade	Kap15
+der Bereich, -e (sozialer Bereich)	field, area	Kap15
+die Verantwortung	responsibility	Kap15
+die Gartenarbeit	gardening	Kap15
+das Rätsellösen	solving puzzles	Kap15
+die Brennnessel, -n	stinging nettle (3 × n!)	Kap15
+der Hirsch, -e	stag, deer	Kap15
+die Tomatenschlacht	tomato fight	Kap15
+skurril	bizarre, odd	Kap15
+imitieren	to imitate	Kap15
+anlocken	to lure, attract	Kap15
+tapfer	brave	Kap15
+gelten als	to be considered (as)	Kap15
+das Fallschirmspringen	skydiving	Kap15
+das Schach	chess	Kap15
+die Abkürzung, -en	abbreviation	Kap15
+z. B. / d. h. / usw. / bzw.	zum Beispiel / das heißt / und so weiter / beziehungsweise	Kap15
+ggf. / vgl. / ca. / allg.	gegebenenfalls (if necessary) / vergleiche (compare) / circa / allgemein	Kap15
+Abb. / Akk. / Mio. / Dtl.	die Abbildung (figure) / der Akkusativ / die Million / Deutschland	Kap15
+Abi / Kita / Azubi / Uni / Bib / HA	Abitur / Kindertagesstätte / Auszubildende(r) / Universität / Bibliothek / Hausaufgabe	Kap15
+VHS / FH / TH	Volkshochschule / Fachhochschule / Technische Hochschule	Kap15
+B.A. / M.Sc. / Prof. / Dr.	Bachelor of Arts / Master of Science / Professor / Doktor	Kap15
+MfG / LG	Mit freundlichen Grüßen / Liebe Grüße	Kap15
+ICE / U-Bahn / Wirtsch.	Intercityexpress / Untergrundbahn / Wirtschaft	Kap15
+Komparativ + Endung	build the form first, then the ending: mit den leckereren Gerichten, ein noch kleinerer Balkon	Grammar Kap15
+Komparativ nach sein	no ending: Tic ist größer als Smarty. Ihr Fell war weicher.	Grammar Kap15
+Superlativ: -st- or -est-?	usually -st- (kleinsten, langsamsten, längsten); -est- only after d/t/s/ß/z (nettesten, heißesten)	Grammar Kap15
+am schnell___ (Superlativ nach Verb)	am schnellsten (not schnellesten)	Grammar Kap15
+ein noch ___ Pool (dreckig, Komparativ, Nom m)	ein noch dreckigerer Pool	Grammar Kap15
+mit ___ Meerwasser (sauber, Komparativ)	mit saubererem Meerwasser (no article, Dat n)	Grammar Kap15
+groß / kalt – Komparativ	größer / kälter (umlaut!)	Grammar Kap15
+Plural ohne Artikel: Nom/Akk vs. Dat	Nom/Akk -e (erwachsene Menschen, schwache Bälle) · Dat -en (von kleinen Monstern)	Grammar Kap15
+an ___ Stopps (verschieden)	an verschiedenen Stopps (Dat Pl, no article)	Grammar Kap15
+Die Monster sind sehr ___ (selten)	selten (predicative → no ending)	Grammar Kap15
+euer ___ Monster (letzt-, Nom n)	euer letztes Monster (ein-type, Nom n → -es)	Grammar Kap15
+wenn / falls	condition → verb at the end: Wenn du viel lernst, bekommst du gute Noten.	Grammar Kap15
+bei + Nomen statt wenn-Satz	Bei Regen / bei gutem Wetter / bei starkem Wind / bei Hitze / bei Problemen	Grammar Kap15
+Mir ist heiß. vs. Ich bin heiß.	I feel hot. vs. I'm sexy (!) · Wenn es heiß ist, …	Grammar Kap15
+da / dahin	da = there (Wo?) · dahin/dorthin = (to) there (Wohin?): Ich gehe sofort dahin.	Grammar Kap15
+der Gepard, -e	cheetah	Kap15
+km/h = Stundenkilometer	kilometres per hour (pro Stunde, not pro Uhr)	Kap15

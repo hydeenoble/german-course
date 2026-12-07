@@ -279,6 +279,21 @@ Add an **r** when the preposition starts with a vowel: wo**r**auf, da**r**über,
 - **Short adjectives with a/o/u often add an umlaut:** alt → **ä**lter, jung → j**ü**nger, stark → st**ä**rker, schwach → schw**ä**cher, scharf → sch**ä**rfer, gesund → ges**ü**nder, groß → gr**ö**ßer.
 - **Irregular:** gut – **besser** – am **besten** · viel – **mehr** – am **meisten** · gern – **lieber** – am **liebsten** · hoch – **höher** – am **höchsten** · nah – **näher** – am **nächsten**
 
+**Comparative and superlative in front of a noun: build the form first, then add the normal ending** (section 6t).
+1. Make the comparative (**schön → schöner**) or the superlative (**schön → schönst-**).
+2. Add the ending, exactly as for any adjective:
+   - der-type: *mit den lecker**er**en Gerichten · dem k**ä**lt**er**en Eis · den dreckig**st**en Pool*
+   - ein-type: *ein noch dreckig**er**er Pool* (Nom m → -er) · *ein noch klein**er**er Balkon*
+   - no article: *mit bequem**er**en Liegestühlen · mit sauber**er**em Meerwasser · noch freundlich**er**e Angestellte*
+
+**After sein / werden (predicative): no ending.**
+- Comparative: *Tic ist größer als Smarty. Die Federn sind bunter. Ihr Fell war weicher.* (~~größeren~~, ~~weicheres~~)
+- Superlative: ***am** …**sten***: *Sie hat die Karotte **am schnellsten** gegessen.*
+
+**Superlative:** normally just **-st-**: *klein**st**en, langsam**st**en, läng**st**en, schön**st**e, dreckig**st**en*. Use **-est-** only after -d, -t, -s, -ß, -sch, -z (*nett**est**en, heiß**est**en*).
+
+**No comparison? Use the base form.** For example, *wunderschön* doesn't compare: *an einem wunderschön**en** Strand*.
+
 **Comma:** only when a full clause with a verb follows: *Es ist heller**,** als sie erwartet **hat**.* But: *Es ist heller als gestern.* (no comma)
 
 **Compare like with like:** *Das Wetter ist hier schöner als **in** Deutschland* (not *als Deutschland*).
@@ -576,6 +591,18 @@ The adjective takes the **der/die/das ending itself**, because it does the artic
 
 Numbers (*zwei, drei*) and *viele, einige, mehrere* work like **no article**: *zwei hoh**e** Stockwerke, viele schön**e** Blumen*.
 
+### ⚠️ No article + plural: the most common trap
+Without an article, the adjective takes the *die* ending in the Nom/Akk plural (**-e**) and the *den* ending in the Dat plural (**-en**):
+
+| Case (plural, no article) | Ending | Example |
+|---|---|---|
+| Nom | **-e** | Erwachsen**e** Menschen stehen auf der Straße. · Langweilig**e** Monster … |
+| Akk | **-e** | Man bekommt schwach**e** oder stark**e** Bälle. |
+| Dat | **-en** | an verschieden**en** Stopps · von niedlich**en**, klein**en** Monstern |
+
+**Check whether the noun is plural:** look at the verb (*sind, haben, ignorieren*) and at the noun (*Monster**n**, Stopps*).
+- *Beliebt **sind** die süßest**en** Monster.* The verb *sind* tells you it's plural.
+
 ### The 4 questions for each gap
 1. Is there a **noun after** the adjective? If not, there's no ending.
 2. **Which article type** comes before it: der-type, ein-type, or none?
@@ -731,6 +758,53 @@ Choose the personal pronoun by the **gender of the noun** it replaces:
 **With a preposition**, join it to *einander*: **mit**einander, **auf**einander, **für**einander, **über**einander.
 - *Redet viel **miteinander**!*
 - *Passt **aufeinander** auf!*
+
+## 6z. Conditions: wenn / falls · bei + noun
+- ***wenn / falls* + verb at the end**, then the main clause starts with its verb: *Wenn du viel lernst, **bekommst** du gute Noten.*
+  - Put the **condition** in the *wenn* clause and the **result** in the main clause, not the other way round.
+  - *falls* = "in case / if (maybe)". *wenn* = "if / whenever".
+- **bei + noun (Dativ)** is a short form of a *wenn* clause:
+
+| wenn clause | bei + noun |
+|---|---|
+| Wenn es regnet / schneit / stürmt / hagelt | **Bei** Regen / Schnee / Sturm / Hagel |
+| Wenn die Sonne scheint / es neblig ist | **Bei** Sonnenschein / Nebel |
+| Wenn das Wetter gut ist / starker Wind weht | **Bei** gut**em** Wetter / stark**em** Wind (no article → *dem* ending) |
+| Wenn es heiß ist (~~wenn wir heiß sind~~) | **Bei** Hitze |
+| Wenn Sie Probleme haben | **Bei** Problemen |
+| Wenn Sie umziehen / Ihr Ticket verlieren | **Bei** einem Umzug / **Bei** Verlust Ihres Tickets |
+
+⚠️ ***Mir ist heiß*** = I feel hot. ~~Ich bin heiß~~ means "I'm sexy".
+
+## 6za. Common abbreviations (Abkürzungen)
+| Abk. | Full form | Meaning |
+|---|---|---|
+| z. B. | zum Beispiel | e.g. |
+| d. h. | das heißt | i.e., that means |
+| usw. / etc. | und so weiter / et cetera | etc. |
+| bzw. | beziehungsweise | or rather / respectively |
+| ggf. | gegebenenfalls | if necessary / if applicable |
+| vgl. | vergleiche | cf., compare |
+| ca. | circa | approx. |
+| allg. | allgemein | general(ly) |
+| Abb. | die Abbildung | figure (in a book) |
+| Akk. | der Akkusativ | accusative |
+| Mio. | die Million | million |
+| Dtl. | Deutschland | Germany |
+| Wirtsch. | die Wirtschaft | economy, economics |
+| MfG / LG | Mit freundlichen Grüßen / Liebe Grüße | formal / informal sign-off |
+| Abi | das Abitur | school-leaving exam (A-levels) |
+| Kita | die Kindertagesstätte | day-care centre |
+| VHS | die Volkshochschule | adult education centre |
+| Azubi | der/die Auszubildende | apprentice, trainee |
+| Uni / FH / TH | die Universität / Fachhochschule / Technische Hochschule | university / university of applied sciences / technical university |
+| Bib | die Bibliothek | library |
+| HA | die Hausaufgabe(n) | homework |
+| B.A. / M.Sc. | der Bachelor of Arts / Master of Science | degrees |
+| Prof. / Dr. | der Professor / der Doktor | titles |
+| BAföG | das Bundesausbildungsförderungsgesetz | state financial aid for students (half is repaid) |
+| ICE | der Intercityexpress | high-speed train |
+| U-Bahn | die Untergrundbahn | underground / metro |
 
 ## 7. Easily confused words
 
